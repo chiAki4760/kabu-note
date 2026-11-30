@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T05:13",
+ "updated": "2026-12-01T08:44",
  "items": [
+  {
+   "id": "2b2460b947af",
+   "title": "日立、ビル・電力・空調3社を統合 AIで施設一括管理 27年4月に新会社",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41T3N5TWREU3JvclhRVGpKa2xPLWtSTVJnZjJlVHN3Qk5ZM255UUJiNHo0QWhibE9aTVNFcENPRGdGOVpnRFRwbmZWX3ZDMUo1N3ZKeWZrRFcxZEhpdWk1QU1udFppUk04YVhteDF0YWRpWS1T?oc=5",
+   "published": "2026-12-01T07:25",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "e43c344d4b74",
+   "title": "日立製作所、ビル・電力・空調の3社を統合 従業員約1万3800名の新会社を2027年4月発足 ｜Seizo Trend",
+   "source": "ビジネス+IT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EdUliMnctSWtYd3Y5cEtVRk5FcmVGZHV0R1VkVTE3bE5VMElnWHZNVlBqaW54aEROamtmTGlTaW55RWFYeHBpcnp4R1NmYTg?oc=5",
+   "published": "2026-12-01T05:47",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
   {
    "id": "d951aa0019bf",
    "title": "電子機器アセンブリ世界市場、３０年に４兆ドル超",
@@ -146,6 +164,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "a596cbb9b2e1",
+   "title": "精密高圧ポンプの世界市場（2026年～2032年）、市場規模（シングルヘッドポンプ、ダブルヘッドポンプ）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYVFhIY01naW9BVkpjeG5oNTlKem1qU3VLbkdKTXRqdUgtcnZpMHBvaktvdUdNZ2J1Z3VPdjFEa2xvamhsOExNdXZXMHljaXc?oc=5",
+   "published": "2026-11-30T12:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "41f0e4828df8",
    "title": "集中治療用機器市場は、2025年に345億1,000万米ドルと推定され、2036年には507億1,000万米ドルに達すると予測され、予測期間（2026～2036年）",
    "source": "アットプレス",
@@ -186,6 +213,15 @@
    "title": "製薬製造機器市場は、2025年に798億7,000万米ドルと推定され、2036年には1,174億8,000万米ドルに達すると予測され、予測期間（2026～2036年）",
    "source": "Newscast.jp",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FSFhJOW1XWnVkcTNfOEFQTDJEUE1meG9kcmFKNVNSaXJWcURwU25HYWZRUGQ4VFByRVJYdHRBRWlQWXNJeVl5NnNZQm9nLUE?oc=5",
+   "published": "2026-11-30T11:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "fb2aa92fb036",
+   "title": "製薬製造機器市場は、2025年に798億7,000万米ドルと推定され、2036年には1,174億8,000万米ドルに達すると予測され、予測期間（2026～2036年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fWjdWbXM1M3lwcXdRZTZiNkEwTzBjNjhFU09FYzZSSXJmRGhQTTNjVk5vTEJVN05KTm1JUGtkTVRPeFpNUHc1RlhYTzVjdw?oc=5",
    "published": "2026-11-30T11:00",
    "kind": "sector",
    "q": "電機機器 市況"
@@ -1226,6 +1262,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "aeefb08b6695",
+   "title": "非絶縁圧縮端子の世界市場規模：年平均成長率3.0%予測、最新トレンドと需要変化2026-2032",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoelFuSjN4MEs0UlpnWXBnRGdKV01vQ2dkaTlwVWpLNkYxSzJzdExFT0I4YnNWZWtReUhlaDNYQ0E0OHgzX05vMUM3Q0tMakE?oc=5",
+   "published": "2026-11-20T17:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "372438852c53",
    "title": "日立の米国子会社がAI統制基盤を発表 開発から運用まで一貫管理",
    "source": "PlusWeb3",
@@ -1566,6 +1611,15 @@
    "published": "2026-11-19T12:26",
    "kind": "sector",
    "q": "\"日立製作所\""
+  },
+  {
+   "id": "621b15b47d76",
+   "title": "使い捨て医療機器の再処理：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaV9ERjNyRzZkYXZmUV96aENGMjM0ZkJ1YkhKd3VLSHBCdXpNYmttWGNTY3VDMkdLSDFSenA4a2RXalBOdmNfOGtCRlJtcVZuR1RocEc0aXJMU01GVmRDYjFoUDhldmx5enhDSklKTkU1MlBYSFlHcXBmajk0VFFXcmttVFBrbHlJaWFOemUtcE82MkRvRWFIRlFycGo2OHRUWmhFUWM0NEV4UFVtbGpKak90Zw?oc=5",
+   "published": "2026-11-19T12:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
   },
   {
    "id": "3b792a5c334e",
