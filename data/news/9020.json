@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-02T13:26",
+ "updated": "2026-12-02T17:18",
  "items": [
+  {
+   "id": "0d824611042d",
+   "title": "東証業種別ランキング：サービス業が上昇率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTktpd3ZmaVVrX2N6cll2VnBKNEVfSVB5ZWtJOEhreGhRbGZzcnhkTFlLU0daZEVuazN5Skp4NXE5ZVV1MVczOU9pTzFLV0lQYzI0dUJPOFVoZFB0clpGSC01X0NHUGM5YzBucGM5MkJmV3pDWF84RWdWRkE0d2JsTXprcU9PS0k?oc=5",
+   "published": "2026-12-02T15:43",
+   "kind": "sector",
+   "q": "陸運業 市況"
+  },
+  {
+   "id": "1a0cf539f629",
+   "title": "青森・函館産直市、JR大宮駅で開催へ",
+   "source": "Dellows News",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9scTQzVzRqc3M2Q3NhSkVfRVQ2bG9vYjZwWk4waG5RaURFcC1hZzE0LUdDa0FlQ3hNSWJwSnhXaFpZUUg4aDFn?oc=5",
+   "published": "2026-12-02T14:00",
+   "kind": "sector",
+   "q": "\"東日本旅客鉄道\""
+  },
   {
    "id": "cccd990cb2bf",
    "title": "JR、磁気きっぷ原則廃止へ 「QRきっぷ」に移行 2031年春めど",
@@ -233,6 +251,15 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PS0R5cXRwQU5LX1h5QjcwdXNTZ09NWlg2OWEtRndBN2pud0hPWDA4ckM0YWNhalo4dU5WSkpYTEhlTW00cjhjZU1SdEVpVGRFS1N1dU9iNEkwQUU5OHdwbW0yUnZjMXNkN2c?oc=5",
    "published": "2026-11-24T14:00",
    "kind": "sector",
+   "q": "\"東日本旅客鉄道\""
+  },
+  {
+   "id": "4e23ea216198",
+   "title": "「ペンギンの方がよかった」「早くグッズを発売して」 JR東日本“Suica新キャラ”に賛否両論！ 86万票を獲得した紫のうさぎ、なぜ25年続いた“看板”を交代するのか？",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYm9HRWlmdF92aUFnNDNZd181X2NjOUEtbXY1bGotU09nS08xclgwU2RRN09vWmpBN3BndE94QnVRbTUyV2NZS1NyYnlhWlA0UThPUnJOQkVCMThHOEhWajRhVE1rRTAzRFlzYmxkdGxoVmdES0NBSWxVZmJ2ekNKdGVhT1lKTWVnWUNrY21R?oc=5",
+   "published": "2026-11-23T17:00",
+   "kind": "company",
    "q": "\"東日本旅客鉄道\""
   },
   {
