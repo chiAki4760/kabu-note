@@ -1,6 +1,537 @@
 {
- "updated": "2026-12-01T08:44",
+ "updated": "2026-12-02T13:26",
  "items": [
+  {
+   "id": "dbd507782444",
+   "title": "東証後場寄り 日経平均は上げ幅縮小 ソフトバンクGが下げに転じる",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bmt0RC1ydkNzTHQ4ZmZzQjNlVFE0MFl5cnEyYU1nUTdMb09YSUhmZml4S2xXWG14eldVVjdrRk1BT01BWmdwQVNacnZGcWdPSkpkUjBHd2paNGJpT1d5d1JyNHprckVhcVNJdg?oc=5",
+   "published": "2026-12-02T13:07",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "e645948c011d",
+   "title": "日経平均、一時6万1700円台 AI・半導体株に買い戻し、約2週間ぶり高値",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VZmRXUFZ0Sm1DNzVGWTVoOWJYRVBPZlUtRzgyM05TS181bjNQdVpDeDU2bkd4aWdiaEo1N0RLeV9wZjg0WDVaQWV0T21SaEN3Y1pIamQwMzRhUmFTMTF6emI5OUUwVFlGNTAtR001aF9CbUJM?oc=5",
+   "published": "2026-12-02T12:36",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "8955ea36cb55",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で伸び悩む",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OUVjd3MxU0ZQU3puQjd5N215blJ3aHZYd1JlazRqcUVvQXc0bDJTeFQtazJfcUw3RnZIZDRjTnNmVF9tU0REalFrWTRjRFJLeXc?oc=5",
+   "published": "2026-12-02T12:31",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "2c3508d77c2c",
+   "title": "日経平均、813円75銭高の6万1169円60銭で始まる＝東京株式後場(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRTQyRzFvSW5IZUwtRVExSDMwR2F2ME1nYzEwcEdyU2t6ZEFZVkswdGZ6Unl4eXRhTVhCSmtYTjVZTjM4akdjd0xlcVlCcUFaZVhCOFZCSkYwdHVFelBpT25kRk5hSjlZNkRWcjNZTGhIdEN2WmZYZTR5bmhEV0ZvN0NNTE9xdkE?oc=5",
+   "published": "2026-12-02T12:31",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "2d21c4e14b4f",
+   "title": "午前の日経平均は続伸、2週ぶり6万1000円台 半導体株上昇で",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaXRQWk9lNXRubnJGVkVsS05ldng0TXZMYjNrTkMxRzJwcmU3LS1rWmQyV01IUEZpZ09GVDlQRklSQ2JLQVQxeENDaTE4NXBvNXhEM2U1YWVnOXo1U1d3UXdhNk1rNVNFQmlfdk5pTTZPc0FLejdQbUN4VVY4MWFEbXI5Vl9HQQ?oc=5",
+   "published": "2026-12-02T12:04",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "96bd91346800",
+   "title": "日経平均株価が続伸 午前終値は1001円高の6万1357円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WZXZId1RTRldxSTlGSDNXX3puQjE0bHFJS0lEeDlyTkNWcE5QaGE2UTJnV0ptb3FQUGdManAzLXpuVWswa1paS0lrcnBGcUNrYjZqTTdwQ2FIMEFYVHpUdmFjWHIwQ0w1RDNNeQ?oc=5",
+   "published": "2026-12-02T12:02",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "136e2f53b278",
+   "title": "日経平均、1001円67銭高の6万1357円52銭で終了＝東京株式前場（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sRkdTNF9Da1RiZ1NuUDhsTzdrYnFrdnFidUIzWDNuQUlVQ20ydFpHTExQbUFzTXNXUTVUQUh6d2ZXSW81cXpQMGJGTTJhbHV1SmhkMEtYcjlPX3hCbEpQbS1senlSTjltblRnOUZ0U05WUXhMREJUYkVJbHp5STQ?oc=5",
+   "published": "2026-12-02T12:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "c5f84acc0ce7",
+   "title": "日経平均の午前終値1001円高、AI関連に買い戻し 底打ちサイン点灯",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1COWVaenE1WlIwX2Y2OE16TEx5R1NDTGt0X1owZmNHRzI5WHZVY3hFSnNlbURBejQ4ZlVEdW9uUExCNHVUS1JEM0tvZTFQNDE0R08taEJKbHBOUDNEVWxXcXo0VnUzbmJ6Q0JwNw?oc=5",
+   "published": "2026-12-02T11:56",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "efc73fceae3d",
+   "title": "日経平均、一時1400円超高 米AI株高が波及し6万1000円台回復",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VTnEyNnh3ci1SQXRGUFNRWlZfeHlJcTBMa29JRWJfZExrLTZZcHRtQThhXzlicjNrN2hZRmlUSmp3emFJdnRNTzh4TnNZQmdmejdpLTNFTXJrdkw4b3pBWWNDVTdfR0s5TDZ2NHRSVzZUYndz?oc=5",
+   "published": "2026-12-02T11:55",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "83b8cda6a920",
+   "title": "日経平均前引け 続伸 1001円高の6万1357円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUmdncmRCckNLRTRVRzU0b1VsVGQ3U1ZEUjZ6XzNfNkc5TEd2dEJoTG8xOWJtMDlRejkwalJ3VDhWSWg2NlZVUFF6MmF4cUhHQVd6WUs2VDJrbTU4cTJWc1BLVWtuSjRGQVFuaw?oc=5",
+   "published": "2026-12-02T11:38",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "7fb96eb3eab7",
+   "title": "明日の株式相場に向けて＝材料株に躍動気配、個人マネーの新たな主戦場を追う",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBza3JwcjczYzhZRkJnb0xsWm42NFUtRVJsUlFWck13UnY3SmdLQ25lR3kxRkt4ZFJzVndGdUdJdnhkbW1LX1NlLTVPeXRBS2hnWVViVkUwc3RPYUpXYjllbw?oc=5",
+   "published": "2026-12-02T11:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "bb1539db9660",
+   "title": "日経平均、1400円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNFY4OU1mTDZ3XzNnTmtyclJpSHN6N0pna3RiVjdNRW1zSFJnTDFmQ1hCNHJtMWllV095VHdwOEdWb1FwOW5Hczk1MWdUcmhLSkV4MVppZDNxZ0J0LThuUEd4a2V3VXpFT3hhVUVPX3RhUzc3SWRya09QOExxNkU?oc=5",
+   "published": "2026-12-02T10:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "e9f241e2334d",
+   "title": "日経平均、一時1100円超高 約4カ月ぶり円安水準を好感",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aYUhHQ3JIWnBlTUhTZloyTExnNll1ZG5hTzI4aGd0T0cxWEtsRjhSZXhNLU91UGYxLVJOdHpIUUp2TTRyVW4wWUNlWC1yTDZnSlhEejRWU0hWMWRuaUQ4bjExVFhTTUV4cl94d3FoQ1k2Q2kx?oc=5",
+   "published": "2026-12-02T10:26",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "6db6e35c8861",
+   "title": "東証10時 日経平均は上げ幅拡大 1400円高、AI・半導体株に買い",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDN1BLcm1Cb3Z5bFRFbnVwelRVUl95OWVTMHlSdTZxTnVlaTdldDRsTzlHZ2RBb3BxOEtjLUhlSHRQdkJKSVA3b1d1MU41S0ppZTZYQW5pZE1XQWttMGFQdHZVZ1J6N19SejJZNA?oc=5",
+   "published": "2026-12-02T10:17",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "9e0350b75cfe",
+   "title": "日経平均、1300円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zZy1RSDBHT01pUG9VRVl0Wk1hR3o3S1VBOFlneXdzWWdObElBUnV4dnFnOFZKV0d6Y09UcEFwMW9YVUtXM2dOaExPTTJ5cWlqbUVKclBpZjdFQUpJZ3RZMEtqTF82LW5aYXJKcVdOS2RFbmwzSER1VExYRzdsSWc?oc=5",
+   "published": "2026-12-02T10:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "1d106e247b85",
+   "title": "日経平均、1200円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10c25EZlZBUnhmcS1FVGZUdWtCTnlEeTBYWGd6T1laT2d3cnloLTlTb3VfZWM0R2N4V1NJSGVfU0lmTV8zeDFOcVgySDBobGtKTDRFQmNUaWU1SzJqbDdyR20tRllzZ3ZhSmZVSkRMbERIUVJvZGowQkQ2OUxYazg?oc=5",
+   "published": "2026-12-02T10:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "e4c41b21563a",
+   "title": "日経平均、一時900円超高で6万1000円台回復 半導体株に買い殺到",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LWW8tX01jZHRNM1NFQWc0d3lqaHRVS3QzejhtUjRXS004dEMtX0dIUVlhWlhUSF9jY2tBVDkyR01QcEVrdVYwR18zSHl0dDdydmlqdmQ3Q1pmZnBvVTRJdGFvbjBNVnVacWtyRnVSbkRVSEtO?oc=5",
+   "published": "2026-12-02T09:41",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "8b38ee6e41f9",
+   "title": "東証寄り付き 日経平均は続伸 一時1100円高、エヌビディアなど米ハイテク株高が追い風",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XQ1JnczI4U1lXbmNLdUJHcDhQcVp1YUV3WExJNHZfS0xOV3FaNTRvS3lVbWhPR1l2R0Rud0MzRVhVYUJJS09OdmlPRjFhWUN1OGpteEF3cmo1LVlUOUY3bXJncHdodUwxZXI4bw?oc=5",
+   "published": "2026-12-02T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "3dbc7c531878",
+   "title": "日経平均、900円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yNmJueUpOcWQ3SnMyRHBXZThHRGt2QjVuM1JySEtsdC1Lck1veC1uLUNtbkw1aWU2T1k1bTFDcGVzdGlDUUdlVHdEYlVJcktBNmdURTM4eUllU2g0am1vUG9uaDl2dkdaUHVORmRWbTJnNTJDbGE4V1N3c3BZbU0?oc=5",
+   "published": "2026-12-02T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "c3005753cb56",
+   "title": "日経平均、1000円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MbmNrRlBpaC1uelBuYWotQVhEdUFlOHgyWEYwZklEbnFCajdZNm9PZGI2NDR6S2lGQ01jQ2pqYzBycl9hRXRqRjBDZ2FydVlwU1BFSDkyRDZtQ05ndTFITFZ6NXN1WGVpUjMtaXVybDNqTmFVdE1mQWw3bFNmZWM?oc=5",
+   "published": "2026-12-02T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "1b1922dfdc08",
+   "title": "日経平均、327円80銭高の6万0683円65銭で始まる＝東京株式前場（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOTR1Tjd5NWNOVGZJem9acjFjX0hsWGFMWWdRbmpCWkpReEd2Mk43azBnS1RQcVN4NlpzcUFUcHBxT2N5S0J2WWprM2lsal9paGJ3ZWFXSVlHdi0wMmJubVFDUHBlblBvYUJnUF9mYl80VWtCaWxWMWFsX2FGakE?oc=5",
+   "published": "2026-12-02T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "13104eec4da9",
+   "title": "日経平均、400円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wMEVxRWhXck5JaU43ZlJuYUhLT1BqbmlLZTFlQkZyTUNZZkdEVVFsYUFnS08xUkJveGlON0xBYnd3UHJqcjJZV01VZnJWWXZUdUFBNWFKaHBQbTBDSldnTzRBdXBHd3ZzU2xYTDdnR3hjZW8xcUZON3R3TDV4R2c?oc=5",
+   "published": "2026-12-02T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "81dd26ea4cf4",
+   "title": "日経平均は続伸で寄り付く、米ハイテク株高や円安が支え",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZDBXeDBOUS1tUl9HQ1ZaYXdFUk1DOG5BR1phcVV3VWRLQ0p1Mml0c3BCVEVDZE1rWGVHM2NJQkVHRmwzTWR6X0RJVVN5TFdNT3kyUk0xa29xeTBONjNGR2dVTER5UFpBdVRPdUFpYTVLcUl2akxTWjRZU2I5OEl0eGkxWXN3QQ?oc=5",
+   "published": "2026-12-02T09:19",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "f23f879cae36",
+   "title": "日経平均、1100円超高＝東京株式(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWtRUGJCd2h1RUVVMmxOWUhiZG93YnNQbV9PMjl2M3FDbGtDNHp1NUVSRzlHdHhIaVpCLVJaY3NfSThnWFRSSUI1X3RzaXVoZFJ2Ql9jSE8wX3VxRlY1a0FQTFlrdUljbXIyXzlQdGJTY29pZUFOWVAtLVQwQ2tpS2tTXzFRbFk?oc=5",
+   "published": "2026-12-02T09:15",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "564067bb9823",
+   "title": "日経平均、900円超高＝東京株式(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0FrTDVOTWtlT1hEblpkTzIyT0NjdURZeUJ0ejh6WU1MaXJPMng4Z1hFMTc5S2tGeFhXYW9ZQlpIZjJvRGNadXpNekZSdGlHUmZha3gxX1RZWUpScDdmbzdSNXo3eXVBbWZ2NTBkWjV2blZkN2ppeEtrSzE0N1BpbnhTRFk5X00?oc=5",
+   "published": "2026-12-02T09:06",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "4f6557deec9c",
+   "title": "円が160の防衛ライン割れ！対ドルで4カ月ぶり安値、日本当局の介入警戒再び",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yVGs4c3B1aGdUVzd4RE54NU5yTVd6bG56Vzh5R3J4OVE2VVRZYkJEdnd2cGNSNGtjZ2x3SW9MbWpIeFFoTWx6WlhvTTdjN0gzUVYyWjNWQW1YQ2V4WDJXNW9wNUl0QmZ3SXU0a2M5aDNWTGt3?oc=5",
+   "published": "2026-12-02T08:35",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "633310370a06",
+   "title": "〔外為・今日の材料〕ドル円、160円台でもみ合い＝米金利上昇と介入警戒で（2日）(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1RnbWhWVjRkZGtfWG9XcGtIUEJURXV3UWNWWXZ4TTFCLUJlNXBRcUx0c1B4QWdGR1B2cVVYQ3F6Wnc2VFJlZnFmV0pWQll3em95QVRwOGtNZU1QWG40d04xOF9ZOThqbEh5dG1QOU9mMkowYlU4T1pST1NDSjlXOUlkX0Vkd1E?oc=5",
+   "published": "2026-12-02T08:13",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "2d00a8a942d5",
+   "title": "今日の株式見通し＝買い先行、米株高や円安が支え ＡＩ株上昇か",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNW84cVlLQk5HTE1BRGFudW9rNTNacmJCV1BlN2d2alN5OHBvU0JLNmFRWUZUY0p6clBZdFkzY1JMSmFabEN0VVdlYWl5WlpacnJ3eDBVT2cxSE96blZUYnlNcG9GdEU3RS1tRUVUZXNGTzl1MjkwakJjZEVhb096bDBkaWMxZnJFVjdiTjVoVkQ?oc=5",
+   "published": "2026-12-02T08:05",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "4c64b113765b",
+   "title": "日経平均、米株高が追い風 円安も輸出関連の支え（先読み株式相場）",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GMmY0QmZNUTZTUW9nRFdlbjA5RE5aS2o0S1JrQnVvY2pqVlFENVd5ZUppbDloSWI2SmFtY0JyUUh5QTJCQWkxZm9tQktnTEZ1R1QxTmZJOUF3QzFXM3pPeGcwaTFpYWdBS3VRVQ?oc=5",
+   "published": "2026-12-02T07:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "23320b5a4239",
+   "title": "コラム：日銀はＦＲＢの利上げに追随し切れるか、師走の日米金融政策イベント＝植野大作氏",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDB1NGJ4d0NQY2w1NmY0TjBCMUJ4TDdubFoxMUJXRDdDQVpoa2VNUTJIcXlVeFNWc3F6cDNYR2Y3RmZEa2FGYk1pYTFNLUp1bTdxVmY0U1MzM3o2N2w1WWl6c0ZfVi1PMmgzV2JGaWlMYkdhbjE0TDJsbkMzc25YNkd0ZFJ3UjNkMlZpTGxn?oc=5",
+   "published": "2026-12-02T07:21",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "1758f1738156",
+   "title": "【今日のドル円】昨日の振り返りと今日のドル円相場見通し「米指標上振れと金利5％超えで4カ月ぶり160.90円へ急伸、本日は介入警戒感と米ADP雇用報告に注目」 2026年12月2日",
+   "source": "外為どっとコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1a1VseUtRVFVVdUcxdEI2UEF5WXFKcC05MXNUS0o5NlFpUVoza0k1ZDl4M01Yb01PQVI4QWs0Qy1WTl9PU3BYNnBiTVMxV2Y4Vkgxd3NjTlRjcl85OTdmRTZaWQ?oc=5",
+   "published": "2026-12-02T07:06",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "fa8748c8fefa",
+   "title": "日銀「利上げ予告」も動かぬ円 160円占う投機、焦点は当局けん制",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZTNtblYxLW1Mc3V6UnAxS2NCbWE4dmRwVEM2enVHSjhpd3RMYlpic0pncVJWMkFpdFB0RTRmeFNDLXB4cDhldk1hQVBzYkRISmVPdXl4SDRRQVI5QzdrTnZkcU9wVV9fQ2pyTA?oc=5",
+   "published": "2026-12-01T17:58",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "b0262b12b86a",
+   "title": "日銀が12月会合で利上げの公算大、物価2%程度の定着目指す－関係者",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xZklEVGVfQ2NWdkx3bnFjVy1XWXpJQlhvMlhvOEFPczBBZ3M4dERyZVA0R3M1QjE3UlE3OUQ0M3dVck9rNGtfcm1paExvUk9tdFhvLVpaa1NVa1VhdVF2LWdRU2NscFdCMF91WElQbGFjY0FzRmFv?oc=5",
+   "published": "2026-12-01T17:39",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "2df488c0cd86",
+   "title": "日経平均、4日続伸で6万0355円 AI株と配当再投資が支え",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Vbk5BY3lUU0FjZDVLNjM2Ujd3ZEt3Z0FNUkoyN2oxVzdUY283N0RmR2NXS2tWME5HNVFoa3Q3NXp3ZDZwWHpGdlpfZW5oODJEVHVHQmoyTkVpZ2FnYjJrb1lfa3lGWldLM2RyR01WSDZhYjhx?oc=5",
+   "published": "2026-12-01T16:25",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "43a271798aba",
+   "title": "日経平均は4日続伸、米株高受け幅広く物色 後半一進一退に",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZHRwZTB5eGcwdk1HWW1Td3Q0OUlOdUdRVXNMTkhtZVVzd2Fxcnc4MmZhWGtoQkh2ODlfNWU3LVZPc2h3dDN2UGhwdE4zaVFja2Q5NzExRE1ZUEs5R1lqdjVCRElJc2oxSFdZT0ZGOFlsZEc5RXZmcXNaWDBWZl9UQ2VMaXRuZw?oc=5",
+   "published": "2026-12-01T16:22",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "e45b9dfd9213",
+   "title": "日経平均は4日続伸、米株高受け幅広く物色 後半一進一退に（ロイター）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05d3lzMnNQVHV1bWs5SnFYcGV5MUlZZElMblJFMUxHM2wzNEc4WkVWRzYzSlFGUUhlcWhIUXlvc1FIcEZ5YklKVmwyTVN4d0lGeEdXM2xzU05Lb1RJblNVNUZabW9DaW9iNC0zMTNINzctUWJUTnE0b3RuVldOa0E?oc=5",
+   "published": "2026-12-01T16:22",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "46cf64f77dc9",
+   "title": "東京株式（大引け）＝２８５円高、４連騰も様子見ムードで上値重い展開",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2dWJONy1Fajg3RGU0Z1RNcHZuR3R2cnVJdUoxampESm9LZkQ2dnRGbkRKNlBibkNueU5BRHpBaUp0Y2Q3Ml9jel9vcEhBRGhmaG80VmJ5alVVS2h6M1RqUQ?oc=5",
+   "published": "2026-12-01T16:16",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "64617cd7c394",
+   "title": "日経平均、285円10銭高の6万0355円85銭で終了＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MOWpSSkprUXV5dFNQZ09YWmYwLVoyYjRXLVg0ZVFUX1NyenV1WHZhZHh1dElQeklpN0tpcHBVSUw0Q3R6b2xsTFluN2piTWtwdlBMWVg3SkVqQ2RrcDhpeWlyU19iTWZreld0U212aWRVRVBJVjlrbGNjbzhld2M?oc=5",
+   "published": "2026-12-01T16:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "c9309303cd9f",
+   "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
+   "published": "2026-12-01T15:46",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "b49d384bc4b3",
+   "title": "東証14時 日経平均は再び強含む 投機的な先物買いが継続",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50STR3bDJfMEpaR0VkeHA0OFRvWjh3RXowRVViTFhKTEVrS1NtcmxwV0ZjYkNJRDVybV9zdm5BZVhOZXdEaTdDR1JYVFB0Sy1pN3pvbkJicHl3Sjl6a3dqbVVycnp3eW9HcXFZaA?oc=5",
+   "published": "2026-12-01T14:13",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "fcdde053802b",
+   "title": "日経平均、466円25銭高の6万0537円00銭で始まる＝東京株式後場（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBieDR0SWtRUFQxNTQ4Q3REcjlHWEVuQWlmRVdoRC1yZ3pJdWpGWno0eGlPQW1HR1dDUTRDRDJZY1laRC1lSG8xNF9VUWZpdkZjcGpvVE9LZmJ5akUzdWE4cThtdnFLaXlxenlma0JGUmtCNDhiVk1nZGxkOXQyc0k?oc=5",
+   "published": "2026-12-01T13:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "025880705a55",
+   "title": "東証後場寄り 日経平均は引き続き高い 金融などには配当再投資の買いも",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DNllZMWg3aHFqNUF6Zm1yWGxZdU5LcDlFYzc0MWFzUERqU1kzemU4R2ZzTThJYWprbnMycHN0ZUZtdFoydWlBbVN5WHU1UUlPU05BYi1yVFotN1RrUW9OZDh2YUNkdGhVa190bQ?oc=5",
+   "published": "2026-12-01T12:55",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "54185d21a4a9",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅広げる",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6c0RSUDYzdXcycHJXNXdhV3dvbmJoVWo4WVJnMWJNRm9DdjJ0MWlvUkg5czlpZjJBM3EtdWVKSHdPczVxWUdFSEh3dUQ5OXFvYmc?oc=5",
+   "published": "2026-12-01T12:32",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "19d2b3d86dcb",
+   "title": "日経平均、一時400円超下落 6万円回復後の反動売りが重荷",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEMVhiR0Nkd0RTMlEyaExsTG1IeFExeVFUdFowRDg0Q3hoa20yb1NUbDBXeGgteDdKdmNPd0d6QU5maVZTV1JIdE9vNWxxWFZEbEd0QjYzSG1nTTRCbDZjYVJuMmFIc0dPX3dCX2VoeUNVc3Ns?oc=5",
+   "published": "2026-12-01T12:26",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "8473f4b6af00",
+   "title": "日経平均、383円66銭高の6万0454円41銭で終了＝東京株式前場（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1INWtON2d6cUNQYld1cU4xc2dmaWx2N0duVUQyQ3BIUVZFTUgxUndJMm1MaHdkV0FBYjNKcGJJQ2tnTFNhX3pTOW9SVDhvUTFIR3dLdUxaZEVYR3lzNE5jRXVMT3IwSXQ0M3lOdFZVSGJmc2VGNklwSmRxa2U1ckU?oc=5",
+   "published": "2026-12-01T12:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "446980cb9774",
+   "title": "午前の日経平均は続伸、米ＡＩ株高を好感 フアン氏の議会聴取待ちも",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTNNRlpzZ0lidzNBckppUGk3MmJuTGhYVThXRkx3VWNwZndpN0xnbEJNNnNkOGIzYmtSY2l1cjJlWjhIempNRVJLQU14aFZWLUhrMUVBYXNBcVQ2WXJSRGJ3YzRQWEdlYXpJOTM2d2NJS2hyLVFSYU9RMmdoWVI5bUtnU0hZdw?oc=5",
+   "published": "2026-12-01T11:57",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "09b9d8bb4345",
+   "title": "日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RZ2ZnVzFXZ0JQYzVpOTFNdkg1SXo0OTNFV3lmSDhyOGtSaGstRzhCbWl5VXVSOC05VUtxRGpzRDlmV1ktYklER3RJYkFTVHRlVnNPTm1RcFZTVFZMTDI0ckxZU2tRbnc3YXNvMw?oc=5",
+   "published": "2026-12-01T11:53",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "25f8e591e39a",
+   "title": "東証前引け 日経平均は続伸 米株高でAI・半導体関連の上値追いが継続",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VQWpTOUxQZmQzQ3I4dUtTU25BdzExTl9vemhJZzdqTmpyVm9QZjFqeEFWeHluTG43aHU3MkxqRVUzcmE0ckpGQTZvdUhJbXFhbUd4aldJVmtBdm4xYVhzSWpiN09Za2Q2NW8zQQ?oc=5",
+   "published": "2026-12-01T11:52",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "df5935eb5edc",
+   "title": "東京株式（前引け）＝続伸、朝方軟調も半導体関連中心に切り返す",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91MVBoMTVQVmthQmFabXpCR2E4NzVsdHlEMVNpa3lNYUJsTlFPNnEtWTZpX3pRdDg2Zk0yRUNQaWtqQ1FMeC1NSWNCTkJ3OFo0UFFUVlZlVm9xVElvTW03NQ?oc=5",
+   "published": "2026-12-01T11:49",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "4caa307ce609",
+   "title": "東証、午前終値は6万0454円 米株高で買い、高値警戒も（共同通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lVVpnNDExNUV2YXM2eWdfV1N0bFlrYkNDUVhFZWhBeDlNNUFHSS11aU4wS2V4cXRIUzA0WmJDMWlkNXRSd09vX2FoZDdOaUhjcnJ3MlJBbUZOaS1ObGJnX0l0akNnMXllSEZveWU2MVU5Q1FwTWZyUzVlTDE5WGc?oc=5",
+   "published": "2026-12-01T11:43",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "f67ed536891e",
+   "title": "日経平均前引け 続伸 383円高の6万0454円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yRG83bzZXSFlCQTJNeGZ2VlR2ZHhzLTFTMi1BYkFBc25uNVJqcVFQMXFydjRKU2RHdHNjNFVvQnY0UmJaaWFoaHZKN0psSzFqc3p3Mmp2NG1oclJVUExZdDVhTy1kS010empkQQ?oc=5",
+   "published": "2026-12-01T11:40",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "c44bfb516a91",
+   "title": "日経平均、300円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUVp0UUlFTVd4WWhQYzZydWgxZ191NnBQMEQxckFCZUhHeGFLaVN6NllSdURHaFYtS3Jwdkh2cG1Sc010VktncHkwaGhuOEFhNEJYcjlRckVhSFN6NTVjanBvUU9xTUhVR2UzenVfcTQ3REx6Y0Y0WTVSQmlDcEE?oc=5",
+   "published": "2026-12-01T11:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "de5ef4f9253f",
+   "title": "東京外為、円は159円台半ばで小動き 日銀12月利上げ観測と介入警戒が交錯",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13dHF2UjMxeHNEQ0FRNEwzS2J2M3FmY2VuQmlYQnF0eW1IZnZsb0YyeGktOWk5RWxuQ2hteXFZUjJsU3g5QnczcE01STdpZTIwZjRNLUV1c1FOS1RubDdHRmRGU1MxNHhSbFA4OVpyTVhaU0Rf?oc=5",
+   "published": "2026-12-01T10:55",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "7d96e8353157",
+   "title": "東証10時 日経平均は安い水準で一進一退 AI半導体株買いと戻り待ちの売り",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BVEhGUjNtZ0dmcFRTU052ZThsMzQzTzBSRHRxYkhKb2thVzdQbnk4dDlmM3F2M0RYQ0haUENQMjJkQ3JEbXk0RXRxZjNxb2V4NHE2MW5lMEJscDFuVm5kMGVtNkZTa0ttZUVHcg?oc=5",
+   "published": "2026-12-01T10:16",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "9f00af929a2e",
+   "title": "どうなる12月相場～AI・半導体株は「バリュー株」になった？",
+   "source": "SBI証券",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01T3hpNHpDcjBENVBfOEh5YVZyLWg3eVc3OFJCSDZTMDNvOFV4aTZwZGE2cFdTY3hpdVp0LTQ4emxLUGxUMmNWeDJzU2VrdVpFQW9JMFl0dXJpblhmbjlIR3oyZmNlSzktSXFGSA?oc=5",
+   "published": "2026-12-01T09:46",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "5507f4177aae",
+   "title": "日経平均、400円超安＝東京株式(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0F4ZFU5blg5QnV2TkxTa2c0UjQtSGR4TXh5WkRxaTR6ekFBa2RGVXpKZE5BckhfVnIwMTJUTktmcmdXcnFhVjhuc3FjVFRUbmVSc3F5T3IwNDFjSG5BdDJpMUYtQ1VzcmJ6UDNOb3FMNHlTcUlDOXBaajNCdE1Fb1pXTEt0S0k?oc=5",
+   "published": "2026-12-01T09:31",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "7390b47ae52c",
+   "title": "日経平均、300円超安＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcGFxSlNkVkJRbUJJZ1Y4MGhpQW1sY0FnREhKZnVPeHlqTW9vZU53WUxIdkJ5S1MxMVFiZldYZXVwVkxDbWJ4LXBHdzhXMThLUHBicVRNZDZkcUlNek5jdE9WM25pSWpmOGVfQkQ3ZGhIVU5WNmhCQzZnWlVhT28?oc=5",
+   "published": "2026-12-01T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "c8a6d7bd3568",
+   "title": "東証寄り付き 日経平均は朝安後に上昇 AI半導体への買いが継続",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kY3IzbUJRQ1B4T0NkbUZlWWJaSldxeW1NRE14M08tX2NwdFNaempzbmpmZjlJX0FmMGtubURDWG5BZXlfQURrSm9LN3VTVXh5TnVGbFNpM1FmTm1CUTNNT1FQMEY0RjkyeDNwZw?oc=5",
+   "published": "2026-12-01T09:22",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "31508947288d",
+   "title": "日経平均、小反落で始まる 戻り待ちの売りが先行",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRU5CNWxNcDkydUFNREVsbF9DRXEwRXBoSzVyTFJwU0V1S3JYcUh2dWlYSUtpMXo5aGpZR0MxOTQtN0VIZGNWZDNPZDBSQTV6RmxNVGZuMVNqZjNienI0cXFBX25rWC1NejU3OQ?oc=5",
+   "published": "2026-12-01T09:09",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
   {
    "id": "36cdf780c168",
    "title": "日経平均株価、AI半導体市場巡る不透明感拭えず（先読み株式相場）",
@@ -668,6 +1199,15 @@
    "q": "日銀 金利 円相場"
   },
   {
+   "id": "cea31fd9d094",
+   "title": "インタビュー：市場波乱なければ12月利上げへ、最終金利2％━2.25％＝前田・元日銀理事 (ロイター)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX285VEI3RlFnMU1LT2ZOOGtVYzlidEptYkw1TDRDU3QtNXJzYnN3WmV6MHBHVVNyRTJqN1pWV1NNdVU0RjRvQXlDZ09VTVV6d2lHNUFsRGRUMnVRN2ctRmVrTmtJN0N2NXY0eUdzX2x3M05iUTRIbGtrU0cyZmtQMjFsSVpidTlQa0d1eGN3?oc=5",
+   "published": "2026-11-30T07:18",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "cdefb991addc",
    "title": "【本日の東京株式市場見通し】米半導体株高で５万９０００円回復を探る展開か――植田日銀総裁の発言が焦点",
    "source": "https://kabu-ir.com/",
@@ -693,6 +1233,15 @@
    "published": "2026-11-29T16:30",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "86380e5ab180",
+   "title": "【円相場１６０円の攻防】植田総裁が３０日に名古屋で講演、１２月利上げをどう判断するか",
+   "source": "https://kabu-ir.com/",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Z0RpZHlxZTFDRERGQW53azVYd1JVeWdDdVNoa296SHF5RnlIM20zZFEwVHNRSHIxVUdxVHFWUVBaOVJHa3NFVHJTNTJWUm1ndmVlSw?oc=5",
+   "published": "2026-11-29T08:07",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "af3e4fac6961",
@@ -738,6 +1287,15 @@
    "published": "2026-11-27T19:15",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "78e3505ab14b",
+   "title": "ドル円は159円台前半で底堅い展開、株高と米金利上昇が支え",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UUzFlSnJuNzJxVUc3QnhkcldLLVVnQ0p5MHJPZmVVU0pGZmVjQVpsS0JQbkpHd2lMT3Z5SElkUy1WWHRtck5USDh4RmdIS2Q2WGRSOFZxSHRub3FrTlFNT09JdDBRNk5KUGJROUJ6amVsVmxF?oc=5",
+   "published": "2026-11-27T17:56",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "0427c599e559",
@@ -929,6 +1487,15 @@
    "q": "日銀 金利 円相場"
   },
   {
+   "id": "d244ec0e54d3",
+   "title": "ドル円158〜161円攻防へ、米雇用統計と植田総裁発言が焦点 ユーロはスペイン総選挙に警戒",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lV1ZQU0hYcmN2S1RnNFc5amFkdXcwdHh0NGxyX09rMWduZzlHekZuYkdpVHhfS29GbWlCcnI0MjBnSU9SdUY4b21QWXJVZHUyQmJIeVIybmVBTGhlcTdPVUxGc3JYQ1IyNF93b3VCbXRpQlA4?oc=5",
+   "published": "2026-11-27T11:56",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "156c4df1fcf9",
    "title": "東証前引け 日経平均は続伸 海外投機筋の先物買いが押し上げ",
    "source": "日本経済新聞",
@@ -1006,6 +1573,15 @@
    "source": "外為どっとコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vdUJ3LWVxRWVOVFFfMVktOFlJRXRzZjdUSU5ZaVhBNkJURG9DZzJuQVF1M3hlVGh6TFB4TDJSUWk3TkRKek4zMlgyQWZmQTlkMnkzZkpBT2wxQVZKSi1EMWg2cw?oc=5",
    "published": "2026-11-27T10:15",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "08a8f9e25a5e",
+   "title": "ドル円は159円台前半で膠着か、ブラックフライデーで薄商い続く 160円介入警戒が上値抑制",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUQVRZZjYtS3Z1QVhiSmxfdnI2eW43djFyZnZxWTl4Y1FMd0VtdGRWbk85TXcwNmJhMkhzMFlkM0xrWDI5MDJhYXJXb2luSVhkT0tXQU1XcXNYbXM5TG9DU1JxVUZud2ktbVlVd3ZWbG1fSVU2?oc=5",
+   "published": "2026-11-27T09:55",
    "kind": "market",
    "q": "日銀 金利 円相場"
   },
@@ -3814,6 +4390,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14dTh5YUJqMVl4NXB3LW5rV1VxZU5BWmRVcUZCbmVzeFhKQi1uTGsyMldNY1FwSHRtUFpSV2RUbEpUdWphVDJweXg4VEhDTGlqWGZ2djh4YllDNnlFQzh0LUZ6WUVNdzBmS0hOYW82VndaaDlRS0ZURUJ2TmlCcWc?oc=5",
    "published": "2026-11-19T17:12",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "c24a53ae19dc",
+   "title": "東証大引け 日経平均は続伸 米アンソロピック公開価格の上振れが支え",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82a3R0N2JnWXFwZWlkZ1M4Ym1iUThZdllyYkxnSU9GZExPOGxjUXJsTzlOeUt4R2t0eEhwTy1aRS0wbVY0QkFmRUVBMUpIT0d5V1pCc0pabEhKTFJ0MjRPMkczX3NmZlZrS1RWWg?oc=5",
+   "published": "2026-11-19T17:00",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
