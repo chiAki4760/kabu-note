@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:00",
+ "updated": "2026-12-03T21:56",
  "items": [
   {
    "id": "3820d1455bb4",
@@ -731,6 +731,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "512274cf37d7",
+   "title": "日経平均、6万1000円台回復＝2週間ぶり―東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsaUxwSjhNZHlSdnNMcmxIMG1EbGRSa3pNUjlJb0ZUdHJiZkV6V2lJZm90RllCMWp2eEdvWi1wT1VJTVc2cE51aXNOQTFsekthdlNaeDBBbWxVX3VGdTljZnVXRTV3dTk2R0t6clBtaGdDWm56SzlQZjM2YkdGTkU?oc=5",
+   "published": "2026-12-02T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "81dd26ea4cf4",
    "title": "日経平均は続伸で寄り付く、米ハイテク株高や円安が支え",
    "source": "Reuters",
@@ -924,6 +933,15 @@
    "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅広げる",
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6c0RSUDYzdXcycHJXNXdhV3dvbmJoVWo4WVJnMWJNRm9DdjJ0MWlvUkg5czlpZjJBM3EtdWVKSHdPczVxWUdFSEh3dUQ5OXFvYmc?oc=5",
+   "published": "2026-12-01T12:32",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "9b756a30cddc",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅広げる",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52cmRHN0tvUUVVUEhFUDh5U01BZ3VZblNNVUotT0VwS1NnUF9WbHZLUWhJWTdSWmJwSTJ1RDBHOWJqRjRBWm1LM3QyT29tZHFBZFA3SFVKU0VQTmJqbzhheg?oc=5",
    "published": "2026-12-01T12:32",
    "kind": "market",
    "q": "日経平均 東京株式市場"
@@ -1681,6 +1699,15 @@
    "source": "Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOG9SeTYtbkR1cDRwVGNMQU5XdDAzVGd1U0lZY0hvcWJ6Nm91MFlkN2JYR3Vwc3dndlNfc1JPNzZwM1I5R3JPMFUxc2hqd3hVMDN2bE5DcjBuVnYwXzJ4VjItX2xRcjI4LVZFaXU5ZHlVcHdGb01CVEhjZENoeUw0b2RfbTZ5cjQ?oc=5",
    "published": "2026-11-30T09:11",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "aef604a4746b",
+   "title": "日経平均、続伸で始まる 一時900円高 米AI半導体株高で",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03enlLSnVDTzdmSTd6eGpNTFFTcUxET05KUDd4LW9GWGZZZG03NWdQamFEZGhwazdGNzlRV0JGUUg3Vk56VkJoWE5Gbm1RUHp2cF9GOVp4MjU1dUotX3luM2NKazZ5VDRKNFZ1bw?oc=5",
+   "published": "2026-11-30T09:09",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
