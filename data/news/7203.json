@@ -1,12 +1,138 @@
 {
- "updated": "2026-12-03T21:56",
+ "updated": "2026-12-05T00:56",
  "items": [
+  {
+   "id": "e82708130f20",
+   "title": "バスケを通じ名古屋に根差す",
+   "source": "東日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BMjEtczV4QTFDNzJJd2JKbk1ZcURHNExxWm9DSnphMF8xMFA5NGVxZkg5RFhvdUtHU0lSVGhZdmdzTGJETkxyaE5CV093S096YVMtMWgyYjJodkxIbFE?oc=5",
+   "published": "2026-12-05T00:10",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "bac2485d82ab",
+   "title": "【陸上】男子１万m日本記録保持者の鈴木芽吹「申し訳なさがすごくあった」アジア大会欠場を言及",
+   "source": "日刊スポーツ",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmZTUE9YMGRFYVZMMVNNeEp4TEVlOW9vVks0VDJpV1dtdUo2OTNkVjNnUjFrSkIxNWNma1ZrYWJHdXNpVDZfQ1BfU0tFS3Y0eHlSZzZmVW9NejUwYjlUcUE5ekJZYjdOUnM5R19GcjlnNWFpVEh4NmtGbEVFZVVmcVQxRjlUWTFselJZb1F6TVJ0MUdBNkt1ZkV3?oc=5",
+   "published": "2026-12-04T22:17",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "2bc8dc4a72cf",
+   "title": "ルナクルーザー（新イメージ）",
+   "source": "トヨタ自動車株式会社 公式企業サイト",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TNEtBSjFqN2pEbTVpTHo2VV9uVU9hT0plMVBWelFETmZxaENjdndVR29aYnNId1RtZXRnQXBHVExfMk51UjBhWEFpNjc0NEFieGlrTTgwUWhrWVE?oc=5",
+   "published": "2026-12-04T20:26",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "22aec15748d9",
+   "title": "１１月はトヨタ「ヤリス」が首位 車名別国内販売",
+   "source": "中日新聞Web",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sYlZ6OGtGaUl2NndZZElGMlNhOVFWd2pfaXlxb3E5VHp6S3AzMTdjb0IzUXRTUUk5a3pkZUp4dFF6dUxDU05SQV8zanpZX1N2WFFJd1NkVGRTNFU4QXBwY1p1WW8tNkk?oc=5",
+   "published": "2026-12-04T17:08",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "2673e7e0822a",
+   "title": "トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxzcWdHc1NjZk5vc0ZHaXMzWnZYdWZDNG5GTmQ2Q2lCYWFFaHlfM0VZTngyY0dUaGF5RDVIaFg1QnJIM3BwQk9USU5HbnUzekFHZEZtU1ZLUy1DOHJJN2hZaW9kRzZPbGV4dlFwOTY1Ui1sdFo2UzVEVGZrTXZaaG50dFNhYWtE?oc=5",
+   "published": "2026-12-04T11:04",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "05116d69d5ce",
+   "title": "トヨタと日産、工場停止を延長 安全や物流考慮、地震の影響拡大",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82TUdXTjJNa0diWEttQU9tajRuYnhpdHlsN0ViZGpkWGVSbV9PdWM4cjNfdDdUeWRETkI0X0hISThHZ0MxSk1vRmFZUHpLVWJRUVN6VTBlcVB3eHgzM2kzQmtVSVkyaGxCd1BwbFh1OA?oc=5",
+   "published": "2026-12-04T07:40",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "69e38d148b08",
+   "title": "トヨタ自動車－近藤産興 観戦記（愛知県新春選抜リーグ戦出場チーム決定トーナメント） : 愛知野球通信＋",
+   "source": "タグマ！",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4UExQWERETEZxNThWNTllYl9sRkcxUGxyME54bHB0UUJsTGZLa29SWHVGemRHMkpWcWdaam1kMjZoUlZhRE94ZWYzZlQtODdyUk5XSHBXeHROZ0FaZWduUFl5SjFUUQ?oc=5",
+   "published": "2026-12-04T07:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "d181b86c101d",
+   "title": "トヨタ営業利益3.9兆円でも「危機感」? 絶好調の裏側の不安要素",
+   "source": "朝日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02V0lINGNtSEdaSTgzUHJHdnc2MmNWTHF4TUZqUmZ3b1JxQXFOSktQSlRJQVpPaUROZWhZNDZFLWM5NnVzMkJxMnpvOVVHbEE4MEh6aDFvdnlyamQ0TV9WR2wxakRzUzQ?oc=5",
+   "published": "2026-12-04T06:50",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "3122846101ce",
+   "title": "トヨタ自動車の次世代戦略に熱視線",
+   "source": "化学工業日報 電子版",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85S1NLSmdFMHVLRlRHLXNDVWhra09NRXhNN0lCYVp1S2dBSWZ0M3dpUGtOajVOVmFBWGFqbHA4VzN1U2NNNXd1M0I1TS1VM0xKRTUw?oc=5",
+   "published": "2026-12-04T05:04",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "3517d1d982f0",
+   "title": "27春闘／トヨタ、労使協議開始 環境激変 2カ月前倒し",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeTNhLVMwX1owSnpRT095Q3RWZFgyTHg3RGRXRGRGZXNmczh6QTdYU2tHYmt6VXhxNUFselg5VVg1TWstVWsyRnRrSEtFNUNkUlFWem5NOV8?oc=5",
+   "published": "2026-12-04T05:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "703fa0bd651b",
+   "title": "トヨタ、ハイブリッド専用RAV4の反転攻勢に賭け 2027年に米国販売記録を目指す",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81N0ZEU1dxdVVla0FqdkFLbkl6VjBXLVl3M3BncVBxNXBlajVnd1k3Mnp0aHVCVncyWVRsc2F0ZGdQTmc1NDVCOWN6a1VIbmRTRXZZbDRlUEZxdDBTNUpuZjFwOXB1NFZPLUphV2I0V3BNc3BV?oc=5",
+   "published": "2026-12-04T00:05",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "e15e3229a44e",
+   "title": "【アナリスト予想】トヨタ自動車、27年3月期経常予想。対前週0.1%上昇。(アイフィス株予報)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdThhRWxEWTJsRXNQTVplakFmWll5bHc1NHFDYmtLa1hhbHVoSTNHNUxzTGVud2FYcWc0aEp3ZWNUMGVWaWR0Q3VXNVJMZ3RCeEFnLUNmc0dpQWQyNXhiZDJtcFY2c2NXS1BGemtRZUI0cGJ3MmVOZXhyekZXQ1h3cWRqYS1BajQ?oc=5",
+   "published": "2026-12-03T22:46",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
   {
    "id": "f02b954cf5a9",
    "title": "画像・写真：トヨタ、労使協議前倒し開催：時事ドットコム",
    "source": "時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Qb3JSM3pXR3preEdWV1RYV3l3VklBTWtOMnVDR0dEdEtmWmpKeC1oeDlBOXA5UGFHZXJRTXBYWVkxZzUySE4yVkVpVFplT1h1UmNUZGIxbUtqWUg0YVJaN1l3dFI?oc=5",
    "published": "2026-12-03T20:52",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "5d223d870d38",
+   "title": "「長所を磨くことが皆さんのミッション」 トヨタ自動車豊田章男会長 高校生に熱い授業【愛媛・今治市】",
+   "source": "TVer",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kQjlNNmZVSUVwTGlxdHBJRFh4MUw5VmpCOXctcHBDV0tJaFR0eUUwYlRqR19WVzUwcWx5SXZUUmhCNTM2QU1rQjBkMA?oc=5",
+   "published": "2026-12-03T20:40",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "25e2440261bc",
+   "title": "トヨタ労使「危機感を共有」 初回協議、2カ月前倒し：ニュース",
+   "source": "中日BIZナビ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcnR4eUt5LVZUcEhqZFM2R2Ffc0FsdEpnYzE2WEZnNFV5aXpLOE5IQUNoTWdOWkloNWZWYUVjODQtRHhHaWQweEttaWV6b0duTkpDZ0w3cm9GXzdQNlk4?oc=5",
+   "published": "2026-12-03T19:28",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -65,6 +191,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "53f43253f9e7",
+   "title": "トヨタ・豊田章男会長が高校で特別授業 生徒に伝えた「チャレンジする気持ち」 自らハンドル握りデモ走行も",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wVnktekhpc3VJb3RYMEpoZHBrdHVIVUxST29zTlZzem1OS2s4aGpMb0tuaDJrM3ljSzJnaG83d1NXUklhUmd6QWxrd2hxc1kxNWVkX2NyWl93WVdSYU5HV041ampSM2M?oc=5",
+   "published": "2026-12-03T18:17",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "786f99d05f85",
    "title": "静岡の自動車業界、独自の休日見直し進む ヤマハ発33年ぶり休日増 スズキ、トヨタ稼働日変更：ニュース",
    "source": "中日BIZナビ",
@@ -92,11 +227,38 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "10548d6c3182",
+   "title": "「長所を磨くことが皆さんのミッション」 トヨタ自動車豊田章男会長 高校生に熱い授業【愛媛・今治市】 (南海放送)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmhpbkRKOGRReWhFc0dpOWpCN09tTUFfaHd0QldORUdxS3RualJENEF1OWsxaVEwTlhQYU9hNEVxWjYwOFJtYk9INVVuclhhYWpSdHBfTkdjRHFkUHU5a3ltV0FPLVJsOGNDNGRabU1hdHMwSGVtZ3RuVmdQZHVkMWFraUgtRVBPczdCWXJn?oc=5",
+   "published": "2026-12-03T17:10",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "0cb84e6818f6",
+   "title": "【トヨタ新時代】（上） 「過剰品質」即決で解消 部品会社と生産効率化",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwNnFjdjNPbHB3SWR2NGtIS1pMNWZVWWhxei13aWRnaEhUbUI5aENvYWxpajFKN1NnQjJCcWM3QXIwd3kzZG5hV1ZTOXp0eUIyUXpjYi1rRUU4ZHA1aGJsa1RMV3pnN3c?oc=5",
+   "published": "2026-12-03T17:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "b89a2ecb6b43",
    "title": "品質対応で「人と時間」が消えていく…トヨタ式に学ぶ、品質を工程でつくり込む方法",
    "source": "MOTA",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pV0dIRGI3Z3M5U0gtWFBma2xlU2dUZ3pPa09uRmwwa3RFZnVMNTZVd0dDTGpqQWdvZjRmVkFOR0NVNC1zenlCcEVn?oc=5",
    "published": "2026-12-03T16:08",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "9a1d3f86b74c",
+   "title": "TGR e-Motorsportsチャレンジリーグ2026 オフライン選考会｜トヨタ自動車 名古屋オフィス｜GAZOO Racing",
+   "source": "YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aNDVvV3dsWlpQRFB5N1ppU182NUYyWFh3UkVvOUNYNGVUdUtna1gxTlNmX1NBQzV0WVdUUm96VWw3TWxoeXJkcXB6cnM4SHVKbUNvVGpQOGJfN3Ut?oc=5",
+   "published": "2026-12-03T16:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -114,6 +276,15 @@
    "title": "トヨタ自動車東日本×専門学校HAL、カーデザイン学科4年生が小型モビリティ提案…産学連携の最終発表で3作品が受賞",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmYjJ6aGtFa0g5WS1DcnhjeDhmemNKdl9HT1ZNY2NUU2ppYW1MM1pIRmotOFpZVy1yeHZRUE1HV3FlRHhJaHFuODVhUmNEVlppbTgtSGFuVWxPZ0wzd0FlTWpGVFBJZWFJUjR5VXYwcE96Y2laSnhuZFMxbEw5X1E?oc=5",
+   "published": "2026-12-03T15:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "ff3a855dbb7e",
+   "title": "トヨタ自動車東日本×専門学校HAL、カーデザイン学科4年生が小型モビリティ提案…産学連携の最終発表で3作品が受賞 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuaU9ZcEdqd1ZrYkVnSGJ2aG5jNU5ya1NNdUlzd2pZQUd2OGM5VWtqQVY5N2hjTHBkc0thTDZnR3d5ZFJ5SnlSRlNCNmQyOV8wclRpWUxfYmYzNm9Qa2M4M3IyNHRYSDVPeHFJWDQyaw?oc=5",
    "published": "2026-12-03T15:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
@@ -182,6 +353,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "0e06acb70b70",
+   "title": "関連ニュース",
+   "source": "時事通信ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wQWp5dXpHOGUybzVfdnRrWGJKRk1OTUdxUE5WcDFmT3paM1hYaDgtelFqUDhkZ3lMWGxqU0NwTzY5TTA0MzlTazVSdE9HUmNiVVFxbWZTTjBPQQ?oc=5",
+   "published": "2026-12-03T12:53",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "96f39562e571",
    "title": "○トヨタ、労使協議前倒し開催",
    "source": "時事通信ニュース",
@@ -227,10 +407,28 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "e8f3467a5ce3",
+   "title": "トヨタが前年同月比9.3％減 2026年11月期の新車販売台数速報値 2カ月連続でマイナス【CEV補助金申請受付停止も影響】",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUmdmVDdZeWozaHVyTGx5Z051SjhJWWVPWXJvZEppVHJXUXhxeUY1U2RWcm9TSEhwM2I2OFJ5Q1FpQXF5Q3YtOWJxUUQxbjcxOU1hYkR0TmgyZ0F1M3ZnM19Ob2o4OXlMT0VYSEJTQWVlaEZhRWVOYTNJM3RsN2pzVWgybjRHUzRwZDM2MzlB?oc=5",
+   "published": "2026-12-03T11:45",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "5f43e8f0ab1a",
    "title": "トヨタ自動車「春闘協議」前倒し開始 時間確保で議論深める、これまでは年明け2月から",
    "source": "産経ニュース",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3azRLOGZ0U0RKTjc5QWVGYVgycFpVUzFISm13QjF4cUU2Y2gtWDB3eUhIMnpxcXZ4VEJiaTdJX3Vmeml0UGI2dkZIR1pJNHEtM204Y2Nob2dFSWdFd2dJMDBXb0Ezd2lFTFhNa3FHOFNJRnY1ZVE?oc=5",
+   "published": "2026-12-03T10:55",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "8fb3d817e06f",
+   "title": "トヨタ自動車の本社＝令和5年8月、愛知県豊田市",
+   "source": "産経ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTZFZW5GV19ZQ3NuOVFKU2FJbWgtd0s4dTBFdG53VWRuVk1UUHgtNzF5Tjk0ZV9fLUVmREZtNndvSU13VFk2X2FHRjMydDdsZW5VUTNOMEh2R0lnWUYyWHk3TkRiRHRGT1NuUWswUkFFMzZuRnVvN1gxdDRmM2FNazg1eFpoRjVnQXhfOWQ3bERrbHh5cDRvS1Q1TkgyWENhZWc?oc=5",
    "published": "2026-12-03T10:55",
    "kind": "company",
    "q": "\"トヨタ自動車\""
@@ -290,6 +488,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "f028f28c846d",
+   "title": "2027年春闘、自動車や電機など金属労協「ベア1万5000円以上」要求へ［新聞ウォッチ］ 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zZ3M0ZkhsMHNNYXVuM1JjdGhndmNvN01qWmVoei0yZmc3Vkw5WDJqRFJqYmVjUXdKSHdNY0R3SXRva2tMLUNYQkVKZWJURWh5ZUNnWlpseFo0bkZ5WTE2dU9TVnNvNlQ0VTd5VG56WDQtQQ?oc=5",
+   "published": "2026-12-03T08:27",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "9888eb16c2ff",
    "title": "自動車シートの端材が人工皮革の素材に…トヨタも試す「捨てるしかなかった素材」の使い道",
    "source": "ビジネスジャーナル",
@@ -317,11 +524,29 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "e72cac15b9bc",
+   "title": "EVの「欧州製」優遇にトヨタと現代自動車が苦慮、中国対策が日韓勢に波及 | ニューズウィーク日本版 オフィシャルサイト",
+   "source": "ニューズウィーク日本版",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RVWNUME5IYldZQUpvaWFyWnd3UGxDMGRiamJiMV9XZ19XTll1dk05VDV6dUxiYWtlQTRjTGRnRDFnT2w1VDROdXcyTUtQQXdXRl9Yc3pOa0hUdFZWd0VHNUYzSU9Qam8?oc=5",
+   "published": "2026-12-02T20:30",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "f91656fbb405",
    "title": "トヨタ自動車東日本、岩手工場長含む人事異動",
    "source": "岩手日報",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RDBYclc5Q2tXV2JUQ3ZZODlMR0gxei05cWR0amY5eTkxbXlGa0F2VEl3Vm5oVkk4TXBjeXBtMEdOc3UtOU5laHQ1NVgxQmdoQjZ5aWsyd2RRaFdHQldneA?oc=5",
    "published": "2026-12-02T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "e5b32dab3b8b",
+   "title": "「逆輸入」カムリ１２月発売 トヨタ、４３０万円から",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uNnRlUnQwajFzZzFwdzJOeFV0SGxIVW9DVVJteVNLUC1JV25ocUlneHRXUHNWUG5LbHZDSlF4bzE5ZXBudm1hOTBWRkdWWWhDNS14eUhoNW02d0owRk9tc1FCSnp3N0U?oc=5",
+   "published": "2026-12-02T19:30",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -349,6 +574,15 @@
    "source": "タグマ！",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nN1FuZkFhRnJJRnNYOTlPMDVBNjFKVnFBeXVFZkt6eVlHOGtKYUQzcjhUclhZRkN4ZHJJeUh6bnZhakJ3bDNCUU1VRTB5SWhLaEdLb3hRWnNpR09lendGbVFPOHhKUQ?oc=5",
    "published": "2026-12-02T18:19",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "723c3e19f649",
+   "title": "トヨタ、３０車種９万台リコール 旧タカタ製エアバッグの部品寿命",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jYjd0cW5wa2lqZEh2NE9tS2Fza3I4ckNXM0ZTTFo0VXZtRy1HbUVhR1kxaGZfMjNKMGVyQnZHWWRLdEFwQnJSbjZkMkhsM1pCN1ppSHRRV1ZqaHQyczJyNG1ENVVtQjg?oc=5",
+   "published": "2026-12-02T18:12",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -403,6 +637,33 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iWnlzWUxWYmJ0VjZUd2dDUFd5XzJMYUItVVBxODkwdDBzWi1CUGlRSldDT2xfX0RCOUFpR2l6VkQwZEY0bmNKUDVGWUlSdlR3UVdwMV9DQUlBeGRiVXdZXy1uTzR5ZGZZ?oc=5",
    "published": "2026-12-02T15:51",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "f2fb074f6ef3",
+   "title": "トヨタ自動車、「TOYOTADIRECTORS CUT」の第5弾「TOYOTADESIGNWAY篇」開催！ 映像作品の募集を開始",
+   "source": "Car&レジャー",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5Fb3F2LWQweWI4ODBVaE8zVmlBeURuQXdIckQyUEJyVngtYTliY1E5M0JMRjJsd2tMV21uR19DczNIYUU?oc=5",
+   "published": "2026-12-02T14:52",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "d0e54fa9f012",
+   "title": "トヨタ、先読みで運転支援 ２８年、落下物や事故警戒",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55S3A0TkdzaTZyVldfcGFZTjFnTUd2MlhoU3RFbU9GT2ZacjVVYWVlaVVLdVJ1THVKcFJydzRjUjByNUxKTnVPUEY2aUhvNGE4ZEJ5ZkczRU5JZDNyOE81b0o0OUtZdjg?oc=5",
+   "published": "2026-12-02T13:36",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "48a543b1d694",
+   "title": "【トヨタ決算】巨大市場てこ入れ腐心 新車開発現地化、期間短縮",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56MkFxLXBOR2YxQk14b212WVpJa1pndmFnRUdlOUFNOXJ2TTd2N29ISEpsbGwxdkZVQW14Y25sZFZJZ19icmRCdTZzWndRMnZCU2YwX25LV0lPUjlCeVRTSGhKaEZDVGRuU2pwNWQxZWhQT05qV3pN?oc=5",
+   "published": "2026-12-02T11:40",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -479,6 +740,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "c32c6d9eec2f",
+   "title": "フランス北部オナンのトヨタ自動車の工場の様子＝2023年3月30日（ロイター＝共同） - 欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく - 写真・画像(1/1)",
+   "source": "西日本新聞me",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iRU8tRmRjOHJ0QmtXY3A2NmhGUzROaExob1c2QU14cV8wZmNPMkJ5Z1hpcnVTR2lqQ2RiRVc3WV9kVXhoM0dyb3U0dlVvaHFCMDAybUhXTQ?oc=5",
+   "published": "2026-12-01T19:01",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "ca4555e79a67",
    "title": "トヨタ『ランドクルーザーFJ』一部改良、丸目ヘッドランプとアドベンチャーバンパーセット新設定…2027年1月発売",
    "source": "kakaku.com",
@@ -524,11 +794,38 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "b147f9853cf2",
+   "title": "トヨタ『ランドクルーザーFJ』一部改良、丸目ヘッドランプとアドベンチャーバンパーセット新設定…2027年1月発売 5枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcjlteVBpTWVVczNWa0VVUHlyTDZuRVVrMVhvZk8yVVVPS1lvcTBXYUd6VUZmbmQ3QnIzSWc1Z19YVDhUTFZwYVJ0STBDWW9mNFI0YUpyYW5fcXBoVk4yS2dSLTJoS1ZrSm9QMWhGeXBUR3JDajdNSjVuMVRwaHFMQTlDVWZIemlYMGJQVmRhaw?oc=5",
+   "published": "2026-12-01T17:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "0763f7322c59",
+   "title": "トヨタ『ランドクルーザーFJ』一部改良、丸目ヘッドランプとアドベンチャーバンパーセット新設定…2027年1月発売 3枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm1zeDVUNVh1U0FCTjVfZVhNcXFaZ0NWN0d6emV6YVRzV295aTBLRm4tYnlrS04wLVR1TWQ0dVAydUxER1Z1blZRZnN4Q1ljTEwtTEVjYW0xb3I0ejBBYnVBSlJaZXVsUTdPV2dwSDRVcV9NWDV4cXlJLWMtN0phVUl1SHM4LUtWc1hGRy1uUQ?oc=5",
+   "published": "2026-12-01T17:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "878aa7e85c6c",
    "title": "トヨタグループとウィーン国立歌劇場の特別協力による『トヨタ・マスター・プレイヤーズ，ウィーン』27年春に全国7都市で開催",
    "source": "エンタメ特化型情報メディア スパイス",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzNUxvUnNUcVV0ekljUldfcG5ZYVFUbVZKcVdmdFFtOXJUNEpxZnZFdFJ4NlNpUE01cW9CRFY2UVZ4VnJtbXpFV3k3ZTl1dzTSAVRBVV95cUxOaVE2ZGN2YUwzdGlETmZVbG9ESDJNSkxod1RrNjhLSndWOEp6YnRUSktqYnJySllRY0pHR3hIZFFkb092OVIxaEx6d1plbTdJNF9IZ1E?oc=5",
    "published": "2026-12-01T16:17",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "58f2429cda49",
+   "title": "11月の国内新車販売、2カ月連続マイナス トヨタは1割減",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ESHlPZGJqcS05Y0JrVXo1YlR4SU04SzFoTFBYeWdZZVd2OC10bHNfc0FmTFE1anl0dlhjakVicDY1ZUhkVkd1NnR1eTdRX2pZU0F6dkVlRU5FeXNBeEZaUlo5WkVSMlduSWVvMw?oc=5",
+   "published": "2026-12-01T15:59",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -556,6 +853,15 @@
    "source": "Car Watch",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXbFNwak5hVy0tWEN5WlJOaEIyN001UWMtbC15OVFNQkxYVG1nYlFnSDFROURnWFZnaWFMVmMwZlkzV1NqYmtKUTR0aWFOS2xMSmw5My11NlA1ejBnSVkwTFNsZF8?oc=5",
    "published": "2026-12-01T14:42",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "6a30e80713f1",
+   "title": "トヨタのミニバン『シエナ』、第6世代ハイブリッド搭載で燃費と加速性能が向上…米2027年型 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oMjVEeE1oTmNmLU5DX01wMHZ4RVFYeVp4Uy15OWNDTDViZm01c0xzcjZwWTRGN04yRFVGcTd4TzV6bXhqVkVuRGh1Uk9xVDAwWFd0M2hCdkhRV0xhZU55TENnS3h3a2pJVVF6dw?oc=5",
+   "published": "2026-12-01T14:22",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -672,6 +978,15 @@
    "title": "トヨタ自動車女子バスケットボールチーム「アンテロープス」カフェ＆ダイニング「cafefe（カフィ）」に来店！",
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hRUVIWGlWYk03WEgwMWpGQVNPRjhJX0hKOElhc0wtQWpxTXdQeGdYQnJycjFwQXlHbWxHNWFabnNreXpid1Q2QUt0Ql90REk5d3VIVkRtU0VTOFVrekNLcVBYZV9lUnda?oc=5",
+   "published": "2026-12-01T01:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "0dd25890f4b6",
+   "title": "トヨタ自動車女子バスケットボールチーム「アンテロープス」カフェ＆ダイニング「cafefe（カフィ）」に来店！",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1odXNPWGt4Z1FnRDJHVXdqclRGa2lyS00tb3BtMFBBZTJxdEhxV294OFlJbDhRTldKSlZWRHVyOElIZHBUN0QwbGpDcDltM1ZqSW9YYw?oc=5",
    "published": "2026-12-01T01:15",
    "kind": "company",
    "q": "\"トヨタ自動車\""
@@ -974,6 +1289,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "930f04fd2659",
+   "title": "トヨタ自動車東日本とHALの産学連携プロジェクト 学生が「未来の小型モビリティ」をデザイン",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1aG5FYm01WjE0YUNmS05XcTVGeF9aZFVodTdqbTBYYThyQ0NOSDJMMFI5VGZTajA5eG4wRHktVTNFakNGVG8tU2hZUlZQNXpSc1JfaA?oc=5",
+   "published": "2026-11-28T17:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "5f1cfd03cef8",
    "title": "CO₂パイプライン輸送用遠心ブースターポンプの世界市場（2026年～2032年）、市場規模（BB5、BB3、その他）・分析レポートを発表",
    "source": "Newscast.jp",
@@ -1015,6 +1339,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSDJVMGxXdXNxUGpIRVFNTmlJRW5rY1FVM0E1bUtKN0t4alNjRmw3T19Sb2w0XzRlQzhZekVvZjAtblNKbnZzV1lXdy1ILTVRMnRRa2xmVUkwS2F5YXQ1RTIzY2o0TXphYWZjbFk2Q0cxU1NKck9KZEEtLW9EWUE?oc=5",
    "published": "2026-11-28T11:32",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "17a00cbac0b7",
+   "title": "トヨタ、10月世界販売4.6％減・生産8.1％減 中国不振続く（ロイター）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DNHZoakFRRy04YUpJZDhKYm92NEIxY0c4OGlVZG1EWGNWaE9TYzVhNGFjQzFZYXF6RDA4Q1g1ZlhMbDYtZnVNTzZfV1BUTE1XaGpQNEtvdFJBZU1kbVhpMVJCdWdwbThwR19xVkk2TVFCVThwd1FqOG5lcWc5NlU?oc=5",
+   "published": "2026-11-28T08:17",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -1244,6 +1577,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "058e5b6a6cf1",
+   "title": "トヨタ、10月世界販売5%減 電動車シフトで中国は9カ月連続減少",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XcUVLLVdhTjlFbGU5UmJFeGJ1Ti10Q0RweklHSk9JX0ZEdTl3a2hMQnNpaEtuWS01aVgzX3UwQThMSko0Z2FFcC1HaTQxU2Y1dHZMQ19sY2NWUEJHZXR1bEtCYXFXRVc1WkJONg?oc=5",
+   "published": "2026-11-27T13:30",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "84d596f11081",
    "title": "新世代ロボティクスと自動車メーカーとの関係は？…ヒューマノイド、フィジカルAIなど、11月の注目記事ベスト10",
    "source": "au Webポータル",
@@ -1397,6 +1739,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "f2c1f3466ebe",
+   "title": "トヨタ電池工場、３度目建設延期 福岡、ＥＶ需要見極め",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DX3pRV254VnpVcUFnWDc0ck4tcmdGM0Y1YjlsWnBGd0hfd0p2Wnk4cXBMMHc2UEhIZkZiWVFVRklBTkdoUURvRW5DbEszalF6UTFrNHNNZXhmM2ttZFFYYktyZjkyR0E?oc=5",
+   "published": "2026-11-27T12:16",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "b34f59fbb185",
    "title": "「EVバッテリー需要見通せず」トヨタが工場建設を再延期 知事「完全撤退ないとの認識」 福岡",
    "source": "日テレNEWS NNN",
@@ -1456,6 +1807,15 @@
    "source": "新潟日報",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56akFLOXRKWUZEVGladFdaRGlCeDhib2NYV2dtRXlfVklLMlVZRkRocllqT3RyWXI4eEdVZmU1U3FFeHBLb3NpNTlORnhMWEJUSEJ0RUt2LVBKM2M2TXc?oc=5",
    "published": "2026-11-27T11:24",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "6b366e10ee2e",
+   "title": "トヨタ、福岡のEV電池工場延期を県に報告 知事「やむを得ない」",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBd2NWaFd5UVpmZXRnQnhIZ3JVMUpmQnFLLS01QlZHWlBtR3FyYWpLM01HaTFhd1ZoRG5VNjFuT0dTMkZzTTFJLV8tWkZYZ3ljYno4WGt5SGR1a2E0NE1famQ1OS1hZmtNNFhUTw?oc=5",
+   "published": "2026-11-27T10:53",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -1762,6 +2122,15 @@
    "source": "レスポンス（Response.jp）",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUFJBd1VSRlplUUp0SUxDTVJILWt2NWhad3dMY1ZYbUFVS2QxUTdrWkJIYlRyUDQ3QUZIMXNxX2Y0bEN6OTdNLWJKZDhYSXhwVTN0UXUxd3dJYjRlZGlUelQ4cFNmWTVYdEFtZVRZaXJXYXZsRmpBNkVGZ0NuaU8yNFQ4eUpYenl4MlY5WFhZcw?oc=5",
    "published": "2026-11-26T19:30",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "8dbf69564d60",
+   "title": "新しいトヨタ 4ランナー登場！──GQ新着カー",
+   "source": "GQ Japan",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ISlFPOVozbmppN3doUnpyTmhwbHdJZzlzX1lNSFJFOTlHZGNuSUFHNjJXTWpLMlB2WUd0SUJva0htRWZMdENNSlVnY1lqdDM2dDJmMnpFRUh2azVzemhiTDdmdjF1RkVMaDQ4VnZLNUNyRmpZOFhr?oc=5",
+   "published": "2026-11-26T17:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -2563,6 +2932,24 @@
    "source": "レスポンス（Response.jp）",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjNCdGZtcUExTjNFOXFuVVotczN1VFUycV9sVlBvYklNRUZvb0Q3TTNuMjN4VFhvNmN2TThNczJsWVg0QjZib2FoazVsRUgzb1hfUkk5M2NoWWFEM0paakxWb0tWREFjLTlqdGNvcEIybWVMUWFXbWJRcHA3c09jVWZSM2JpbW50Q2REVVVEeHQ?oc=5",
    "published": "2026-11-24T19:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "53349542913d",
+   "title": "トヨタ×BMW「H2 DAY」、12月13日に愛知で開催…両社の最新水素FCEVが登場 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ScjNTSnNka3o2Vkk4ZzA0S1dEdHhPaUtUMm1qRVpwNzB1NldrU0FKWkoxWFF4dHQtcTEycDdiUkp5QzdkN2JLUWV6X3hVc0tfckhEZnlXR21DYndvOTZ5clpFRWstdmQzd3BWSg?oc=5",
+   "published": "2026-11-24T17:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "83e5cdd70cfa",
+   "title": "トヨタ×BMW「H2 DAY」、12月13日に愛知で開催…両社の最新水素FCEVが登場 2枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS0VWOHRDeVdjSEYwWlFaWFc2ZG4yY1NWUkdiYmJzdzY4ZG9KQzd0QkxLTUNaYnZ3Y2ExcmtzNkVZZWVHUUJWWHRnNFV6dzQwZG8xNFptZHdiWUo4NnVqcXRFRE5JVkxmNkRrWW5BMXpNeVI5dVBoYXFoTUxuTk9tRnlvZFdBQ3FjZmwwT1RCOA?oc=5",
+   "published": "2026-11-24T17:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },

@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T21:56",
+ "updated": "2026-12-05T00:56",
  "items": [
+  {
+   "id": "8ed04decdb27",
+   "title": "トピックス「日立、基幹システムのAIを活用したモダナイゼーションの取り組みを解説する『生成AIによるレガシーモダナイゼーションの実践』を出版」：2026年12月4日：金融ソリューション",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDZ5WXlDLVBwMFh3dkJ5M2t3QnBuQXl0d0NSbEtHbVpxVjNmcDhkREtuOThKV3RSanpRYzlyc04yNXVVd3ZOM1ZiNGo3ZmJkV2ZORU9VbXBxbmxfdVNFNW0yc0NSUkt1cEw3bWtqSWkzLS1RYXZxNHRuYVlkdzdfbk1qbkc?oc=5",
+   "published": "2026-12-04T11:44",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "eac6a1256347",
+   "title": "日立、工場や重要インフラが受けたサイバー攻撃の流れを監視記録から再構成する技術を開発",
+   "source": "IT Leaders",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZdkMwRG5FYmtWazh5NXhhWURERGlpOUtTQVFVTmxDVUFWZmRTYTgtdjdLc1l4WDNNTHhqTnlsQzc3VHpLWXlVT2w0SlJKSk0tMXZF?oc=5",
+   "published": "2026-12-04T10:03",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "e6b776efe9b2",
+   "title": "「AIの作り手」から「使い手」へ 吉田順が語る、日立の考えるフィジカルAIと現場変革の全貌：デジタル：日立",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQXp3Vk5hMl82NWc3N1pjV0lfWjZXWUhWbXlxUlN6d09KbUloUHpkLTV2NHF2MFFfbjdVQmRuLUo4NlBmQ0ltcE9Oc1Z0aUY0d1RmYXRzbDdzM3BMaHZBUVQtTHl5eUFMSGZPUVMtNERnblhoYjZOeThZY1VmNzBlTmZqbTRmbmRHX2c?oc=5",
+   "published": "2026-12-04T09:54",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "b990fbb538fb",
+   "title": "山口の「現代の名工」2人が県知事に受賞報告～山口市の木彫刻、有馬要治さんと日立製作所笠戸事業所の宮島誠司さん",
+   "source": "TVer",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFTEczb1NpZUVJS3djdDVnOXRoWTZqX2h5TE5BcjY3UDgzU1hfWXdpRVdxU1dBOW1NRFhSU1ZhSUt1R1FOX1Z2WnJncw?oc=5",
+   "published": "2026-12-03T20:40",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
   {
    "id": "282d7f4d9008",
    "title": "山口の「現代の名工」2人が県知事に受賞報告～山口市の木彫刻、有馬要治さんと日立製作所笠戸事業所の宮島誠司さん",
@@ -20,6 +56,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "e461a83d2902",
+   "title": "山口の「現代の名工」2人が県知事に受賞報告～山口市の木彫刻、有馬要治さんと日立製作所笠戸事業所の宮島誠司さん",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zMjFiQkJFNmM1enFFbW4ySkxqSW5ib2JFbUhESmpTM3NQX1pQMjM3MFYzdFc3dUQ2OXdjWGt6TDkzVFR3UnI0VjhQUzktZU5VOVlsSVVnT1ZXdEZhbHgtaGZrckJzSzg4TWljNWxn0gFuQVVfeXFMTzMyMWJCQkU2YzV6cUVtbjJKTGpJbmJvYkVtSERKalMzc1BfWlAyMzcwVjN0Vzd1RDY5d2NYa3pMOTNUVHdScjRWOFBTOS1lTlU5WWxJVWdPVld0RmFseC1oZmtyQnNLODhNaWM1bGc?oc=5",
+   "published": "2026-12-03T19:45",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "0412fdf8826b",
    "title": "スマートホーム市場は、2026年から2036年にかけての予測期間中、年平均成長率（CAGR）11.1%で推移し、2036年には4,534億4,000万米ドルに達する見通しです。",
    "source": "ドリームニュース",
@@ -33,6 +78,24 @@
    "title": "ESDフロアマットの世界市場（2026年～2032年）、市場規模（PVC、ゴム、ポリウレタン（PU）、シリコーン）・分析レポートを発表",
    "source": "アットプレス",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xTm55aXVWNmZpbEJHMHV2ZjBBU2l0YVhjMVJRMHlad2dxalFNdEFSdS1xaUNWYnl5ZnBrV0VGUEZfM29QYWY2bGVsc1JPZw?oc=5",
+   "published": "2026-12-03T16:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "30a4c0997d58",
+   "title": "ESDフロアマットの世界市場（2026年～2032年）、市場規模（PVC、ゴム、ポリウレタン（PU）、シリコーン）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpbVNManZIeUJOSjFDbERiSjdGXzNnTURiTGo4VU9DN1NHbjAzWDdEelI2ajNGTG1GSWE3bUpQeklNbmtKNmNJ?oc=5",
+   "published": "2026-12-03T16:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "7c2f0ccb0625",
+   "title": "酸化銀コイン電池の世界市場（2026年～2032年）、市場規模（＜50mAh、50～100mAh、＞100mAh）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93ZXQ4cnJ4RmM5UTYzeDVuTXNrUXdTUUFVWFd0Z292UUxiRzhpekt0NmZvOHNoT1c4NllNSFF0eGkyZmpiRUZzeGFraWp4QWM?oc=5",
    "published": "2026-12-03T16:30",
    "kind": "sector",
    "q": "電機機器 市況"
@@ -92,6 +155,24 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "c803c5603b07",
+   "title": "日立、重要インフラへのサイバー攻撃の全体像を自動で可視化し、セキュリティ規格への対応とリスク管理を効率化する技術を開発",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJQmdzbDVINDNlRXNXR2hSbTNqSVJfd2tzTi1uV3pQYVFuYzU0Y04tRjhXV2d4Zl9WRWZiaERJVkpSRk12aDllLVNNcklocm9PRDhMY3R4bXhsZVd4QTdycGtoQlplVWJvTnc?oc=5",
+   "published": "2026-12-03T11:00",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "4bba80be2b7b",
+   "title": "日立製作所の事業入替全史上場子会社群の売却とGlobalLogic買収の資本設計",
+   "source": "RAXUS INC.",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2ZCeTQ5NmJwMmxabnM3SzM5Y2MtZDExd1lkUjNFMXp5TkdhdGw1X2VXQWhKRGFuVTZOanMxZ0UtcDZNWWxUZ2w3amxmT0FWT29fdnNXdERUNERmaEpOWFdYQVdLUGFzS1F0TlZLQ3VGWXpqbGFZVkZtOVZVOTF4SFpKRWVBMGtveEtYdw?oc=5",
+   "published": "2026-12-03T09:00",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "a11f01568dd7",
    "title": "日本の船舶機器市場は8.27%のCAGRで成長し、2034年までに米ドル3,069.8ビリオンに達すると予測されています。",
    "source": "Newscast.jp",
@@ -123,6 +204,15 @@
    "title": "八洲電機と日立、東京モノレール向けに列車への電力供給を担うフルデジタル直流き電変電所システムを導入へ",
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqZ1hteFdCR1BaRHFfQ0pveU53dXRlLXBYMDdxbXpyUEJMdlpjc1RDU0RIMkJLWXZzcVp3OXBNSzdZc3ZhYWpXUHFaQUQzYXBGWUFRRDdDQVlDR0dhTk54NFRIRHhoN2QtZXM5ay16RnlWRXQ1X2NDYV9BTQ?oc=5",
+   "published": "2026-12-02T22:45",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "8cef8fa05730",
+   "title": "八洲電機と日立、東京モノレール向けに列車への電力供給を担うフルデジタル直流き電変電所システムを導入へ",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mcDRvMk96Qy1raDNQa0FHc1ppT0ZvaVhzZ3pSOVpsdDY0RGhMRFp3dFdUS3N2N1BSYUFkbVVOQ1c0Rm0yRHlydDRNVklBRkEwODZCSVZJZkRPVE5qYUhVNDhwV0t1RFFORFVfYkpnSndnWlZyaHNQY3VLMA?oc=5",
    "published": "2026-12-02T22:45",
    "kind": "sector",
    "q": "\"日立製作所\""
@@ -344,6 +434,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "30f290ac1eb5",
+   "title": "日立、生成AIと知識網で設計・製造を変革 不具合対応工数5割減の新基盤",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hRV9Fei1RUUtfU19MUkd0Yl93TzEtd1FQYm1vVUY5X29YeDVZUEpUcDA2cnJCZDJTRkt3bEZGSWtlal80aF94OTR5ek4yN3UyT05rSTJnTkhnUlkwQ1BJN2RNUi1EcUhNRVBwSVdHMzl1WDNt?oc=5",
+   "published": "2026-12-01T17:05",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "223a26a2cf03",
    "title": "日立、新製造ナレッジ基盤を提供開始 生成AIで工数約5割削減",
    "source": "Dosya Haber",
@@ -538,6 +637,15 @@
    "source": "BigGo ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41T3N5TWREU3JvclhRVGpKa2xPLWtSTVJnZjJlVHN3Qk5ZM255UUJiNHo0QWhibE9aTVNFcENPRGdGOVpnRFRwbmZWX3ZDMUo1N3ZKeWZrRFcxZEhpdWk1QU1udFppUk04YVhteDF0YWRpWS1T?oc=5",
    "published": "2026-12-01T07:25",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "4e77b5c0ef0b",
+   "title": "“沈む巨艦“だった日立、なぜ復活できた？ 東原会長「約3兆円売却し、約3兆円の買収をした」そのウラ側",
+   "source": "ITmedia",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzRXJCYjNOX3YtZVZMaHRaVlNEV3Izb2NwNUJkRkdpc2FrRnp3SjRSd0ZRTlJyaWZfNTdqVm5XME9DOV80dDJHbHhnWW1tdVJvbmhyM3NxZnZXNE9uNUY4U2hLbUpZSHY0NEkxUmZlT3FWQQ?oc=5",
+   "published": "2026-12-01T07:00",
    "kind": "sector",
    "q": "\"日立製作所\""
   },
@@ -929,6 +1037,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "63893d37e73e",
+   "title": "(株)日立製作所【6501】：株価チャート",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tOWRZTUhGbmJnZUhra3Q2bWw4cHJZLV9RNkRVWHVVa0JCc0hTdEVrWmkyYWdZSjUzYXQyZmI5cHNwUWtrQU5fLS1WRGk3Ql9ydFNaZXdRQi1Mdw?oc=5",
+   "published": "2026-11-30T00:02",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "b8da0f208534",
    "title": "RF試験測定器市場の2035年予測：5G-Advancedとレーダー試験が成長を牽引 - ニュースと統計",
    "source": "IndexBox",
@@ -978,6 +1095,15 @@
    "title": "鉄道車両の艤装で高い技能 日立製作所笠戸事業所 宮島誠司さん/「現代の名工」山口県内から選出の２人が語る",
    "source": "山口新聞 電子版",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PY3B0VHZadmxxRHZrTjFROEdWSGpDX0ZJWnRCMjlkRElMaFl5SUlHZE9SSEl4NEY1Q3MxVGFGYmhoS0dLX29DcVEzS2lXemUwUnFxZnh3eDBsanNIaDJNTnlXRXZ1aElhN0E?oc=5",
+   "published": "2026-11-29T06:00",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "49149500756b",
+   "title": "自律型AI実装で工場高度化、アマダと日立製作所が協業",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHVVZ0T1B4Q0NiM2xOcGFWalFNTk1xUDZqN2hmZVhGcV84bUFkVk16aWNGOVRQRUJ4QzVUYkZMbjhHZnhEYV9Z?oc=5",
    "published": "2026-11-29T06:00",
    "kind": "company",
    "q": "\"日立製作所\""
@@ -1917,6 +2043,15 @@
    "published": "2026-11-21T08:56",
    "kind": "sector",
    "q": "電機機器 市況"
+  },
+  {
+   "id": "73cf13cff99a",
+   "title": "【移転】日立が住不秋葉原ファーストで5000坪超",
+   "source": "日経不動産マーケット情報",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqck8tSWtqdlRTVXZfZkxlaWdKaXFNa1JzekZGSi1pM3UwSHRXckRlWDBoTVJVbWNlWno4OE55YlVidWhnXzZqX2JtSnJEZ0xFRXdUWmNqbmFWZDFwV3VpSGdaaw?oc=5",
+   "published": "2026-11-21T08:11",
+   "kind": "sector",
+   "q": "\"日立製作所\""
   },
   {
    "id": "7f2085471060",
