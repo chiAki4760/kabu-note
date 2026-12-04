@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:56",
+ "updated": "2026-12-05T04:28",
  "items": [
   {
    "id": "70322cfd65b1",
@@ -349,6 +349,15 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xVm9FVHBvTzlQVlFhZzA4dm9uMktYWlMtZkxmTE9La0tTUWZPakJXTEw3d01vYkZHV1haU3ZKb3FuZ3VENmpfWjk3eS1laHpFWTBRcFItWDJhMXZXNnR3UDh6dmhJSmF3?oc=5",
    "published": "2026-11-25T03:30",
+   "kind": "sector",
+   "q": "\"東日本旅客鉄道\""
+  },
+  {
+   "id": "f696b13b3492",
+   "title": "品川駅周辺のまちづくりについて",
+   "source": "港区",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sVVd2TDhhV2UyOUFVdkZza3pXRWtVRTN1MW5jQ3FoYUtLbG5jVEFMa29JYVBnMEY0SDZkenlsdGFzcnp4UUxxMWhyenZoNy1BVzhzWHVzSlI1dzE3Zm1DaWRCVUMzMk16cHdvWlk4VU5XWlp3dFY2M0ZtTFRpdw?oc=5",
+   "published": "2026-11-24T17:00",
    "kind": "sector",
    "q": "\"東日本旅客鉄道\""
   },

@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-05T00:56",
+ "updated": "2026-12-05T04:28",
  "items": [
+  {
+   "id": "d1fef5687a84",
+   "title": "地域経済発展へ連携協定 名護市とNTTドコモ損保",
+   "source": "沖縄タイムス社",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuV0swR045TkN0YXU5b0RtV2ZBa1FOMEozVHppM0VxNU5VQXFnUkNpTW9CbGZTWTlsODNuN0laUW9ySGl4YzBQZk90Q0NvTFowdk9pOUVydG5iTHpCUHc?oc=5",
+   "published": "2026-12-05T03:59",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4b9e07e0eeef",
+   "title": "NTT西、3連勝発進 ソフトテニスのSTリーグ",
+   "source": "中国新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPZFRuT0xiMzQ4RV83VzJlVzlxV005a2RlS2pDeUJINHVUaEV6QXRvdUNNNkhVeTgtcUtHSmFna1ZUYk96YWgyVm9hTVRodG9Ia0poTkxMRzN6Zw?oc=5",
+   "published": "2026-12-04T20:49",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
   {
    "id": "796996542615",
    "title": "【特集】ICTでガス業界発展に貢献、設立40周年 さらなる成長へ/西部ガス情報システム",
@@ -398,6 +416,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "96b5727abccd",
+   "title": "社会人野球 近畿ベストナイン表彰 NTT西・水島選手ら ／大阪",
+   "source": "毎日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40cEJnWHkzVUVtS2Z5dkxtbjRFNEFEdnlvWmVZb3l5MHpKVkQxZl9mLXVEUXhndnV3ZmJrWmFHT2VwTVBaT3dKdnhxMjVYaHNLSHc3QW5RUkZ2UFY3cmEwZWx0MnBlRzk5?oc=5",
+   "published": "2026-12-03T05:04",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "531141573ca0",
    "title": "NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要",
    "source": "日経クロステック",
@@ -497,6 +524,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "544240be234e",
+   "title": "ラグビーのNTTリーグワン開幕に向けた記者会見で、ポーズをとる武蔵のリーチ＝2日、東京都内 - リーチ「W杯へアピール」 ラグビー、リーグワン会見 - 写真・画像(1/1)",
+   "source": "西日本新聞me",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZGFyUEF6U0plUXAyQTNiUVJUQnBVaUFYY0w5b0lSdGhxRDBwYTM1S0RtSllmS2xNNVF4N081V3dYZ1ZQN3d1V3ZKX29OODJIN3hacDVvbw?oc=5",
+   "published": "2026-12-02T18:14",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "7b69b9ee5f47",
    "title": "株式会社NTTドコモ×三遠ネオフェニックス パートナー締結記念「300,000dポイント ブースター還元企画」実施のお知らせ",
    "source": "三遠ネオフェニックス",
@@ -533,6 +569,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "3c469a0e1f1d",
+   "title": "NTTデータ、決済ネットワーク「CAFIS」にAPI接続を追加--セブン銀行が初採用",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUM3hJT19WQ0xCR1JkSG9XT1pXQ1hOWloxLVB4OGhIR1BIWFVmMWpaaUNNVFQ2TFktRXdZQmc3bXR5Wkk0aklyNjlZa0lNSDBCaHJ6RlVmVTY2NENDVTFGZ3dJeWsyTG43U1VSX3F6NTdHenJRU3l4LUVrTHE3Y28?oc=5",
+   "published": "2026-12-02T16:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "d30f5cc836a6",
    "title": "『NTTリーグワン2026-27』メディアカンファレンス開催。全27クラブの選手が集結、開幕前に意気込み",
    "source": "ラグビーリパブリック",
@@ -549,6 +594,15 @@
    "published": "2026-12-02T15:43",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "1d9cd5bb1d22",
+   "title": "NTTインテグレーション、 「Google Cloud Partner Top Engineer」を5年連続受賞 ～「Google Cloud Partner All-stars」および 「Google Cloud Partner Tech Influencer Challenge」も 同時受賞",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrbllKLWdRMVg1MFNaRHdKRjRNVW1YaWdZVVBSc1ZvbjQzV21JT1dFeXlOMU5IYVRFbVJjSzVrZnYwczFvXzNqWjY1QlI2Q2c?oc=5",
+   "published": "2026-12-02T15:00",
+   "kind": "company",
+   "q": "\"NTT\""
   },
   {
    "id": "c1885018f13d",
@@ -1096,6 +1150,15 @@
    "source": "ITmedia",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2dVVFZG53X19TOXhSMF9McDBSODR3RjFKQVJlNGlhY1Q2bjJWdUF4NDdmM3BCUVZwNm1TT01odDJTVnZyTlBZcmNNU2U2bGV2SUljOW9oZDB5aGl5RElOczBiekpDOURFMTZkWmYtNGNIUQ?oc=5",
    "published": "2026-12-01T07:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "9faf5c3689e5",
+   "title": "地域社会発展向け協定 名護市とNTTドコモ損保 沖縄",
+   "source": "琉球新報デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04U0VoenRCd0plWDdyS2hEWDhxMjhzYks5bzZ4aTFaMm8wd05ndVJBSVVSRWtvNjAwRXdHMGtmRHBrdHZlR2RrVDNqd2U0OUFvQUc4VjVZV0YweXJ4b2c?oc=5",
+   "published": "2026-12-01T05:00",
    "kind": "company",
    "q": "\"NTT\""
   },
