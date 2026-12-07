@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-05T04:28",
+ "updated": "2026-12-08T05:45",
  "items": [
+  {
+   "id": "3ffd09798fd1",
+   "title": "本日の【業種】騰落ランキング ＝ 寄付 【上昇トップ】電気機器 【下落トップ】陸運業 [09:06](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWU5WHhXNjEtWXNfS2thRFFFZHl5N1VsWi1mWEYyOHZzSjlfXzZBN05hS0lHcUtYRlRJTGR0M0phNEVvazlaVElWYWlXcU96NF9SQk50eFkxUzhsbjVXLUZXaVVxZ0tWM0d3TjZic2RTNXFjbC1VRl9ZNlBNNUpqYlFGcmI1YmM?oc=5",
+   "published": "2026-12-07T09:21",
+   "kind": "sector",
+   "q": "陸運業 市況"
+  },
+  {
+   "id": "6869aaf5f626",
+   "title": "適正原価導入でドライバー担い手不足に歯止め",
+   "source": "化学工業日報 電子版",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xNWhRUTlieE1sTDVRUVdxbjVLQk0xOWxqSVVyMWw2OGRrZGdaNmR3eDZyWHRzUkRDTjlDa3R5QWdMTHFTejBQUlo2SE9vREdFcDI0?oc=5",
+   "published": "2026-12-07T05:02",
+   "kind": "sector",
+   "q": "陸運業 市況"
+  },
+  {
+   "id": "3a3cff7946f3",
+   "title": "JR東日本がモバイルSuicaの定期券発売範囲を2027年春に拡大へ",
+   "source": "Dellows News",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CdHhKdHc1NGQ1RmpfVGc5bFF5NWlGa19NcmNkamtJSUdMZ2xya3JyZ2tEN1lLRVo0YV9MYWswTGVKM1J4MXAw?oc=5",
+   "published": "2026-12-06T16:08",
+   "kind": "sector",
+   "q": "\"東海旅客鉄道\""
+  },
   {
    "id": "9cc612b65e9b",
    "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】水産・農林業 【下落トップ】非鉄金属 [15:35](株探ニュース)",
@@ -128,6 +155,15 @@
    "q": "\"東海旅客鉄道\""
   },
   {
+   "id": "9d9331edfc5a",
+   "title": "【アナリスト予想】東日本旅客鉄道、27年3月期経常予想。対前週0.5%上昇。(アイフィス株予報)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmc4bHAyM1RyQWxKU2t0RHpWSGFPTFI4OVA1VmRGbm01YjRRZENjS0dwOHBCcmVjQV9ydXRIc19aQ21JeGxJcG1tSEpxZmM5bkMxaWRPMW0yQjFkTWJHUERpYTV0V3d1dXF3Q2dNSnNjUDBOMVR0elExbFFVNlByWVA1OXBlVkU?oc=5",
+   "published": "2026-12-01T22:47",
+   "kind": "sector",
+   "q": "\"東海旅客鉄道\""
+  },
+  {
    "id": "da0682371bf5",
    "title": "東証業種別ランキング：電力・ガス業が上昇率トップ(フィスコ)",
    "source": "Yahoo!ファイナンス",
@@ -204,6 +240,15 @@
    "title": "JR6社、乗車券類をQRきっぷに置き換えへ",
    "source": "Dellows News",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Wc2VNQTIxV2VKaWQyblhkcENrNGlFU0FzUXJrRXZneHIxekNZdTM1WVFpYUxwUEp5Q2ktV190OG5qWGhpaFJF?oc=5",
+   "published": "2026-11-30T14:00",
+   "kind": "sector",
+   "q": "\"東海旅客鉄道\""
+  },
+  {
+   "id": "d5236e9ac131",
+   "title": "JRの窓口等で発売する磁気きっぷをQRきっぷに置き換えます！ | 東日本旅客鉄道株式会社のプレスリリース",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YNDZyZ0dLbmt3N3pPLThmTGVpcGpvRVk4cjUzNHNsWXhzZVF3amIyeU9SclBIRWxrZzliYWxwYUViRVU0ZUdKa3AxcV82ZmdxV0IxSllwUkJlVGgwRzZpZVRzUE1LWDlBR0E?oc=5",
    "published": "2026-11-30T14:00",
    "kind": "sector",
    "q": "\"東海旅客鉄道\""

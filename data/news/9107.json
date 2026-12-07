@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-05T04:28",
+ "updated": "2026-12-08T05:45",
  "items": [
+  {
+   "id": "1c9d4a334d5f",
+   "title": "IMO規制、日本に手痛い再決裂 脱炭素船の先行き不透明",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15X1dJWFpuTjY0dms5RmdBUllFTWhCYWFPcDNwb3djTkcxWlN1ZlAyNUFKejBYMjU2QU01QXhRZWRvclhfRlhVZHJNUHFiS3RLNERXWFRmM2xCVkFkdzRhRXhCZFFKbEFpbnFTSXBvVFFrNHZjSXo4?oc=5",
+   "published": "2026-12-08T05:00",
+   "kind": "sector",
+   "q": "\"川崎汽船\""
+  },
+  {
+   "id": "d78d3b123ca1",
+   "title": "アンモニア燃料100%でエチレン製造 三井化学、世界初",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qcHlSZ0JWYnZ5MjlYUjkwbVZCNF9JRjE1a0tBenM1Rmg5bW1xaGZnakNFWVUxSkJNUWRwQXN5cWlYZndfSVg0T1lrV1hOZU96YnozNnJJYWRMLWNtbjFRSmQ1LW82cG94NjNCZExRY0llMlRJWVFr?oc=5",
+   "published": "2026-12-08T05:00",
+   "kind": "sector",
+   "q": "\"川崎汽船\""
+  },
+  {
+   "id": "bb3cce5f5a17",
+   "title": "川崎汽船（9107）の邦船3社ONE統合と川崎近海汽船完全子会社化・上組提携M&A史",
+   "source": "RAXUS INC.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lUERVUFpQZmhKU2s1Vm5pdGVGbktVdlBRV3VISW01SmJVanJ3anA2RkpWTnlBYUZ3cUJpaEZKYkV0UEVfSEJNU1BQXzIwdU5kZkdOTzhqMlpTUGczckd1cWpPeVZCTGRHZnFiT1M1d0t3TDJpMGc?oc=5",
+   "published": "2026-12-06T09:00",
+   "kind": "company",
+   "q": "\"川崎汽船\""
+  },
+  {
+   "id": "1bcdc3fe6eea",
+   "title": "NX HDの欧米大型物流買収史 cargo-partner減損と加Metro約2,070億円取得",
+   "source": "RAXUS INC.",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zTllMU050NHk4TGFKVVA2TEFiOWFXNXM5d3VRYlo3dmUycnR0aUFoT0hUQTlXT0xmY2V2QVFuUlg3aFV4OWxGbTNjakhCZ3JCTEpOanM4bkpvS09PZE11RFRPV0NCZkg4VERpVVRsR01tSkdoOUVCa2ZVTVdtREE?oc=5",
+   "published": "2026-12-06T09:00",
+   "kind": "sector",
+   "q": "海運 運賃 市況"
+  },
   {
    "id": "389d26942ad8",
    "title": "川崎汽船／カタール向け新造LNG船2隻を命名、12月に竣工予定",
@@ -36,6 +72,24 @@
    "published": "2026-12-04T07:16",
    "kind": "company",
    "q": "\"川崎汽船\""
+  },
+  {
+   "id": "699b92f1b585",
+   "title": "川崎汽船など4社、カタール向けLNG船2隻命名",
+   "source": "日本海事新聞 電子版",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tR0hHbk9WMkFTbFFlV21iRGIxR3dsWHZ0aDdDTHhBOGlfeE1LektQTU9GRVZ5SkdwOFpMSF9DYkdEY2dHMk1Cak5tdmo0MjdlUzdhNzVB?oc=5",
+   "published": "2026-12-04T00:04",
+   "kind": "company",
+   "q": "\"川崎汽船\""
+  },
+  {
+   "id": "d77f998c61b0",
+   "title": "買ってはいけない高配当株？やめとけ・おすすめしない理由とJT株",
+   "source": "かぶリッジ",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ISHZwUVo5dHUzZXNaWVFNRDJPaWNJZ0t2bm1zZmgzVl9yMWNsYUtZbDhkZHJDdGE3ZjhNY2FOdU82QVIxaFF3TnFXbm0tamxoUjVYY3NZZS1zX0twYkI1aA?oc=5",
+   "published": "2026-12-03T17:00",
+   "kind": "sector",
+   "q": "海運 運賃 市況"
   },
   {
    "id": "8891cb24f8d9",
@@ -440,6 +494,15 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wXzg3VHlZZkQ3TGg5RnBuOGFqU0pFN2FYYUNRaWg3djFrVEJwX1BzUFhBX2FKU3ZGbHNKMG1oZlVvQUw1b2k3VXM1UFVEaUFvQmtFVzJUTXp1T3VIbE1YUQ?oc=5",
    "published": "2026-11-24T17:00",
    "kind": "company",
+   "q": "\"川崎汽船\""
+  },
+  {
+   "id": "53e0443c7cf8",
+   "title": "世界の外航海運会社ランキング 日本は何位？時価総額TOP30（2026年11月）",
+   "source": "Reinforz",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JRWlhUU5CSDVzVGZwTmZfT1V4QzdSdjl0UE9CVXdtSTRFSnlXMDN3Zm1ReUFNVG95ejJ1Q2Z0MGFCN1ZIQ0xCOVBuTnl4QQ?oc=5",
+   "published": "2026-11-24T17:00",
+   "kind": "sector",
    "q": "\"川崎汽船\""
   },
   {

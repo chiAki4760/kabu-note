@@ -1,6 +1,384 @@
 {
- "updated": "2026-12-05T04:28",
+ "updated": "2026-12-08T05:45",
  "items": [
+  {
+   "id": "1c6727c354a9",
+   "title": "キオクシアが巨額の自社株買い、カナモトは中計前倒し達成・増配/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月7日号（ダイヤモンド・ザイ）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tMUwxUmc0SEVfYXN4RWpiUHJhVEU3X0R0dklQM3VKUE1tekRXbXFGd0ZHNUl5SjZyUEpZZVRoM0lzMFU3Q1RQRXNjbXpoSE9JV29jMEd2ZlROdFlJOGR0eUtYV1p5SkNoelFMS3oxb24zemtjSVY1Y0RkdXgwYjQ?oc=5",
+   "published": "2026-12-07T20:10",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "f08f4a51f222",
+   "title": "キオクシアのAI向け売上42%増｜マイクロンは66%増",
+   "source": "CRYPTO TIMES",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hMHNmM3c0V0N5OXNhY3hWYWxjLVNGd0xCLXpZbDc3MzZDNWZWeDFIV0R1WEtSdVB1VGx3M1kwb29QOWtJemQ5d1U3bDUxcDVFTklYTlBMVFB3bVp3LUFReE13NkUtQzVZM2JCUjFUdXJOSms?oc=5",
+   "published": "2026-12-07T19:35",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8f4de74334e2",
+   "title": "象印マホービン、埼玉の厨房機器会社ネクストを買収 業務用市場狙う",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TYklkOGJId2RqdnJ2b2NhLTRxV2xhdDAtdUVYN3dFT1UxMlFkOXVidnZxMEIxTE5wRXkybXB2amRDelZ1eGo4ZVNtdkpYTjNoV0luaXpvU0pwU2NmaF9ROXVpc3IySk9lNFRETw?oc=5",
+   "published": "2026-12-07T19:09",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "161bb81d958a",
+   "title": "日本の円筒形リチウムイオン二次電池市場規模と動向",
+   "source": "pando.life",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CUWttcVdyOWJNa00yVkRrZW95VThnTlZQdzVpa2tSTzJBMEo2TDlnUGgzeUROSkE0dEVZclI0M2RRSHNvNTRZQzNB?oc=5",
+   "published": "2026-12-07T18:02",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "e555baf8c7c0",
+   "title": "キオクシア：自社株買いはインパクト大だが、目標株価は維持(トウシル)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHpjYWRkdTYydzc4ajRfLVhyOTdsYnNmWFRRelJSNFRjQU5kVmh3ZzBSUEN4UjVqMjlfRkJfcWx4X2cydkR6ZTFpUnk0M0JXVlF2WE1DSmFJRm1Pc0NucV9pZ1pBdzNzMHJqODFNV3YyQUpWcGhibkg2S0ZrWWRzUEN6czVCUWc?oc=5",
+   "published": "2026-12-07T17:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "fd06316cef97",
+   "title": "話題株ピックアップ【夕刊】（1）：ＪＩＮＳＨＤ、ビジョン、キオクシア",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tby03NzlPNUdLMmNPSUlxU00zeEZHVFZsSGpISXROeVZNdEg2SXZ0T1N5TFR6LWp6aXh2TGhPd1ZrdTlNN0JRMXY0ZGhCMjFhVFg0VW5RcWV1MnFaT2I2Uw?oc=5",
+   "published": "2026-12-07T15:47",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "0d0bfeded643",
+   "title": "半導体株、エヌビディア巡る報道に揺れ不安定、キオクシアは大規模自社株買いで大幅高(ウエルスアドバイザー)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWV94cGZwZnBNSmhpYWYxVC1pMnc3TEY2RVBSZURXbjNDNEtZSVdtb2JRRVVPUF9Rb2VyRURNeWZfamNKNGlsTW11SmpIWlE1YXBoVmNMZzllLUhPMk4ycXdJQWZQM2JaVndoQkQxQ05DS2pQLXVPMzR2OTl2ckJQMUhHb2RJMWc?oc=5",
+   "published": "2026-12-07T14:27",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "cf770b54a360",
+   "title": "光パワーメータ市場2035年予測：光ファイバー整備が年率5〜7%成長を支える - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmtMTVhVckpIcTAzTjR3OUU2eC1MYmJfMEhqd2RsZXFvU2NLbVhYc1hPb3lkR0FMbV90bmhfdnlCTzhkZVRFS3phSTdjaHNGUlU0R0xUZTd5bm1pbTNKcUpTeTN2MlZfM1pzWi1EaVF4RFNwSFBvREFIMjczVzIzTFplUWtGdHROaG1GYk9ScTRPSWFhTDJkY0huQXlhOVpJUTdEdFEtY0JDZXlPYlNMTzhnOUJtdGtjM0s4bVpQYmFOUUVXSC1PdzVfRQ?oc=5",
+   "published": "2026-12-07T14:21",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "85803d53e64b",
+   "title": "エヌビディアよりキオクシア、25歳投資家が唱える「HALO」戦略－常識外れが武器",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WeGkzOWhKc0JmRTAzcUZVdGdxbWN5enB4NlpwMU85ZVRxVFRBUGtySWNhY3NNT0lGZXBERTVEUEVnQ3FHcEU1RlFxZUlBc1llUmhiZG1iXzlXTk5OZVJ5dkUxMHRmaEc1Snl0VGVuaFJBbnp5OEs4?oc=5",
+   "published": "2026-12-07T13:47",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "aac806ec1c4f",
+   "title": "自動血液ガス分析装置市場調査会社が贈る：売上規模・調べ方・分析手法",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50dW9URUJPOF9HSUlqb1duUFQzY3hZSnh1dTdWQUlaeVlEMjVOamVzT19MeHhUeml1b3ZfalZJekNITTVPUU1lUTFPbEtiN2M?oc=5",
+   "published": "2026-12-07T13:45",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "9c9236b7899d",
+   "title": "アルミナ系放熱フィラーの世界市場2026年、グローバル市場規模（ナノアルミナフィラー、微細アルミナフィラー、中粒径アルミナフィラー、粗粒アルミナフィラー）・分析レポートを発表",
+   "source": "ドリームニュース",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DZ1J1NDNrbWpYZkhVR0IybEN3S0hESy1WSFB3bTlPT1ZhYW1VRTFQa1pKWUtiNjdnejZnYmxhQ280MGdBR2FVSUoyVkFfX3Fac3Mw?oc=5",
+   "published": "2026-12-07T13:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "e7aadc89f79f",
+   "title": "マイクロコントローラ（MCU）市場は、2025年に412億米ドルと推定され、2036年には1,031億4,000万米ドルに達すると予測され、予測期間（2026～2036年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBySzEtejU5aHRwaG9pU3RZQlBGTEtRR2NqQjBxS2NuMDg3Z2NZZnJoSFhyZkJFbnBIYjc4ZnIwZDVYczNpdTQ1LW1ZbDlVZw?oc=5",
+   "published": "2026-12-07T12:48",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "c448b8e53a81",
+   "title": "マーケットリサーチセンター、ガス漏れ検知装置の需要予測を公表",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mS3pMOW5DN2VSRU5MeWR4eENiTFdmSnFmNElBQS1EdFJEWTVmT21IMVVaR1Z4SU5EMENoTk5oYzFsRldmODQ2cDFvSE5KSVN5dVpOcDI0STBtOUVlTTBwX1pmT3AzUQ?oc=5",
+   "published": "2026-12-07T12:03",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "2ab212bc51ad",
+   "title": "キオクシアHD株、米上場前から店頭で預託証券が売買 ブラックロックの大量保有報告書に手掛かり",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9taF9wMHBHN25odVpwYlNLNFJnekgtOTJXS1A4UHgyOW5xX091WDJsZmpfOTBJSFFIblE0QnY2eFhiLXczUlpJVHQtYlFRLThkMzRpVGFn?oc=5",
+   "published": "2026-12-07T10:43",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "786adfdf0553",
+   "title": "キオクシア---大幅反発、大規模自社株買いの実施を発表",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhMy01Z2N0elkzMk5yeXA3RUU4MTBHMjNUU1dIZE53ejZkZDJCYU1lc1BNWk9lSkc5NUJFSEVTVlduNkFwYkM3ZzBEUVc0b3A2UUNwU3NQNTJobE1RbjNXYg?oc=5",
+   "published": "2026-12-07T10:23",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "f1a74ca9fcf6",
+   "title": "キオクシアHDが大幅反発､2.2兆円上限の自己株買いを好感",
+   "source": "四季報オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rcjMyWEhUTHh0RkhzTUlVRVdUb0VOUW1UanVCaDRocnIzV1VIeEZMV3RxNWg2b1plSjJSSFNycG5ST1BJTnUyVk1vV2ZKTVg3TE5saGxucw?oc=5",
+   "published": "2026-12-07T09:47",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "48766c893f2d",
+   "title": "SNS Insider、複合材料の需要を風力など用途別に予測",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tc2stY2tQVk9uVW9ib0NGbFNoVGRYVERKWWU0NGkyc0RyX3lBTTRENlVuNmlRbWRSekFYQzZ5bmNVcVM1QkR4VEdvcHNKX3hFSjlfcjdUYXRhU2ZDU1VHeUh4YVp6Zw?oc=5",
+   "published": "2026-12-07T09:46",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "3ffd09798fd1",
+   "title": "本日の【業種】騰落ランキング ＝ 寄付 【上昇トップ】電気機器 【下落トップ】陸運業 [09:06](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWU5WHhXNjEtWXNfS2thRFFFZHl5N1VsWi1mWEYyOHZzSjlfXzZBN05hS0lHcUtYRlRJTGR0M0phNEVvazlaVElWYWlXcU96NF9SQk50eFkxUzhsbjVXLUZXaVVxZ0tWM0d3TjZic2RTNXFjbC1VRl9ZNlBNNUpqYlFGcmI1YmM?oc=5",
+   "published": "2026-12-07T09:21",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "434eecf8fde6",
+   "title": "キオクシアHD株が大幅高、2.2兆円自社株買い－還元巡る懸念払拭の声",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1pLWFhYMXlrVXBQbGZQcERSUF9WbWxaTjRqdFRrdi1HYi1yV01fZFFhUzhuNFRWVzkyM0FqSm5aSXF1Xy0xRlJtbU92Q3BQN3o5TExZejVIOWpGU0NqV1FYVExHaFBvbFJIWXh5TXVycG1nWlNYbllaNUxBQ0tCWjByazN6eURwaHllZXpR?oc=5",
+   "published": "2026-12-07T09:13",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "c0a8dfb2e91d",
+   "title": "キオクシアはカイ気配スタート、最大２．２兆円投じ上限２５％相当の自社株買い",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kTGtINGptaTdDRWJsYUFMU3hZX0FRR1NZcXoyYWNaUDY3SlpZcWZRUDY1UFlzNlloeEdwbGtiM1dmenBRMGFxdmFzQVczSklYNlE?oc=5",
+   "published": "2026-12-07T09:06",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "d68ea3d6c19e",
+   "title": "＜特別気配＞ キオクシア、レーザーテク、コクサイエレが買い気配",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tODd0d1hZbTZhQ0RQbmZyQkxWVm9VNjl5dTYzNThabnJoMWhEU3BpbnVoRmZPVVotZThob0NXRWtGbjFiNndYaVo0NFQzYjFJbTFucXY4RzVwQmVEYVptYg?oc=5",
+   "published": "2026-12-07T09:03",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "54162cd968ff",
+   "title": "キオクシア AIの高精度視覚認識と説明可能性を両立する新技術：NeurIPS 2026に論文初採択",
+   "source": "EE Times Japan",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wak5EeUxta3EyczZXaVQ0anhjWXRNcEdsZm5ObUo4NnN4MDkyMEkwekxlUkJ5N0xEd1A0aXNXNDhKRWE4Tkp5YnMwVlN4TURTM1dCcjc1TTkyVlhIQ3oxZGJYeDBENW9lbUhnZGhpOA?oc=5",
+   "published": "2026-12-07T09:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "9c9424f6a486",
+   "title": "景気動向指数やキオクシアの自社株買いに注目(予定と注目材料)",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SSVUwLXFLdXY3YmxBTi1fM0lYckZaRkJWTXFTQmNlcXEyYk1nbExmLUJZaWJSR3g1TkZEOUNWQXl6ZmFBUUZDeHBoWnFEWWZDZHo2WUd3?oc=5",
+   "published": "2026-12-07T08:20",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "467e8419d707",
+   "title": "キオクシアHD、SUMCOなどが夜間PTSで値上がり（夜間PTS注目銘柄）",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LRExnU1I2cUtZOG1VVno4ZVJhZG0wNlk3elZNVnBBSURnS2g3dXpjSFJDQ3lvYWhpWU1jSFFDbU9oWXBFTDRYMEdYekFfVmhCNFc2U213?oc=5",
+   "published": "2026-12-07T07:50",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "5e2518ba2707",
+   "title": "今朝の注目ニュース！ ★キオクシア、日本ハウスなどに注目！",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBORDNFYUdIMEdzd3hlb3NZeG9wWmVwOU83dUJ3Rk4wczBPQThiR0REQmdfNkFSVTduNDc3YTF0VUdDRkpvNzM3NklKcDZyOFlGZEl5NG9QV2pPUGc1bnNSRg?oc=5",
+   "published": "2026-12-07T07:30",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "ff8db03eebc0",
+   "title": "日経平均、大規模自社株買いのキオクシアが支えに（先読み株式相場）",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PUTR6ZVU0RncxZDhrazg3OTYySER4a1VSblh5SVJ2RExWd243aFhsa2JVMENsd2xhcmRhaVlRWnVRWk96NUxWblkydjBjWTlOSVlhVzhmT3RoR3c0c0lZQnFwUW5NaGZYNjNmSw?oc=5",
+   "published": "2026-12-07T07:30",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "34d966e1e2d5",
+   "title": "バスバートランキングシステム市場は2032年に約100億～120億米ドルへ拡大予測 高密度配電と省エネ設備が焦点",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tTklPSkNyakQzeFFZdWtLN2hXQnE2WnJWRlFOTnBrajFmZ3NsUDhRdTR0M1U3X18tb2tPUlV2M1ZzdXR6M3Y3TENGVnJZbzZiaWtnZDhUYUJBODQ3VjI0SA?oc=5",
+   "published": "2026-12-07T06:45",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "ad8199c262ee",
+   "title": "工業用転換炉市場2035年予測：グリーン鉄鋼とリサイクルが成長をけん引 - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUHQ4Z182SV9xXzUxbkw5UnBHT01rWU9CSFNmUnNPSlVVYldiRmRaajcxejJNSEJEbmlnaW9oSFEyUFh2dG1TOXpzbEJhS1RhZTNXb2M5WVlMdUxJMGFzU3NKc041T1hzeUh2bllCcV9OYjB0MVlzRWUySGRiUjR5YnNKMTZBVndKVVdYbnNtbzlOODNESW9VMmJsc1drSUtSRlcwYUw0WWgwaGNTV0FsV0V3OFRDNjhOejFpc1ZMdzRJX0RaTS1ueUVTb1ZaQTJDT2dyZkV6NA?oc=5",
+   "published": "2026-12-07T06:01",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "088dde47c731",
+   "title": "キオクシア、目標株価の引き下げ相次ぐ 大規模自社株買いに注目も",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRThGLWJnNHlnWGI1dFhHOENUb0xRQTQ5QTN1TlRZaVhXR0dadlZPTlZiVXBFZ0luOWZxcUxqdldTTVJaNkgxOTRSdjRnUzYzN2VnMmswVkx6MmtrbDBaX0dnZXVybmg1V01JUg?oc=5",
+   "published": "2026-12-07T05:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "aa13b571ea30",
+   "title": "マイクロ波発生装置市場2035年予測：半導体プラズマ需要が成長を牽引 - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWE1R0RLR0ljUzlCVlRsMkNNSFVROWpydzQ1MzllUnY1akpfaF9YU1N6RmRodTM2WGI1ZFBBWUlhSFo5VXQtQUt3ZVNDZzBGalBHMk9TRlpONjFSUzluU3BxUThHVlkwVXpmWHNhb0cxSHRDQ3BSUjZYSzhRc01NWEs2Nk15YlFMbUV2Vk93Wl81N0VVVUhheDBoMXB0SDk5d1JfUVhwYkQ4QWhEMHc0WUt6TW5YZw?oc=5",
+   "published": "2026-12-06T23:06",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "a7c8ca523193",
+   "title": "キオクシアHDの自社株買い「発行済みの25%」はあくまで株数上限 足元の株価なら14%程度",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qTWJDcmVKMUZ2SU8yeU9vWGliYlF4TGxWaW5STTVBSHhFeV9sWXdyeUFsSG1qZGpIeDg5azY2SV8zY2NNX20tVmNRcWZoZ3Q3OEZCRTNB?oc=5",
+   "published": "2026-12-06T19:06",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "987793a79a0b",
+   "title": "ポータブル哺乳瓶ウォーマーセット市場2035年予測：旅行需要と共働きライフスタイルが成長を後押し - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF0dnBReF8xYXRHWmFTUGIwUjhGeEJZV0tLZ0xKWUxhbzlKZjFkSjU0MUNINk9PWHlJNU96MTJsb0ZZRnZtN2JkUUVseF9ST3ludkQxSFo3WlB4ajdfX1d6SjV2OHFRUklwYndnUnY5Tm1EN0NSUnFhZ3ZxS2J2bDRrb1JSTHd4b1dPWHZaU0lsaTdHZWJvVzRqVlhEb1RGelRlV3lhSnZjSHlURlNhMkZEMTMxZGYtbHBzRlVXbVlRNkk?oc=5",
+   "published": "2026-12-06T14:31",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "a2d6877d8a1c",
+   "title": "信用残ランキング【買い残減少】 ＡＲＣＨＩＯ、キオクシア、ＳＢＧ",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1c1pMQnVkWWozeDlZT3dENnNNWnF5ek01U1JzVHZPaG9ZV1FuU0FPYU1NRzVwZ1BIZnMxcUJ4clY4aUpBcllVM3BCa0E5VlgtS1E?oc=5",
+   "published": "2026-12-06T08:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "0d2c9bd2f464",
+   "title": "マトリックス支援レーザー脱離イオン化システム市場、臨床微生物検査の採用拡大を追い風に2035年までの成長を予測",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeTdiSEp2UFBNanowbmtzZlJpT29ZWk5iTDRHLTdJdDk5N28xN3JXb1pZQkZqT3lpbVpJVEl0ekgwZEVOeGtiZGFJZG1fSE5wd2c4UjlySmRhdG1DTkE5VVhqdTYzQzl6TG9weWVtYnBydk5BdWU4NXVXLWFNS1Z6Z0d4ZXBwY0laVkhyVzA2bmoxWWc0UDZuVVBwRDYyNFZzRnB4VnhKSVFibHpXN3ZFUUl3VDJXTWJ0aGxQSWFLMmR3VlAtVnd1ZDRMUnh2SURiZ2w1b1N4Uy1pS1ZTd1RMMHZNSQ?oc=5",
+   "published": "2026-12-06T03:21",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "660c684a2bce",
+   "title": "蛍光電子腹腔鏡システムの世界市場（2026年～2032年）、市場規模（シングルチャンネル蛍光、デュアルチャンネル同期蛍光）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HVDdVeUZMdXNfU05tbk9DZm5nNWc5Y3lxSGswQXdreFJ2c3NxUDNPXzQxa2Y5UkVHcmtyQkhrdXU4cmwybHh6S2E5Y3BsbzQ?oc=5",
+   "published": "2026-12-05T17:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "68aeb03be924",
+   "title": "今年「日立株」を売って“利益50万円”の夫が「含み損30万円のキオクシアを年末に売れば、税金6万円戻る」と発言。でも大納会の前日“12月29日”だと、相殺できず「還付ゼロ」に!? 知らないと大損する「受渡日」の罠（ファイナンシャルフィールド）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTk1ad0xVS0FHbTlrQkxQaFNkbWlKYTR6OTd2NUZEb21CTFBXalFsMTJtaG5nZnFVeVBsbEtFUmIxYy1sTGI4SnBoWDNtMTJWaWI0UWFCYzZyazE1bVppUjlHSjVPYXhRX1g5TV9tYk5kbVVzaDJ1TlJNclFvdFU?oc=5",
+   "published": "2026-12-05T14:10",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8c00470adbca",
+   "title": "空圧式パッド印刷機の世界市場（2026年～2032年）、市場規模（モノクロパッドプリンター、マルチカラーパッドプリンター）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Eb2R1VUpsSERzUFNhRDd2WVN2dFNOb25Gdy1obFhsQ2ZyWjZzVkdQaG4zYXd2UTZhMjFhQkVnV01GNzRDaHExTHQyQTlhdlU?oc=5",
+   "published": "2026-12-05T13:30",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "0b6832a0485a",
+   "title": "キオクシアで考える｢順張り｣と｢逆張り｣､個人投資家の得策は？",
+   "source": "四季報オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Na2J1bnJYZFFvQTNWR0JDUWdRZy1VcFpMOUs3Q0lYU1hkMEktdGFOdlZFYVNzQVJERDItaWY4RjBNZ0VkbzBUUzlObG52Q0dtZXExeTVQaw?oc=5",
+   "published": "2026-12-05T12:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "6ad9eab4506b",
+   "title": "電気生理学的治療用デバイスの世界市場（2026年～2032年）、市場規模（診断機器、治療機器、モニタリング・分析）・分析レポートを発表",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWtPOElkQ0UzeDZMT2lpWkVBWGlxUVRTNUxuSmxVM3R0VjhzM3laenVLYkJjNGpsb2QzeHYwVUZSREIyV3dyci0wUjZnYTNhOWlsaHVWWmFuLU5TMS1EYmh3Q1UxRDI3Y2xCMEhGNzdXSlJrVTRIRXg5blRpWG01N2dPOWR5NkxYVzJhTTJqNS1oUTZjcEltS01zRUtTeGlsd3ZpR0NaSTZSdFBjU2xVOVVSSVBybVhGREU4VGJmN1NtbmVyMWc?oc=5",
+   "published": "2026-12-05T09:30",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "a170a583e672",
+   "title": "サンディスクは1.3%高で引け、ゴールドマンが目標株価を引き下げも買い維持、キオクシア上場が視野に",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uWGVxZ241aEtiQk9GY3J2Tm1wQWx5UzVWSmhyY0Q0ZFhGcG8tWU55TnprQ2dMSjdxWGJNbjZoQ3luRkgwTW1jUWlSSnExcEtTeGJvaXJjOWkzSzVORzh4SXBXVUVrTmF2OFF6VW0zb3ZrSWFK?oc=5",
+   "published": "2026-12-05T08:05",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "ff56c400ec6e",
+   "title": "キオクシアやスカパーJSAT株、ルール破りナンピン買いで損失 - 日経ヴェリタス",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqMk5kRVpTSG9wbUpiXzBSMC0zMHFkb1dJdGVEd3FLNXpkNDJTQ0duUnNVY3hJcWsxeVRSRmpfeUZzWGhZN212WG5QR3d2OWVkdFZ6NS12VkRraUpib3lWS2xGLWd1d1dvUlNpejhXOWgxM3c1QkdqNEdncHBvZw?oc=5",
+   "published": "2026-12-05T05:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "21cffd8f671f",
+   "title": "キオクシア、2.2兆円の自社株買いと米国上場を発表 株価はピークから7割減",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UWmp6NVlkZXZFY3NmWXpBZWpIYzJiUWpQdHpzUDFxNEJXMmNCV3VDVzJ0czdteU5nbHQ1dW1QUlZ2ZDRFMVVuRE9aNUY2d2gzN3FieFNnV2hXTEZUc3Blc1FkZmlOd3IxeGI5UU5WYkU4ejZx?oc=5",
+   "published": "2026-12-05T03:15",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
   {
    "id": "dc39bb63fe98",
    "title": "キオクシアがＰＴＳで急伸、上限２５．０％相当の自社株取得枠設定",
@@ -34,6 +412,15 @@
    "source": "BigGo ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56SWtydzNYd2hOaGpMSlMzSkVDbGhTOU1oYlFwbzZRbDNOeGJXRVc2WmNpcE15RUdLdUVqYXM2SzJIbmZlMnpaZVktMHViYVFaTnRKSlA4a01hUHMzLVNsd1NzT1ZfTWdERlB6eENwaGRLemlJ?oc=5",
    "published": "2026-12-04T19:35",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8b8739dab9b4",
+   "title": "キオクシア、上限2兆2,000億円の自社株取得枠 発行株の25％、米国上場へ書類提出（ビジネス＋IT）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85UHlGOEthYWV1RzFUNFVCaDItdU92T1lHdnlObmQyUmxBSXNDVnBsbi1WRTRhQTJpSko2S2hCLWo4SXhMcXZyNnNJWk5fbVpIU2U1RlJydVV3Uk1tMDRYbjVCUmNSMjBYWklPaFBjRnQzZHpVODZTRktSZ0dDZWc?oc=5",
+   "published": "2026-12-04T19:00",
    "kind": "company",
    "q": "\"キオクシア\""
   },
@@ -126,6 +513,15 @@
    "published": "2026-12-04T16:35",
    "kind": "company",
    "q": "\"キオクシア\""
+  },
+  {
+   "id": "2187ecbb88e7",
+   "title": "温冷療法用パック：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56QjNQeEVLem5VYTNkZUYzTnVtaTB0U2RFT2R1RElXeWh0Sk9FNl90RlkyOW9adm50a3NDXzRVckRNTWxsZnRnUDVuSTE2Zzg?oc=5",
+   "published": "2026-12-04T16:26",
+   "kind": "sector",
+   "q": "電気機器 市況"
   },
   {
    "id": "30aaec5fd26e",
@@ -222,6 +618,15 @@
    "title": "高速水平型カートンオープナーの世界市場（2026年～2032年）、市場規模（機械式、空圧式、自動調整式、その他）・分析レポートを発表",
    "source": "Newscast.jp",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HdmNtTkMyNVlHeXNvZ2s3NGRBMDlMdC1lUGsyTW9pN2V2MXB4Qy1sejE1U0w5WnFseVh1dVZ6T0NvWEhvcnVuTmsxRVJLR1E?oc=5",
+   "published": "2026-12-04T11:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "68e0305c8a58",
+   "title": "高速水平型カートンオープナーの世界市場（2026年～2032年）、市場規模（機械式、空圧式、自動調整式、その他）・分析レポートを発表",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGUWdKQXVKRjJTdXhVT0hZOUg2QmdSQjY4aXJtWkZsMzJRQ1h3SlhmTFlORERuN0hkVFdQaTJCVU84QXlDWDNWYkdhbjVJUzQ?oc=5",
    "published": "2026-12-04T11:00",
    "kind": "sector",
    "q": "電気機器 市況"
@@ -470,6 +875,15 @@
    "q": "電気機器 市況"
   },
   {
+   "id": "bf75c2ebce9a",
+   "title": "日経平均は1069円高、韓国株高く東京市場の株価支援要因に",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FS3dTc3JLX29XQk94SVBKOTZfUVAyOWRXWUpycUsxZkRoN0MtMHJvRFQwUGRwOU1ZQ0tLQkQ3VG1XcjNEMjVFcHZ0OFMwQUdhc0drZURQZjZHdzJRUC1qVw?oc=5",
+   "published": "2026-12-03T13:52",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
    "id": "51978b0c8648",
    "title": "後場の日経平均は893円高でスタート、三井金属やメイコーなどが上昇",
    "source": "まぐまぐ",
@@ -492,6 +906,15 @@
    "title": "高周波・マイクロ波相互接続部品の世界市場2026年、グローバル市場規模（高周波同軸コネクタ、高周波ケーブル組立品）・分析レポートを発表",
    "source": "ドリームニュース",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoOXM4V0IycUk1RVlxR05JeW4zNDhNRVpSazQzMnJfVFp3bEZTUzBxS1hwbjNMNGMtNW4zeUNORGl6RndrYmp2M0t0SlRKOTl0eF9R?oc=5",
+   "published": "2026-12-03T13:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "8080a7d9cbef",
+   "title": "高周波・マイクロ波相互接続部品の世界市場2026年、グローバル市場規模（高周波同軸コネクタ、高周波ケーブル組立品）・分析レポートを発表",
+   "source": "Excite エキサイト",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BZ0lDS2lCWjE5WFV5YTNqb1A2SXYtUUExSzJRVXJ3bWlCZWIzcUt5REVSY1FnT2tCUlgyNGxDSnJkSU1KSjI3WFd6ZzVaMkJveVRWZmVwRTZJMm9yYWVaSlRQZzRKTnl2QWc?oc=5",
    "published": "2026-12-03T13:00",
    "kind": "sector",
    "q": "電気機器 市況"
@@ -641,6 +1064,15 @@
    "q": "\"キオクシア\""
   },
   {
+   "id": "5dbe9828c628",
+   "title": "반도체 칠러 시장 규모 보고서 2026: 10억 1,400만 달러 도달 예측, 연평균 성장률 10.4%로 확대｜QYResearch",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cVU3MUlsVjFzRkNvY3FWdVRHN0prV1JFeDVaSHZ6WVp3cGxtQmIyOGxENGlHRERldER6alZyZTUtX1FBWEphdElaQ09NdUN5LXpKc3hqV25FT2ZIbjdR?oc=5",
+   "published": "2026-12-02T11:23",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
    "id": "b616d07d346d",
    "title": "電気自動車用インテリジェント型電源スイッチ（IPS）の世界市場2026年、グローバル市場規模（ハイサイドスイッチ、ロー",
    "source": "ニコニコニュース",
@@ -655,6 +1087,15 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zMmNZQlJtWGZuc2VxeTBjU2hmMkh1LXlrU2hlV25MZ1VPOHdwdnlKNWZudDVrcUNVdlZmYUJDU0plNlNaT3phODdCY0lGWUFvelB2T3dzaUZPRHRjSVUtWGxJUl83d0hRWlJ4RVdERQ?oc=5",
    "published": "2026-12-02T10:09",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "d04f75873e3f",
+   "title": "電気自動車用インテリジェント型電源スイッチ（IPS）の世界市場2026年、グローバル市場規模（ハイサイドスイッチ、ローサイドスイッチ）・分析レポートを発表",
+   "source": "ZDNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HNkx3LWstTEVmcTlKNUUwUHdWVVJZU2hhRzU0b0pnWUJ0RUhralRqRHB2NnUxZ1RKOUdQVHRMcUpCcWh1VVB1Z3g2d3NhR0Zia3Zz?oc=5",
+   "published": "2026-12-02T10:00",
    "kind": "sector",
    "q": "電気機器 市況"
   },
@@ -888,6 +1329,15 @@
    "title": "自動車用MOSFETの世界市場2026年、グローバル市場規模（シリコン製、炭化ケイ素製）・分析レポートを発表",
    "source": "ドリームニュース",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42Qnc1QkswOGN2X19UTmFadmlfSEhaUjAyQThoczY2ZzBOS1gyR2Z5aFIwYVo0am9RcE5RdmdlLU5kSFZxV2pST3NWajJ5SmhNWXBB?oc=5",
+   "published": "2026-12-01T12:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "1ac2d5d93be3",
+   "title": "自動車用MOSFETの世界市場2026年、グローバル市場規模（シリコン製、炭化ケイ素製）・分析レポートを発表",
+   "source": "ZDNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vazVBYnFlNF9iZmxXY25sdnYzX1Z0VVNiakhDYW1TVVdaNEFrRjNZN3BnNHdwWENmb1NrVGk0MVJTR19MQ05mNjBWME5maGlGNVFV?oc=5",
    "published": "2026-12-01T12:00",
    "kind": "sector",
    "q": "電気機器 市況"
@@ -1635,6 +2085,15 @@
    "title": "AIブームが日本の景気に与えるインパクトは？ 半導体輸出・設備投資、資産効果の観点から分析 野村證券・伊藤勇輝",
    "source": "野村證券",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tUEs5eGZVdHhrRkdkb3loY0lKdU10NTBueXhDLUFDLVBQbVFBT0JvMU4tSE1hUDNHWkJwUmxUam93eUp2VHFmeGJoc1l3MEQ2QURJZVk2NzFzUUlmYjY4?oc=5",
+   "published": "2026-11-27T17:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "5c6a547ab969",
+   "title": "岡山に需要拡大の波 ＡＩ向けデータセンター関連設備 電子部品、空調、蓄電システム 成長市場取り込みへ",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqWFJVZW9Wd2xxV1p2QXBaTjFzLXdFSVBjdFM0Ui1FQTJKX2stUERjY0xKaGdQUHo5UjByQlJhQUdYbkh5eXpGM3pYWTZTakpuUVE?oc=5",
    "published": "2026-11-27T17:00",
    "kind": "sector",
    "q": "電気機器 市況"
