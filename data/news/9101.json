@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:30",
+ "updated": "2026-12-09T07:06",
  "items": [
   {
    "id": "ba79fb0fc26d",
@@ -738,6 +738,15 @@
    "published": "2026-11-25T17:20",
    "kind": "sector",
    "q": "海運 運賃 市況"
+  },
+  {
+   "id": "dce342244a09",
+   "title": "日本で誕生した「世界初の船」じつは先を越した韓国・中国勢――いよいよ競争激化「アンモニア燃料船」 これぞ脱炭素の切り札？",
+   "source": "au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JUkdodzdlcG5tM1kwZ2RiWWh2V18zbEJtVnFfT3J3aWlCY1NkV2hLb0M5Q3ZsVEtrUi1pdWM3YUJWWGk1S3NCVUMzS2pDalJuaktxWTdQY1BfRmVDdFZNREo1eGMzRVAtMjZLN0ZR?oc=5",
+   "published": "2026-11-25T17:00",
+   "kind": "sector",
+   "q": "\"日本郵船\""
   },
   {
    "id": "88c31b525f44",

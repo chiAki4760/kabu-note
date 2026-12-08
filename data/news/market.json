@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:30",
+ "updated": "2026-12-09T07:06",
  "items": [
   {
    "id": "cc03e8a8d69b",
@@ -87,6 +87,15 @@
    "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で下げ渋る",
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3bmhubGJMR3U2WXBTakxySjVqd0NXYWlxd1ZraVhrUjl2N3ZQcml6Zzh0TmNtZVZDR0pUelFzVjhNNThTT1otT3hBS0tjdTY0QkE?oc=5",
+   "published": "2026-12-08T12:32",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "941fffe162c1",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で下げ渋る",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tSExDb2I4NE9yc3E4UE85WGhvaFFTN3k0Z09kQU5vZG1BS2FLM1Zpd2JtelVoZ21LMGMyOEZVVS1RS3NMZk1WTGN6bG40SC1LeXBObHFSODB4SFg4bU5Fdg?oc=5",
    "published": "2026-12-08T12:32",
    "kind": "market",
    "q": "日経平均 東京株式市場"

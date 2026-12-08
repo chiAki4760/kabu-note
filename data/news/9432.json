@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-09T04:30",
+ "updated": "2026-12-09T07:06",
  "items": [
+  {
+   "id": "73e40d850191",
+   "title": "Emerald AIとNTTドコモビジネス、AIデータセンターの電力利用最適化に向けた検討に関する覚書を締結（クラウド Watch）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxc2tTWHRZcXYxaU92VEdYMi02M2xGTWM3Q3ZXUmxrQ2xPTmtxcFZVSElKUkE4VGdqUDlXRURCZzBfc1BOa2VjM3RPcXk5ZXVBMWo5bHpDVTJSclpDbkFuVlNxMXdHU3V0Uy0yTy1WOWc0amlKMWhoS3hyejBHYmM?oc=5",
+   "published": "2026-12-09T06:11",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "62a24a3851e1",
+   "title": "NTTと東芝、IOWN APNとクラウド型PLCで工場設備を遠隔制御、900km相当の遠隔地で制御応答性能20ms以内を達成",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83b0hBQUFxbFRJdy1HS1Z6RzRQWnRhdDdSQmQwWUFRVlM1ODBtNDRjWVBXVUxjTVZveUJ5cDhyRktrOWpjN2FLZERSalhRZ0pNQ1VWaE1WZXRmV2pWNHNsWGpYeXNqd1YwUGdJMC1Yd2g5QmVoRm9XeDRfdlVLWVU?oc=5",
+   "published": "2026-12-09T06:08",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "01f5f9ee853e",
+   "title": "「生産施設」はNTTファシリティーズが首位独走、売上高は2位と3倍以上の差",
+   "source": "日経クロステック",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GYm1wRXRubDAtNmRUOGFXNUQ5b3ljcnhjM1NRUlIxSDc0UDUtcVR1WlNmdVFwWmpaSmpzR1JMTXJUai1NOWNKRzdzVGJzRy1EcHhwaGFRVkJ3TlZQaDVSMk14QlVvNjI2RmE2Tg?oc=5",
+   "published": "2026-12-09T05:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
   {
    "id": "0d61d3e6ba45",
    "title": "NTTプレシジョンメディシン、電子カルテ2製品に音声認識AI機能 診察会話をSOAP形式に要約",
@@ -378,6 +405,15 @@
    "published": "2026-12-07T11:38",
    "kind": "sector",
    "q": "\"NTT\""
+  },
+  {
+   "id": "215c1430d795",
+   "title": "【市況】 本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】鉄鋼 【下落トップ】非鉄金属 [11:31]",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XbmtQOFFEaEdnVlREYkZDdFJDNUdOWDVhTEs4YTRWMHRZWHBHR3NiQXdWbElNa1BBWm9ZOEJ5aHZaQmdEU2kwbXRqZk8wUTl4aGRQZjhlT0tldGE0X3Vqbg?oc=5",
+   "published": "2026-12-07T11:31",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "1aa6df465b7a",
