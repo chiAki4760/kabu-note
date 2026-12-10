@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:25",
+ "updated": "2026-12-10T10:08",
  "items": [
   {
    "id": "ab713c572a1e",
@@ -72,6 +72,15 @@
    "published": "2026-12-09T15:41",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "6fb7ded88f25",
+   "title": "三菱UFJ・NTTデータなど、Agentic Commerceの社会実装に向けた協業を開始",
+   "source": "週刊BCN＋",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14enFRWG9nMVhvV1djWmttRDRBWVE4VlZNZGVCVEJUcDFVVnBGeVlSY0NrUHYxT2JZZ1h6R2U3bGpHcTRES3NJVkNlVVg5WWFVTG95LUZlRDZpZE0xeHdjZjhPdDNabTd2QTQ4M3pfMVRpRTdR?oc=5",
+   "published": "2026-12-09T15:14",
+   "kind": "company",
+   "q": "\"NTT\""
   },
   {
    "id": "b54b5c23ebeb",
@@ -737,6 +746,15 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IeVI5WjEyWEk3OTFQNWl2Z211ckQzMVg5UXlfdm5OVnNZN0F3cGZJQmpWRWFpOTBjYS05enl0MV9wZkEtZkxlX0hDWGpMWVVadEtyVkYyWE9ROEtiTEFieQ?oc=5",
    "published": "2026-12-06T08:15",
    "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "51d1d3684eb6",
+   "title": "幅3mの狭い道も自動運転バスですれ違えるように NTT西日本×マクニカが実証実験",
+   "source": "自動運転ラボ",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zbG51VURweE52SjBBYmI2WTBKWi1XMW9LbEZTSm1IbjMwbDJQbUNVMlJDZnNkLXFwaXNBSTFPLUJ0QzdMb1ljMQ?oc=5",
+   "published": "2026-12-06T07:00",
+   "kind": "company",
    "q": "\"NTT\""
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:25",
+ "updated": "2026-12-10T10:08",
  "items": [
   {
    "id": "b39c7d6ef87c",
@@ -88,6 +88,15 @@
    "source": "Dellows News",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5CdHhKdHc1NGQ1RmpfVGc5bFF5NWlGa19NcmNkamtJSUdMZ2xya3JyZ2tEN1lLRVo0YV9MYWswTGVKM1J4MXAw?oc=5",
    "published": "2026-12-06T16:08",
+   "kind": "sector",
+   "q": "\"東海旅客鉄道\""
+  },
+  {
+   "id": "f696b13b3492",
+   "title": "品川駅周辺のまちづくりについて",
+   "source": "港区",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sVVd2TDhhV2UyOUFVdkZza3pXRWtVRTN1MW5jQ3FoYUtLbG5jVEFMa29JYVBnMEY0SDZkenlsdGFzcnp4UUxxMWhyenZoNy1BVzhzWHVzSlI1dzE3Zm1DaWRCVUMzMk16cHdvWlk4VU5XWlp3dFY2M0ZtTFRpdw?oc=5",
+   "published": "2026-12-04T17:00",
    "kind": "sector",
    "q": "\"東海旅客鉄道\""
   },

@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-10T07:25",
+ "updated": "2026-12-10T10:08",
  "items": [
+  {
+   "id": "53c469334f5f",
+   "title": "日経平均、367円33銭高の5万9722円32銭で始まる＝東京株式前場（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZOFhUa2I2TGpTSUdVYWpWV09JR2JuM2pDS3BYd0Nmb2pPRHlYeV9DX1ZPQVJzNEpGa01iZW5GaU85b0lxSWpseG5jY2dYa2h1d3phS2RRX0Z4YTlVTUFfQ0ZwS0FUZkZLa3VyY0FEQWNJLW5zaEJINTNaSmRXN2c?oc=5",
+   "published": "2026-12-10T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "1d550d48c8ac",
+   "title": "日経平均株価、反発で始まる 一時6万円台に",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOVXVCaTdaajR4UEVTOGNWeWVQWkpFS2dXUmI3bHVXT2Q3bERPd1owdC1tZkE5RlMzcEIwOUlFRGlhdkM3Q3RONmpFV3FvYkVVemR3ZWdIRU5VUmRvN0l2elN1bDlleVRDaThudw?oc=5",
+   "published": "2026-12-10T09:09",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "40dd5bf9dea3",
+   "title": "日経平均、米半導体株高が追い風 円安圧力も支え（先読み株式相場）",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1heTRDcVdHNk9EYzZUXzRqWEFPdXBWcDU3RnBDSVFwZk1kNU41c2hfc0FkZE1xV19JVTdWeUNJeGJ0dkw2amNBX1hsTTFjemNkZUFkYW0zbWpEQjBndjRLWFNtOU1CVnRkNDYzag?oc=5",
+   "published": "2026-12-10T07:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
   {
    "id": "85472170efd5",
    "title": "日銀、追加利上げ観測強まる 長期金利、再び3％へ。2027年は春に政策金利1.75％予想も 株式の需給、海外勢が焦点に",
@@ -119,6 +146,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "0d6e6c93711e",
+   "title": "日経平均、600円超安＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2cHdlMVRJcS1oa0VoV1d2M1pZazRUUV8zY3ZyZWhCbWR3blRtQ1dRNHN1cmRGQ1N3UGUwWEQyd0ljczBTUEFwZHZOSjVXWmJIN0xrRzhiUkJnYlBHQTkxSEs4LTdkOTBpVkVjb2VYMm53SWVkLTVmRGRYd2V1QlU?oc=5",
+   "published": "2026-12-09T09:30",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "3e71fa41533c",
    "title": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で",
    "source": "日本経済新聞",
@@ -126,6 +162,15 @@
    "published": "2026-12-09T09:27",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "17d61c835ab5",
+   "title": "日銀の12月利上げ確実視 到達点引き上げは一服、専門家予想",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nY2NSX0gwQnFoMFo0b1lQekRuQ3dKbTJ1OFJDOEZlZ194d0lLQ2JVSnBQdEV1bmsyZ2dqdXBmWld1bHNZdElUdnFUV2tjYnc0YXZIQjVsb3hnR0ZnSlFzVnlkOExDOFlQbE5nQg?oc=5",
+   "published": "2026-12-09T08:15",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "684457851724",
@@ -639,6 +684,15 @@
    "published": "2026-12-07T07:30",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "600545cf864c",
+   "title": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUnp6Y2ZNSWZxOXVvUk5ORTdWSTA1NVpKUUtMeFpaTzJ2RktZQlh6aWt6NWlKRWRkYVU2cUs0UHc0RGZ3aGhYWEtvUnNleFRSenVTRGpSaTYybzdfQi14QWxIRTBhcTdqTDFEUw?oc=5",
+   "published": "2026-12-07T05:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "eadd1d71edee",
@@ -3633,6 +3687,15 @@
    "title": "1ドル160円目前、日米が12月に「同時利上げ」なら円安は止まる？ 年末のドル円相場を左右する3つのポイント",
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FMWgzcURhblBmWmRicEJUYUFITnpDZjIzWHF0MjNWUS1BT2hWSm5Ca3VFRXRheHZsMW42dWNyMW9jMTkweVRmalAxTGJVZmpZbFdaVkJVc3JneWdQaUtlQQ?oc=5",
+   "published": "2026-11-26T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "09be2f7836d0",
+   "title": "日銀利上げ「次の次」にモヤ 期待インフレ率低下で予想後退",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYcE5ILXE0cjdJRlljdllZeVl1X2g0ZTFGWWdyWWNoXzgzT2xlaV9hU3lENnZKbk5tdjBMMnFvakExTGl0SGZ3UjJ1Y2FRZ3ZQUnJBTzlwa3BwYjlsMWd0QU91SkdNSTJkQ3Yydw?oc=5",
    "published": "2026-11-26T17:00",
    "kind": "market",
    "q": "日銀 金利 円相場"
