@@ -1,12 +1,30 @@
 {
- "updated": "2026-12-11T09:07",
+ "updated": "2026-12-11T12:55",
  "items": [
+  {
+   "id": "bd77c45e1f74",
+   "title": "【日本市況】日経平均2000円超安､AI投資や米景気に懸念－円161円半ば",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wOFBIdnZaSzVEVHNRZmhNOFp6aVZyY1diaFEwZEpxdk9keFpJYWpwdjRmNHpwN3I0TFBnaGl3cTNuYkk4ZjRlQWZLUUcxYXkwMzJIV3lmSGs1dVRxWllOaVRodFhOMUxYSjlBT1VYcHFCc3M2?oc=5",
+   "published": "2026-12-11T11:04",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
   {
    "id": "978e8e33b1b6",
    "title": "NY原油：小幅続落で81.63ドル、株安や金融引き締めによる需要減退を警戒(フィスコ)",
    "source": "Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNDdYZHdfd2tkb25ZQTZJUjhCeHBFZWZBYl9LQ2JuRzVMYXVtTldNLXNIbUNKem45cWRnQlM1SzRuSDM1bFBYZzlrZURHQ19WelJ3c3g4bUNyRDJjMXJqd2pHNm50aUpzOGszU1ItalM4N3BVektnbnRJTERmdlZSUExTSGd4UU0?oc=5",
    "published": "2026-12-11T07:34",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "7b35bf1859cc",
+   "title": "香港でも相次ぐ大規模な個人情報漏洩…医療･金融など180万人のデータ流出、AI台頭でサイバーリスク深刻化",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTg1R0JaV1lmQTEyN0hBNFU0VE51a2I4WDd6dTFqUzd4djlFRXVTa3NwTmVxQ2lndnRQYl9LclJXOGZNd29FblQ1X3FGT2ZpY09sSDk5RHRZYTlnQUp6NmU1b1BlRlp4QVc1dEx5TjRldVVlMDRXMmtCc3Y5NVVzM3JBb1ZpS2M?oc=5",
+   "published": "2026-12-11T06:00",
    "kind": "sector",
    "q": "銀行業 市況"
   },
@@ -2270,6 +2288,15 @@
    "q": "\"三菱UFJフィナンシャル・グループ\""
   },
   {
+   "id": "31e0b4bfaced",
+   "title": "【MUFG】スタートアップを支援する「MUFG Startup Summit 2027」を1月26日に開催！ピッチ登壇企業はHPでの投票で決定！",
+   "source": "下野新聞社",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UcGcwN2ljeW80enIxWVlteUhXMFdUSzJDNEVOcDYxMEpYMkh2TmtUbElaT0dGRUFrdjdoYnpvVUtsX0RFREhzTlM5MWtPVGlGeDZWRUxkblFBVk0?oc=5",
+   "published": "2026-12-01T11:00",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
    "id": "c0b7a6fc5820",
    "title": "〔シドニー株式〕4日続伸＝金融・エネルギー株が高い（1日午前）(時事通信)",
    "source": "Yahoo!ファイナンス",
@@ -2418,6 +2445,15 @@
    "title": "アドテストについて、三菱ＵＦＪは保有割合が5％を超えたと報告 [大量保有報告書]",
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiNjZqU24tOHJxRzh3bTNpVDhCR2p1TUJhSVFsRVNCUG9sdkpFM0p1Sng2bnZqclFTc3ZrOFZYZ1ZGQU9wX3Vwa1dYWXZmWmZGWUpTRk0yTWprbEg2WUZVTg?oc=5",
+   "published": "2026-11-30T17:00",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "abd36ee43978",
+   "title": "ダイキンについて、三菱ＵＦＪは保有割合が5％未満に減少したと報告 [変更報告書No.1]",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSLXVRTi1wTzhkX2xydXE2WUtzbkVlaDhKcmRpOGtSemFpeE4xMGlhZnhUbm9INFItd25LOGcwM1ROdkk2X19aN2c4SmxqUmthX1E4Y3FOZW43ck9ORVVmQw?oc=5",
    "published": "2026-11-30T17:00",
    "kind": "sector",
    "q": "\"三菱UFJフィナンシャル・グループ\""

@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-11T09:08",
+ "updated": "2026-12-11T12:55",
  "items": [
+  {
+   "id": "63c5b80dccec",
+   "title": "VCSELウェーハテスター市場調査：規模・状況・調べ方・算出方法",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sZmJXcGJMQUI2eU82S1BSeGhSTnJaRG1SbWdsa1AxaDJPWkZhaUxra2JwdXlIOUpwVjR6ekxGVFhISGlXa2dyaFJKRGxmTVk?oc=5",
+   "published": "2026-12-11T10:07",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "87b1b3321a35",
+   "title": "日立、6MW単位で増設できるAIデータセンターの標準モデルを策定",
+   "source": "IT Leaders",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMUUphRTg4QmhGY0VOa0RWYUUybkRoUTZfcU9KNkl0aHp2ZTYyNXZSeVJCVjRkbkZyR1k3aUEwY1JPVGtTdjN2Mk90OUVTd3V5MGNJ?oc=5",
+   "published": "2026-12-11T10:01",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "53a3ade6cd9d",
+   "title": "マイクロチップスキャナー市場調査：規模・状況・調べ方・算出方法",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MNHdPR1RMQllfdUpVT3JmLXJPdWE4TXEyenFkcWwyNGFnOVJLTUNrT2NadnFkYVBNd0lEU1ZCSk10MkdoMlRZdWR3RWduNEU?oc=5",
+   "published": "2026-12-11T10:01",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "4dd51240fdfe",
+   "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 【中編】金融サービスの信頼を支えるガードレール",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbGRXV29EMDR0dmVTa1RnTDZ6MHdnN2lPM05TbmdFcG1YQmVWYUxYOXZ3bHo1OFg2aWdlNmVaVlRWTnlYVU5wUC11UFlCYlBENnp0Si1NU2NBbUJuaC1fdzJYd3dXaEctcHdZMW1IOU1XQ1FrRkNRVWFZa3ctdmVjY0dELWZuT3dMcnc?oc=5",
+   "published": "2026-12-11T09:51",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "c823a1492a53",
+   "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 【前編】金融AIの鍵を握る「攻め」と「守り」",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenJVSy1ucl9OQVRSd2dibl9RZjZxRDkxdjZHNWhicUpSejd1MlVhNXZtWG1SVFlJYjIwaDVrX0ZfUlI0WS04RnpXQVBQQVFfZjJmN3F2SThIYTIxOGpwTjdoaXF3TWEtc0gtNlJoUnhXTjI1a0ViY25aci1tM0lPWUtQaS1UeHpRTkE?oc=5",
+   "published": "2026-12-11T09:51",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "d4b12d8ce747",
+   "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 Hitachi Social Innovation Forum 2026 セッション報告（3/3）",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYTY5MElXY2pLTUluVkc3TmpqVl9ITnpFNl9lMDJsRGtuNHVHaTN1VFdkU2ZJam1YaHZHOGpYaFNyN3JvRFdDM2NLOWZyUlB0RUt2SkpIMjlvUjQ4VUhfVkJmLTAwdkpwOXJSVVpKTEpRREVQdGRLTmVFTF9RN0pIWlpIdGFleE9iWEE?oc=5",
+   "published": "2026-12-11T09:51",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "a4452924cb29",
+   "title": "日立、AIデータセンターを6MW単位で標準化 系統接続待たず稼働可能な設計に",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZQlZHZ0JqZk04eEJrenhpOVhUUks4Y3otem5lZ0U1aENuYXpzZFZ6Q2QtNmhSU3dSeENXTmxIUzF1OU94M0dwUFRzcHI0RXJVamxoQjhGYjVXdWdNQTZhX3B3NldkN1pCMVpQbF9Ra3R0ZXF5?oc=5",
+   "published": "2026-12-11T09:05",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
   {
    "id": "b62b902d95b4",
    "title": "接地ループテスター市場2035年予測：再生可能エネルギーの試運転と系統近代化が成長を牽引",
@@ -60,6 +123,15 @@
    "title": "日立製作所とアンソロピックが提携、「米国AIの軍門に降った」と思う人が知らない事実",
    "source": "ライブドアニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LRVB1d2dQRjA3UEo2Q2pwRDNzLWFpLWNrM2xCaEVra2NkMThhVUlPZGtXOWdXSFdyelRCWnVuS1FROTFRZVk1Q2t5Nm13WExYUzdNZ2paU0doVzVGQ0kw?oc=5",
+   "published": "2026-12-10T12:00",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "c0ef54306fdc",
+   "title": "【画像】日立製作所とアンソロピックが提携、「米国AIの軍門に降った」と思う人が知らない事実",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Db1ZRY0V6QXJ6MzF2SXNEYkl0dWdfcjA4c2RLUmVuZzNMdWVkLXhYTW5DcUp4N2o2U2hacGZoRWhRa0xsazR2Q041YmF5d05sTFY5R3ZCejBFVkUwRFRqMUVqOGQ2OXZ0aEhBczhZQnE5MzZqN0c3bUh1TmQ?oc=5",
    "published": "2026-12-10T12:00",
    "kind": "company",
    "q": "\"日立製作所\""
@@ -133,6 +205,15 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4WUIwNEoxX1FNWDlPTGJnMGExUmVzUUliekdNRm5wOGN4a3daSmhhOEpoeU5UdWpGTXBlR1NYWEdqWTB2Mm9OQ2VvNk12WE5jWmVxVg?oc=5",
    "published": "2026-12-09T18:09",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "58574510fdf9",
+   "title": "「AIデータセンター（AIDC）の冷却は未来に向けた不可欠な基盤」…DX部門トップ、ノ・テムン氏が仕掛けた勝負手",
+   "source": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KVWtWdmNGOTJRanZGZHN2U0RzSTFlTy1ab3lYS01IZ0E5cjJVYVIwcHRsYmlfa2NJUGN6dUQ3ODdkY0MyUWUxQkJyNFRTNEU2cEVF?oc=5",
+   "published": "2026-12-09T17:40",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -663,6 +744,15 @@
    "title": "バスバートランキングシステム市場は2032年に約100億～120億米ドルへ拡大予測 高密度配電と省エネ設備が焦点",
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tTklPSkNyakQzeFFZdWtLN2hXQnE2WnJWRlFOTnBrajFmZ3NsUDhRdTR0M1U3X18tb2tPUlV2M1ZzdXR6M3Y3TENGVnJZbzZiaWtnZDhUYUJBODQ3VjI0SA?oc=5",
+   "published": "2026-12-07T06:45",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "559a26691cbd",
+   "title": "バスバートランキングシステム市場は2032年に約100億～120億米ドルへ拡大予測 高密度配電と省エネ設備が焦点",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SMElrUk96T3dGOXNSU2FRV2txZ0FYeUJrZkhsc1BXal9qaGdmTUlTVUJncDVKUXhNMm91UlkwOVUyNFRxTnFsbmJYS1dXbHc?oc=5",
    "published": "2026-12-07T06:45",
    "kind": "sector",
    "q": "電機機器 市況"
