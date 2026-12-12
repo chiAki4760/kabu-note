@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:29",
+ "updated": "2026-12-12T12:46",
  "items": [
   {
    "id": "b1ee241411bc",
@@ -261,6 +261,15 @@
    "published": "2026-12-09T16:00",
    "kind": "sector",
    "q": "電気機器 市況"
+  },
+  {
+   "id": "66b650f9f036",
+   "title": "東証大引け 日経平均は反落 657円安、キオクシアが大幅安",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
+   "published": "2026-12-09T15:56",
+   "kind": "company",
+   "q": "\"キオクシア\""
   },
   {
    "id": "bf2bf12e1018",
