@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:55",
+ "updated": "2026-12-12T09:28",
  "items": [
   {
    "id": "7971bf352a95",
@@ -295,6 +295,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X2ZCWWVWT2lnLVZMcTVCeHlCZHZGUllpRHJjeU9KeDdvMjZzQTRWcE5uZ1VTTXdnX0FQb3NpY1hhRWRZWUxiSUhadTN3bTRBVGdDb1BmTGJ6RFpmUnBNaEkybFd1LU1XeFQzRQ?oc=5",
    "published": "2026-12-01T05:00",
+   "kind": "company",
+   "q": "\"積水化学工業\""
+  },
+  {
+   "id": "2381e2b984e6",
+   "title": "社員の「挑戦」を8段階で可視化、実践率6割超 積水化学の「行動KPI化」と脱年功序列の人事改革",
+   "source": "JBpress",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OcjBfcWJ6RmxXT1ZtOGYyUU5GcjBKaS1yVnFlY2RneWNlTjVKLWNNNDhyOFotemxPOG41M3paWmc5cFZzWE95VDg0QjNWVTJYbzdST3Fn?oc=5",
+   "published": "2026-11-30T17:00",
    "kind": "company",
    "q": "\"積水化学工業\""
   },
