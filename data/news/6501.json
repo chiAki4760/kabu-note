@@ -1,11 +1,245 @@
 {
- "updated": "2026-12-12T12:46",
+ "updated": "2026-12-15T12:35",
  "items": [
+  {
+   "id": "7bec238ad5ec",
+   "title": "現代の名工／日立製作所・五十嵐一雄氏 オークマ・住宅勝己氏",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHdTViTWRlQWdJREwwQXBYVTJpMXdfRkpBVFVndGxHVHFkUGVLN1ZDbmpSWVdEZnhtSmFZZmVaaW4tcmszakI2WURtcF8wZlVCMzFjSXdqTm4?oc=5",
+   "published": "2026-12-15T12:00",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "b71a88e83f17",
+   "title": "触覚コーディング市場レポート2026：世界市場規模517.12百万米ドル、2032年には867.26百万米ドルへ成長予測",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fRDJ3VGJaVnAyQVZVREFJLU1OcDF3c2FFOVZZVjNFS25YbFNEVHl5aHpRck12OHBwLWJJLTg0dW9SLWdQU19JVDkwT3VzbUNxdkQxVllNYw?oc=5",
+   "published": "2026-12-15T11:47",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "34e8891b2a85",
+   "title": "パワー整流ダイオードスタック市場の2035年予測：HVDCと電化が成長を牽引 - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOa0RfT0VhR2FqUUE1WnU5WVlNVTJObmJaTjNFNDJrYTZRUVU2bVEwVmxMS0NCT1JXVUFsbUlpVkswV1V3Y3M4TUJjYVpEa1BMQ1d0dElzTFR2U2NGUmM2RWVwMU5OQ0dkemd6dHR3aHR4RnVTbHFzc1BubVBlV1B1bUpDUjBaMGtLUDljemJTa0NEM2pfU2pmTGlLQTBkcDNDNWRHa005LS1xQzllMVJMcGJRYkRzcFpyR0F1TExUb09ZR182NUtaTHRBQVE0ekdLREVEeUNTdjQ5TmtmZEpKUkt6dk1yR01WenhnWDFacw?oc=5",
+   "published": "2026-12-15T03:11",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "b488cb769a06",
+   "title": "日本の半導体用スパッタリングターゲット需要と主な用途",
+   "source": "pando.life",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CeGtnVDF3V0xJbS1iVnJBc3d2T1FCZWJZUnFSU19XZ3dTWllpWTlRUWIwaDdmY0VUMXZrRFIybXFYblctS3AxdXJ3?oc=5",
+   "published": "2026-12-14T19:19",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "91ea6b22da5f",
+   "title": "ガス放電管（GDT）サージプロテクター市場分析レポート：2026年456百万米ドル規模、成長率7.0%推移",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sTTUtQ1lieDZGWWp0bjRLQUc0SFJsNzJuYmk0Z2VNVTVkTVdMRXpoeS1kMnZoNWx6MDZJTU1GR2hsUGpYR3BYSGtfUnRrdnM?oc=5",
+   "published": "2026-12-14T18:15",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "e13fc93073ff",
+   "title": "AI展示会「イプロスAI 2027 冬」開催決定。竹中直人氏、ドジャース顧問・鈴木陽吾氏、日立製作所、Google Cloud、経済産業省などが登壇＜1/27～29・有明GYM-EX＞",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzeGZFendVaTYyemNYdWVyd3UtYVVnX0lEMWI4b2ticjVkLUkxMHlkbHdnSzgyRzZjU0dDVWlSS25ka1dSTWhGM1o3TF80dEVJMkJOTTdadl8yem5PQmRuMUxMbGp3R2V1dHc?oc=5",
+   "published": "2026-12-14T17:10",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "e8ef77f8e082",
+   "title": "セラミックサーミスタの世界市場（2026年～2032年）、市場規模（NTCタイプ、PTCタイプ）・分析レポートを発表",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Tbi10UHFZNnh2STk5bDBYU3Rkc0JBSjZnaU1WQWp0LVh4TmVXQlRfSTE1by1qVXFvZFFwMDhKNFlYazdYOTZEbk5LcGFtaDQ?oc=5",
+   "published": "2026-12-14T15:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "1e42c54c2366",
+   "title": "日立株を2024年1月から新NISAで100株、分割で500株になり配当は6回で7万2500円。株価は分割換算で約2.6倍に",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FWFM3aV9qbkhoUVVVTTNrUGNnZFFoTjdXSHVVQlBTZWdmSGRLMWJrT08xbU5XY09jX2VpZjNlb24weFpmc1RJZlNOZTU?oc=5",
+   "published": "2026-12-14T12:00",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "f395b65c97e4",
+   "title": "Astute Analytica、バイオセンサー世界市場を2033年まで予測",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lNENidWk5YU5UT3kxQ25XQWhQNldiLUJNWXR5NnJGaHc3UTc1R21IWlVlR2l1a29XLTd3ZGdrQzRuS1hOMWF4Xzl3blpXcGp4bW9ncGhLV1phRFVuUHMzaGlLRjFLZw?oc=5",
+   "published": "2026-12-14T11:35",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "869c4cbb1fd3",
+   "title": "【Sanken Electric FY2026 Q2 決算説明会】サンケン電気、上期営業益26億円の赤字転落 中国白物家電の自国製半導体シフト直撃も下期40億円黒字化を宣言",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5la0NRY1p3dUJqTTNxd1EzYzhjS0lVTVpvOW5Ea1VNdFlvdk9Qd29yS0l2WTlPRnV4WjRnT1g4RnhlVXBFY0tuQVduTWhWMllMdTgxdmU0T1oxTkJCRHNV?oc=5",
+   "published": "2026-12-14T11:14",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "be1abcb074c6",
+   "title": "レーダーシーンエミュレーター（RSE）・レーダーターゲットシミュレーター（RTS）マーケットリサーチ：調査方法＋業界分析＋売上規模",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YRnN5aGFGdlRobkFoelNBTFc2UTdCNE11Vk5xa0sxV3g1bGVBMTMwTFl4dl91WDBtVjdveVotRklUaXBGOVNyZlRBWGIyZ3M?oc=5",
+   "published": "2026-12-14T11:14",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "81801c0abbcb",
+   "title": "2026年 世界のセレン化鉛（PbSe）赤外線検出器市場調査レポート｜QYResearch",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGR1FrNUNYQlZ5LUI3Q2dldFg4QkRla2E4SVZqOWU5QTFXeE9iRzRiMFVxcEI0enhxN0Fsdl9CZXpSc1JHbGx3Q2VVcmlsemVRVm1GV05HWQ?oc=5",
+   "published": "2026-12-14T11:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "0745a93be84a",
+   "title": "CPT機器の世界市場（2026年～2032年）、市場規模（陸上用CPT機器、海洋用CPT機器）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBydkFXbGdfOFhUMHlpaXhfUElaZzV6cGJnYjkta3VJSXg1MVcxaW9aTnUzbUJ1SHkwTjh0NW1zbENLbU5zZ3Q4TnVpVnJkX3M?oc=5",
+   "published": "2026-12-14T10:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "729cef7857af",
+   "title": "UV携帯電話滅菌器マーケットリサーチ：調査方法・市場動向・業界規模",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IR29iejBwd1VtRzFYbnNqMnNWaUtvcmhfOGttWmdweGpMNFFjQUp2YmFOVmZWM1pnVnMzd1hJTzZISG83Z251TGhDUHA5TWM?oc=5",
+   "published": "2026-12-14T10:20",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "1dfa9f8a4cf7",
+   "title": "HMAXデータ基盤とFDEで切り拓く、フィジカルAIの社会実装 【前編】フィジカルAIの実現に向けた挑戦と実装の最前線",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1NIb2dUaWZYYkdOVUZDeTV5N3E1MTNRZUxyUFo1Yk5FNk5CbVowSm1xOE56am9ONkpiQUE1bDZBZTJneG9ZRXhiUURNaDU4dHpDaUlzR1JGdU52b3hSa0ZObXZYMFh4c0dHZGk5V1BrbE9yTzJMMndUUmUyV0R4NHdvN0hpVHhocXc?oc=5",
+   "published": "2026-12-14T09:54",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "656d498e35e3",
+   "title": "HMAXデータ基盤とFDEで切り拓く、フィジカルAIの社会実装 【後編】現場ナレッジを循環させ、社会インフラ全体の価値創造へ",
+   "source": "Hitachi Global",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3ZOR0hiLU1zd0MtdlJndGVQTTJiMXVMYmwwVXprQzZ1UDFNSm05RVpZWFJDa0l2Rm5TbHFpUDJxR2k5ZXFUSkhPMF9ETERuZ2E2TnBoWl9QUXk0X3ZHZUh6QzFFbEFvYkVmRHlfZkE0MU5CQ1RmVHhlY0VhWk83NjhNYV9yMkcwLXc?oc=5",
+   "published": "2026-12-14T09:54",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "a0b49ff3d718",
+   "title": "自律型宇宙タグの市場調査、衛星整備などの2030年需要を予測",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45X2lmdDZ0UGtkcU5qYlRXS0RZbEpwNXE1VTl1RkZKazBwME9XQ3JtX3FpUnVMRmNNeGx4dlJnSjZmM0didnR5YUN1MWc5SElZTWNFWXcxZ1JTZXk0c1hSdmVKdzE1NnM?oc=5",
+   "published": "2026-12-14T09:33",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "1aa374c618ea",
+   "title": "レポートオーシャンが国内スーパーキャパシタ市場の2035年規模を予測",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpLThVUk01TzRhX1pUVUdKODd0YUNaMFBqWkhzYjR3bGtiTUN2blNPRlE0RHk0aEdodmlta3JNclBYUWJhVWxVdmswX3I4YlhNcTVfQmlLa3o3MWIzT21jQ3pYbkxsUQ?oc=5",
+   "published": "2026-12-14T09:11",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "0cc38ab4e888",
+   "title": "富士電機とデンソーのSiC共同事業を車載パワー半導体調査で紹介",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56VllEN3BYRlA0bF9ENXEzVm9rbk90enVnV2NvTFBnNDZwNTlTVDhYOHhaR2dhckNpOXdjbVdhd1ZuZnl2eGxvX0JqSGcwVkpMcmZsNGdKMEdsQXdvdjVMbnNVSkV1UQ?oc=5",
+   "published": "2026-12-14T09:10",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "7fa9785e6eee",
+   "title": "日立製作所－反発 Ｓａｋａｎａ ＡＩとサイバーセキュリティ・ソブリンAI領域で戦略的アライアンス締結(トレーダーズ・ウェブ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVG1GQXYzQVBTTHlmUV9qbkZtTVgzdEwwbjZsNDRGTkw4Sl9qYXlpeHctaUpHcTdsdzhOTFRubno3OGNrYlpPSFFLRFBQRGpVSkJXNnVUOEI3SXBEQkxMOGRneUUxeVhiQzVoTWRtcGNBaTZrNU5hTURzUTlDSFJEQkZDRFRSQWs?oc=5",
+   "published": "2026-12-14T09:03",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "6630ec51a424",
+   "title": "日立製作所－反発 Ｓａｋａｎａ ＡＩとサイバーセキュリティ・ソブリンAI領域で戦略的アライアンス締結",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83OFRKMXkxU1JHQ2FaTDU3OWJRZlZjbFJ1Nk95c2ljTWd3NzA0NUFtVm5GSkFjR2g3VGhWY0Nac28xbnZjZkZ6YWFSSGpuZlZaWUJLbW40SUQwOTBHeEcxTnAwWVpNdnQ4cXM5dUU4VQ?oc=5",
+   "published": "2026-12-14T09:02",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "30de6ce2fabd",
+   "title": "医療・製薬用コールドチェーン機器の世界市場（2026年～2032年）、市場規模（コールドチェーン貯蔵機器、コールドチェーン輸送機器）・分析レポートを発表",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNNjVHY1F2RmphT1JIajVYVHdyY21CaG5IaE1La2FRbS1jT0RJb2tXREhfRlctOGVLU3VhSncwQ3p6QUVHQkdpOU9LWTlHdUk?oc=5",
+   "published": "2026-12-14T09:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "122face79442",
+   "title": "日立製作所、鉄道信号の試験棟新設 水戸事業所、28年春にも 設備集約、能力2倍に (茨城新聞クロスアイ)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1JJZlY0UUkzUy1SQ09RVjBaM3dQczJzYy1KTDE0bzBBQ1p3UmxBQ1F6RVNfN0YtVy1RQnIydmVpeGNUVU9lVUFZWmpUOXRDclBCUThQYnR4LVdzTXRwbUpQaEMzRWhTa2psU3Z2T2VjSEh1NEE2cVpNZ2F3VXFWZUpPbnY1RHI0WUxxcDRn?oc=5",
+   "published": "2026-12-14T05:36",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "97a0e916be1f",
+   "title": "日立製作所、鉄道信号の試験棟新設 水戸事業所、28年春にも 設備集約、能力2倍に（茨城新聞クロスアイ）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FSTRFUXc2T2ZWb2lzNTZuMkoxSGlPUWtfbzJxN2lEdHJFbUdqR2hWTkZQVTlDSmU1elZDcFd5ZlRYOXJRWFlFN3gtdml5R1ZUVTdoQjhFNjhEVkY4aW5sNG1XaGZhX0F6OUFIdzh4WlBOTVk4WEl4d1doOXdmYVU?oc=5",
+   "published": "2026-12-14T05:00",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "4c23a919cca4",
+   "title": "差圧式流量センサー市場2035年展望：水インフラと自動化が成長を牽引 - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNENkMC0xN3RUXzhralZjUFg4YkQ4ZUp2UVhFQmdkbVIxVm1tS0UzQjBqZC1oemp0ZUxONDdFOE1hTzNxc3ZjeE5ZZkNvNU1VZkZ3bmRlcXFWVHBvMGpwdU9LN0tXc0M5U1BmQy0tcTNlelhDcUtJY29tMURLSTNKN0lrVTg0Rk9IX2h6U0l2Z0N2NDFEVVJ1QUN6SmZldGl1T2J2aHBsdUx0MnhUXzBQTUV1Z2VYVXlqcmJHX3Q1UHpSLXl3RU93cjJCQk85QUZrbTNBMktsQU5LLVE5OXpjaEV3?oc=5",
+   "published": "2026-12-12T13:31",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
   {
    "id": "51b5d2a7ebd4",
    "title": "“沈む巨艦“だった日立、なぜ復活できた？ 東原会長「約3兆円売却し、約3兆円の買収をした」そのウラ側",
    "source": "Infoseek",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51TGpSMHZmUXFQUnd5c0hyazBNRjRKaG9xd1V6R280VE9DSVRzSEdCdUZIVGctTmpiX3k2OGEwcDlMYVJ2VjVnRWowU3duc1lEeFJmYkJrSk5ZVmxYeWRlQXNQNWMxMFppYnpqUldqXzF6QUU?oc=5",
+   "published": "2026-12-12T08:00",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "1fa399f1ba40",
+   "title": "“沈む巨艦“だった日立、なぜ復活できた？ 東原会長「約3兆円売却し、約3兆円の買収をした」そのウラ側",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Rd2tQZHc2b1I4SU5ENmk4NjdxY0VKSDBtTGozMHgtanNURzNMTGRvXzJwd1FRcUc3S1ZFM18xT05aNU0waG0wSkJlb0pZR2ZXVC1lcDdNWEduTUIzTmJoWXRnUjIzYnZJckdvZkR1SDBGRWVleHFFeGx5WDU2Ymc?oc=5",
    "published": "2026-12-12T08:00",
    "kind": "sector",
    "q": "\"日立製作所\""
@@ -47,6 +281,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "5f2e27107e4d",
+   "title": "光干渉断層撮影システム市場、2035年へ：産業向け非破壊検査と半導体需要が成長を牽引 - ニュースと統計",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORllqNzdBbFhianZ6anpqNHcwVTdmMTgyMURPYWx4TGY3THNoM0d5Ykxza3l3QWhEVHZ4aDMxRjl1RkJsaW9objU2VGdPQk9DY3djb0VlRldMLVpXVnd4aExGS01vbmxOYlM1RmZ2UXh3NnRyZWh4MGttTzJvRzlPVXpEM0J2eFlZUHJKbUVIXzBHaUpVMkRlN3FCdjBvNlhsaEtZem9sUlJnZHZNUGtncUNBNGllbG9EZXFkQmdsMTVMVFFyUW1XR0tTNEVURDBXcUFaMlJhb2J3bmxRdy1mTEtFTzNtZ3VRbHc?oc=5",
+   "published": "2026-12-11T19:56",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "e88356bace94",
    "title": "B-Global Tech、日立製作所の設計レビューにおける独立したサービス提供のために委託される",
    "source": "Moomoo",
@@ -74,6 +317,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "85ecf7b0a15f",
+   "title": "日立、サカナAIとサイバー防御で提携 セキュリティー売上高倍増へ",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMclpkR1NSYk1OSzc4Uk02aUlEX0pRZ1I1ei1tR0p5c2NpbmY0Uy11LVpDUGVPLUU2dnB4WlA2ekpYeEZmMWRobVVqaVVBOVZOZXp4ckNTWUI4VWZrMEZVLTA0QlkyX1FMMGo5eA?oc=5",
+   "published": "2026-12-11T16:10",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "9ee0ccb52a3c",
    "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
    "source": "ITmedia",
@@ -83,11 +335,29 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "2ebc4dca455c",
+   "title": "日立、「モジュール型AIデータセンター」の標準モデルを策定--段階的に拡張可能",
+   "source": "ZDNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CT3lLcW1iRmp5OHZscDBReUVfQlhHaXRBMkN3NEpidjNFamxndUo1SDllSnpSTWpnWThNRzgtbmY1SU90bUR0dUtVOTZENklHS3Jn?oc=5",
+   "published": "2026-12-11T15:30",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "fffaf4923408",
    "title": "日立とSakana AIが戦略提携、国産セキュリティLLMで社会インフラの脆弱性修復を自動化へ",
    "source": "BigGo ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BTzllaFRtdjY5THlNRldJc2lTdFNIVTJqTGozdlpGOFRTMDh0OEJOOTBYUVFSb3BRSTFXdUhxVjhsSXlaSDFjcGtxQXIyLU5UNGdJcS1xRnEzZkRiaHZwRnY3TEtvcktSQzE4c1dwMDZDdUdX?oc=5",
    "published": "2026-12-11T15:26",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "ffd4715ddb5c",
+   "title": "日立、サイバー事業で5000億円売り上げ目指す－専門人材3倍超に拡充",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56bkIzVGM0SmN3WEhzcE1aTEEwVUEwczlFMDZiVW1McTNpMDJIc2VDR0FObDkxTVFFSmxWdmFJQmNoR0wzUi1RWm9kcUVOQ0xLTmtEWF9kR3R1eE1rLW53ZVdoaW5rOGc?oc=5",
+   "published": "2026-12-11T15:13",
    "kind": "sector",
    "q": "\"日立製作所\""
   },
@@ -119,6 +389,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "888ccf8d497e",
+   "title": "「データセンター用計測機器の世界市場」市場規模予測・企業動向レポートを発行、年平均8.6%で成長する見込み",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxcjRjQnc5cWIxWWlPeFJuVHRKeEFMclFSRk13a0x4SmhZY3BUS3pnTE1zT0NkSW9iV3lrQktDNnVWek4wLWVVTkxqeFlodlNIUkhBNw?oc=5",
+   "published": "2026-12-11T14:09",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "1289c0bfe0e7",
    "title": "「データセンター用計測機器の世界市場」市場規模予測・企業動向レポートを発行、年平均8.6%で成長する見込み",
    "source": "ドリームニュース",
@@ -135,6 +414,15 @@
    "published": "2026-12-11T13:15",
    "kind": "company",
    "q": "\"日立製作所\""
+  },
+  {
+   "id": "7285f6d41b22",
+   "title": "単結晶X線回折装置市場規模は2026年69.82百万米ドル、成長率7.4%で拡大予測",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PNnNqQlp2QTdvQmtJeVRtU1lEdFh0QXZDUlMzbE45TVg5WHgwQWdQM3NzZ3BrQnVOUmY0Mmp6Yjd2N1dCM2Z5aUFSVDZWTUkyRXhVTDRCYXZXd21iT1o4TV9sVkxkVVdZVzdsV2pPS0hQcGM0ekp6ZFE0OA?oc=5",
+   "published": "2026-12-11T13:09",
+   "kind": "sector",
+   "q": "電機機器 市況"
   },
   {
    "id": "da8b96734d7b",
@@ -191,6 +479,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "e23eb74ccdaa",
+   "title": "[対談記事] 日本企業初の AWS Partner GameDay を開催：日立製作所 JP1 Cloud Service/Ops I をフィーチャーした制作から実施まで",
+   "source": "Amazon Web Services (AWS)",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5aEY2cUNLNTNQRnB6U3cwUzNmR1dGT3Q2TXhJenQ1MUtRd3hFYTdrdjFlQ2JDMEFBQmJDSFRnVmpTMUtDY0FUbHFJZVNzdWdpaG5CODFhQUJZWk10aHRFSkYzcUtrMjdweTUtSUZ1dw?oc=5",
+   "published": "2026-12-11T09:54",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "4dd51240fdfe",
    "title": "金融機関における AI のさらなる活用に向けての課題と解決施策 【中編】金融サービスの信頼を支えるガードレール",
    "source": "Hitachi Global",
@@ -236,6 +533,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "b2032fd3f323",
+   "title": "パワー半導体市場、2035年に2,658億米ドルへ拡大 EV・AIデータセンター・次世代電力インフラが変える半導体産業の成長戦略",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CWHIzclpOOGt1R2s2QVc5TjN6TVhtVUM5R2hDdUVtX2ZjRWFRMDFqZ1ltVm5sMjliSXRXSTJfMzI2WElpeFg4?oc=5",
+   "published": "2026-12-11T09:25",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "b1ffdc9ba199",
    "title": "SurveyReports.jpが国内の自律搬送ロボット市場を予測",
    "source": "とれまがニュース",
@@ -252,6 +558,15 @@
    "published": "2026-12-11T09:05",
    "kind": "sector",
    "q": "\"日立製作所\""
+  },
+  {
+   "id": "5519912d5bcf",
+   "title": "医療機器用比例弁の世界市場（2026年～2032年）、市場規模（ノーマリーオープン（NO）比例弁、ノーマリークローズド（NC）比例弁）・分析レポートを発表",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9raUhvM3djb2dPZHdWNGhfb1BBUXRMMVBTMWlzQ2daVXRzbFBsUmE3cktzYVVMVHVUQkdkQXV6TzQyaXE4MFdTR3lCekZKaUE?oc=5",
+   "published": "2026-12-11T09:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
   },
   {
    "id": "f8289dc720d5",
@@ -306,6 +621,51 @@
    "published": "2026-12-10T19:45",
    "kind": "company",
    "q": "\"日立製作所\""
+  },
+  {
+   "id": "bdd9595a8d0a",
+   "title": "DRAM第3四半期市場規模が前年同期比369%増、キオクシアがNANDでMicronを抜き3位に浮上",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EcmpodEUtM3pxY2owdlA3RnQ0MXo3Z3hNMGtLRVFUU2ZRMkhaX2tuWkY2SFNfWTJJeWRhSE94akE5UGNac1dXclZXNXV2ZlJmR0NnT3lpOU5tU3FYMExCaFRpUW9QTmxacXQtQlpmUTNRQl9F?oc=5",
+   "published": "2026-12-10T19:36",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "1e0f021f93e7",
+   "title": "鉄建建設(株) 、 (株)日立製作所、 三井住友トラスト・アセットマネジメント(株)、(株)フソウ、京王電鉄(株)、(株)クボタ、(株)宅配が企業の森の活動を行いました！",
+   "source": "My TOKYO - 東京都公式ポータルサイト",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90V3h4R2puRk81c2Y4eHpPQ0xrSjJuZERhamFTNlRPTVRMMGxtVS1udFd0b2RnNnZvRFdRMkJKZ3Vqanc3T1NXdGpjdnFxRm1ETl9QeFdWNjl2cW5PY1pQeGxaVkpXdTVF?oc=5",
+   "published": "2026-12-10T17:00",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "8a21194b0d6d",
+   "title": "睡眠市場規模、シェア、成長率、機会、分析（2034年まで）",
+   "source": "Straits Research",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCeURYZmJFYm5wMG1DbkpUdWwxamVHdE9qN044eGZkWHU5Y3pFUWd1R0w5X1FmWHh4dEd5TDc4MnZ2VlpmV1Ywbl9wYXduSmlIeXBTWDAwYmdNd2hVNjNj?oc=5",
+   "published": "2026-12-10T17:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "82edfb503049",
+   "title": "日立、神奈川県にAIデータセンターを計画 送電網に接続せず稼働できる設計も",
+   "source": "マイナビニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZdWZiaTROSnVVbURvZWEwcnNTRkFwclVHaVdxWlM1Z2MwTnRZYkVXVXp6S0otQm1zSC1pN2dRYnRxU2U0ZHNmOUtuOWtibXJ5cFR4NFJhUWstSDBtbzlwcUVVQ1lQS0F1?oc=5",
+   "published": "2026-12-10T16:05",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "4e0b70b32fd8",
+   "title": "ドローンの一次飛行制御システム市場：世界市場予測、2026年～2032年 | 株式会社グローバルインフォメーション",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfYmJXcmhETUV0X1dhTmVwR2ZFT2JYUjJJdTBFU0pTSU15X2VJTEVYSC1xRlFuQzRlN2tPNUc1a01VODhYWk9TRUJJb1BlMkE?oc=5",
+   "published": "2026-12-10T16:02",
+   "kind": "sector",
+   "q": "電機機器 市況"
   },
   {
    "id": "4525b225eb59",
@@ -371,6 +731,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "347e84041690",
+   "title": "病院用電子カルテシステム：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DZUNKOHBpYl9JWGlzR0hFVEJsQzlaaFF6NVBfMmFhMlpWdElCdTZmUzc1LUQzaTBxYUNSUUNkUEhQVjlTT0xjWk4tWjBrcHM?oc=5",
+   "published": "2026-12-10T12:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "9644a08c588c",
    "title": "【登壇者公開】元デジタル大臣・平将明氏、金融庁、三井住友銀行、日立製作所らが登壇する「Japan Onchain Security & Privacy Summit 2026」開催",
    "source": "PR TIMES",
@@ -434,6 +803,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "789d930bed13",
+   "title": "日立「JP1/ITDM2」にCVSS 10.0の脆弱性 認証なしで遠隔から攻撃可能に：影響を受ける3製品とバージョン範囲は？",
+   "source": "ITmedia",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xWV9pMHJ2cjBidmg0elB4Si1JcFRDbWdwaEhKZXNwRGU4SEJQMDFTMTJRd3djWlNQQnI5MHNkWF9HZVVXOXFpVTBEck9yd2V0OHR2dXRid1RuNEoyVFhMMldiSXhhUEtkZHl2dlVFbExrQQ?oc=5",
+   "published": "2026-12-10T07:45",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "69342f74bfbf",
    "title": "日本車両「新幹線4500両」という確かな実績――それでも売上高はコマツの「40分の1」のワケ",
    "source": "au Webポータル",
@@ -461,11 +839,29 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "9b8a16f0f702",
+   "title": "「MLCC熱処理装置の世界市場」調査資料（国内市場規模も記載）を発行、年平均8.2%で成長する見込み",
+   "source": "ドリームニュース",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91QXZ0TWVBRjBwVjNVNWNWOEtLWU1TZEttdVpsdlFxa0RJT2FnZzlMdUx3Um1xZGhoZ0poRWV1WmhQQnF0N2QyWFh1U0UwU05IdVpz?oc=5",
+   "published": "2026-12-09T18:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "58574510fdf9",
    "title": "「AIデータセンター（AIDC）の冷却は未来に向けた不可欠な基盤」…DX部門トップ、ノ・テムン氏が仕掛けた勝負手",
    "source": "매일경제",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KVWtWdmNGOTJRanZGZHN2U0RzSTFlTy1ab3lYS01IZ0E5cjJVYVIwcHRsYmlfa2NJUGN6dUQ3ODdkY0MyUWUxQkJyNFRTNEU2cEVF?oc=5",
    "published": "2026-12-09T17:40",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "b7cd66f1e249",
+   "title": "プラスチック樹脂市場規模、シェア、成長率、レポート、2034年",
+   "source": "Straits Research",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NQVlYRHhLenlfaThsTnQxSnJIcnBaMHp4TmpWa00tRmxsTWNvWXlzOVF2a2pDeklXeHdVdGNFLWhGQ2wzajY2bzgxM0FQdGF4TThsVFYwSlhHbnAtNnJfMTlqOVBWSWdGS1E?oc=5",
+   "published": "2026-12-09T17:00",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -502,6 +898,15 @@
    "source": "ドリームニュース",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xOGRXbEhiNEJUYXdiX01haTlQTWFBOE1BcVRuRzc0VU9OSFAzejltaTB5LThPUzBMcTlWQ3NCUDh6dHZ5bDhnYmNzU2RpWTlhNkxZ?oc=5",
    "published": "2026-12-09T15:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "0d59f11bf571",
+   "title": "世界のエレベーターとエスカレーター市場調査レポート、規模とシェア、予測2036年",
+   "source": "Research Nester Japan",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnpvUEJydFRlYXFOLU1JNVdDSmNrTEdvTG1TZ0d5T1ljUy1WRXpfdjl3NUZMdG4tT1kwT05OMHhpMzMzWnhucDlkbU1lTDBXRlZhM3ZQT2lLWXZ3bHNZQ1VQTUtqOUJ2a3gwbmFZZWhJLTh5T0U4R09qSndwblR3R2p0ZnFGaVlLaFF3V216X2huQQ?oc=5",
+   "published": "2026-12-09T15:18",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -596,6 +1001,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "eb9162daebc4",
+   "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ob08wNTJQTHZ3S0NrX2Y1RG1RejEyeVVWcFJVcjBDM2g4eVF0cUdMdWVrZXhYNVZTZFZ0WWRWd2FrbGhMVVdzeDVCamhRemc?oc=5",
+   "published": "2026-12-09T09:24",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "7a4bec8bca39",
    "title": "SoC・ロジックテスト装置市場、2035年までの予測：AIと車載半導体の需要が牽引",
    "source": "IndexBox",
@@ -682,6 +1096,15 @@
    "source": "ドリームニュース",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VMDZiN0Q1ejBmUUFSVGJHblJtNTVZYng2Vmg0ZFNKRlRZSFlXeUZWYndYazlBX1ZVQjRKNzVXMGFVNjN5TEY2XzhzcFZRa1pJd1FJ?oc=5",
    "published": "2026-12-08T17:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "3acef8a908d9",
+   "title": "【維熹科技 FY2026 Q3 決算説明会】台湾の電源コード大手、今期1〜9月EPSは1.43台湾ドルで前年同期比45%減、ただしQ3は増収増益、AI向け大電流電源コードは来年実用化へ",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52YVIwVmsxcHYxLU1ubnJDMFliSFVrNVAwSUJwMmwyMVY4UFlWV3h3VXA4TkxaMmNUbEd6M1lJNWljaU9QVkloUENqRk15UldBcExwWllTRGZ2NU43di1GYQ?oc=5",
+   "published": "2026-12-08T17:24",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -857,6 +1280,15 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "ded7b6f68274",
+   "title": "ダイシングダイアタッチフィルム市場は2032年に9億5,372万米ドルへ拡大予測 薄型半導体と高密度実装が焦点",
+   "source": "Excite エキサイト",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rMW5YMnBqZEpNSFU0d2ZVZmxwdlFGeFk2ZkFDcDd4cC1GemdLenhfeVlPUjNVck9Fem5UTzBIaVV0QXpLaTRlS0JDaldfM3dPbnVJTWtQcHdCTkRlYmw5RkRfQQ?oc=5",
+   "published": "2026-12-08T08:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "5ae2566d4aa9",
    "title": "ADR主要銘柄（日本）－楽天Ｇ、東京海上が上昇、ニデック、ソフトバンクＧが下落(トレーダーズ・ウェブ)",
    "source": "Yahoo!ファイナンス",
@@ -936,6 +1368,15 @@
    "published": "2026-12-07T16:52",
    "kind": "sector",
    "q": "\"日立製作所\""
+  },
+  {
+   "id": "b04d008e0143",
+   "title": "バスバートランキングシステム市場は2032年に約100億～120億米ドルへ拡大予測 高密度配電と省エネ設備が焦点",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZQ3hwaXdQanl6WDN5UElqNFhkLW1NNjNYdFBmYjR4S3BSQkhTVlNja1RmZURpT3ZZcmdxUm94cFRxUUZRcnpvTmhOUzlCdXpfWjMzZA?oc=5",
+   "published": "2026-12-07T14:45",
+   "kind": "sector",
+   "q": "電機機器 市況"
   },
   {
    "id": "aac806ec1c4f",
@@ -1330,6 +1771,15 @@
    "source": "Excite エキサイト",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lSUVaak15SWZUYzZncnFSSWo2ck40NW9TOUdKeTZXNEVmMmdsQnlid3RVMWhOdDRPRktLdmdEUFM3MC1qVGpFSUZWSEtVRXltTGoyRHVQUlg4d3FrYVZNRVdKVUtjNEF2aHc?oc=5",
    "published": "2026-12-03T17:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "2dc017ae20dd",
+   "title": "カーオーディオ市場規模、シェア、業界レポート [2034]",
+   "source": "Fortune Business Insights",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbk5XREx2ODJObG84TTVFZC13aWdpMmxCZ2JGbEhBSzBNbzgwZ2Q2dEpNNWkyZHRTUWR6VERiQWJhZW50dGpaN0w0UzJqeC1KTEl3ckg5YUxQQTNyUy1DSVFYNldlME5TMWRNWEJ3dUhuRGp0aVBDQ1lhV0l6Tk14MEpVWU9jem9OQnJxbTdFZWlSUWZnTnZzOEFJMU45ejZCRnFsRTZCX24xVHp6cUJld1l2SEd0bS1mRUFYdU9tOUdYY1RnckI2OG1DS2V5dE9YNXJvU09zZks4Ykt0eTRrZ25uYw?oc=5",
+   "published": "2026-12-03T17:00",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -1789,6 +2239,15 @@
    "source": "Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SdWMxeWtXdDhJNWFtUmxvWkVWR2FtR0tHMGhiR3M5NmxpX0VyX2hxSlh6QmkyTXBBREZWNXdrMS1famxpYi11OWYzb1NtakZrX3FkUVVyT19HNWtTMFZkR3kzaDQ?oc=5",
    "published": "2026-12-01T17:04",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "d04407ab32e7",
+   "title": "ノジマ傘下の「KADENOVA」が1日始動 日立家電事業を継承（電波新聞デジタル）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93a1JONVVQZHliQUhSY3JZWmxyYU41YmVGM2NyZnpFbThxOWdOUmFpUkN4bGNQaVVmMzZjbXhldk9qcXNLeVlRMFdCcEVYTjJmOC01MmhmWmVxZTJDaGZEWjQ3VTEydUZPbGJsZTJiWUExNm1mZDNpQ1oxeXMyM2c?oc=5",
+   "published": "2026-12-01T17:00",
    "kind": "sector",
    "q": "\"日立製作所\""
   },

@@ -1,11 +1,587 @@
 {
- "updated": "2026-12-12T12:46",
+ "updated": "2026-12-15T12:35",
  "items": [
+  {
+   "id": "cb0933bc731d",
+   "title": "トヨタのロボティクス事業戦略を約50分の動画で公開 40万台のロボット導入需要、中嶋副社長が語るトヨタの強み",
+   "source": "ロボスタ",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JZkNJWWRvdW0ya0R1OF9ycDVDdUxaWm1kSGotekx5UVk2ajhTN3dsUDkyOW96T0s1czdfRF8xQnFUdzUtakFOZk1NMmxWdTh3TkRON0FDOXJ6dFExLThDWEsyOFk?oc=5",
+   "published": "2026-12-15T11:03",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "4e1b21cbe4bb",
+   "title": "豊田章男と孫正義がそろって嫌う「名刺にも書いてある」3文字の言葉〈2026年6位〉",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LVHo1SEplTkxtTFFHcF9hX3RDUXYxZ2t4bG1uZGVsRDYxRUkxbnJQZ25kRmg5QjdCRUhzQjNVRy0zRkJWYkpTbUQ4UEw?oc=5",
+   "published": "2026-12-15T06:00",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "f9fddcc94646",
+   "title": "＜あのころ＞中国で初のトヨタ車生産 26年前の12月15日",
+   "source": "47NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45TXhCUU5pblJwQXFEVGxYUGRTY3c4WVBfZ0NrWWhEam1nWHdpanRmX1Y5UHlKXzE2SW9FRVlZbnhvTmFHTmhmVUc4TQ?oc=5",
+   "published": "2026-12-15T00:01",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "4b487f6621ad",
+   "title": "トヨタ会長、FIAイノベーション賞を受賞：ニュース",
+   "source": "中日BIZナビ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xaG5JN1VmNk5uWEtnWHB2R0toeDlvNmgxZUFBUkFCYXVhVVlMU0lBek9aNXFtOXZyaXR6c0pvOU0yVERGYktYUTBPa2hYLWtmZno1N28yVXd3SHBKREtr?oc=5",
+   "published": "2026-12-14T20:19",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "549d288f3857",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加",
+   "source": "au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBabEZUdWpxdjZnWFVlb080ZG1QUGI3T1FmOGRUWVBrT25ZS3pWUUIzaFZEaV9QOWRndGtQSjIzNXdJWm5vcHRDV3VJNFRLUml1LUFIU3lJbVd0TUdJVndzQXAydzBwdDY3VTNTQU5n?oc=5",
+   "published": "2026-12-14T20:18",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "1c6472ae23af",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 4枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ybURqUl9wSUtMd1NfSXRoRXA2N2NieXd3ZEVTR2ltWjE0NGFIWGpQZTNtVG5uOVVUcmV0RERPVGFWRHVETjBqYjFFYWZ6VXEtR1JFcHVpcG9yRHE5MXVrVlZNdklIdGlld05WSmZmc1Z2dw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "971f451fe653",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 5枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWlyM0VxSUQzcV9wUGxld3E1RmY1TFVhZC1heUZ1alJDLXFPbGo3MDl1enZPaVpRUk9vSnhTbVQ2WXJORm1iVXFJdnV1WUE2cm4wdnExS3BZY3M0dzdPc1A3WFc5MVBWbW5GNzRoV2Q5dVVGdDlvdGlnekVoZlBiN2ktcno1S2tMZWFhUnBKUQ?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "78d386ed1c12",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVnh0dHVQd2drY1lScU1LaWhfXzZJU0hBdDdkaks4R2xJNUlyUXFOaV9abzlfWVd2Xzc5YzEtUUNfbkJpYWstalVDY29nY2NoRUZGMDlEWTRZOXpadmNPT2xaaUprQWx1QjJnMXdaNmY5LVpNYVJzTWJBc2dxYzI3Ry1vWWFMTnBFX25qalhoYw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "d98abcae66b8",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 10枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0YklMT1V3NzdiWVVOczFZdHFyWHd2YkthaDVmQ2llemdubTB3eUpUWnF0MlZOM1h3OTRZQW1DZGhVSlhrbEQxZXB4TEVObENFMldsZlNscW1SQW9IZUtwY2M4QTBYRXVCZGNveDVqX29yQQ?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "8b2ae0d295bf",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 11枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VQTQ5NFhJZnFBZjB3aVk3amVPWTZvb2pScG1pOEJaX0U4NmxxWXI1T2JONk9zTFVCYWhNUmhtQjE4Ulh5SVkwVV9GQzlWZ1lQcUtjYmpLcWZDSXlGUTFXbjlFVFlqME82WjNVLU1ScmZJUQ?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "faf87a9dcb30",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 3枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LV3R6dDNkdlBmMEx1RFg4RFpmY1FacEtQQk1oUVRXckt2dHdtdjViLTBpS3BYLVM4QzNzejEwdlZGZ3M3YUlIck1oVXVQSVFqbWdrbXlELW8zX1BJcUN3V3dwTV9FRXk3ZlltRW12S2tLZw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "a1cabdfed31f",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 13枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSEhoRUZSaXd0V0FTekdHbkExTDhvekJ4WXBTb21ZWi1ETDdZUEJuRHFLNWxhdEQ5SzN5bnZ4anp3Q1BiWE5iUVhDOGVGbmk4LTZLTUJXMl9UbVZkZWc1bGhIS3A5VVNERDRfX3gzYkh1Zw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "e99abb75caad",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 6枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTHJiTzY4MFJJR0dRY0xzQVI5NHJqU2IwNHVzY1ozbUgzRnVuVnA4b0tOY1Y2aGczX3ZYd0pwNnF1QVQtNExkWHJWLVBoOEhKWkhfb3QtTGRaQXVDNWJIQ2dZSHVxNWQ0b3F6WEZ4V2pBbi1ucGw2TlRWRmZMdXJDdy0tOG55aTA3aXhBOXpPbw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "22977ed81fb0",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 8枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM3Y5V3BFakJTckRxemZZMi1YYTRmcDUzWTBwU2FyX01DbGxZZWtoaHFmTXliX1NJODN5RU1zUlpjaWJxdzI0cFNOYm1BNEZZYUJXRkVQdzZfb1RYTTZaVnlpWHlERS1vWnRnSEVYaF9iaW9HRUJFVU4yRW95T29kdjVCQXd6TG9XY1h6TU9OWQ?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "bef2d2cc219d",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 2枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEcwcGtTc2F4Uk9ISC1OZHdob2pPNjBkNTk1cmdNaGM0Vk5iRklkUlV5NkwySU10UTVLYjhlenByMXlYbkZCUFhOUTI3NHg5dW92cjJVeFVNQ1ctRVBtb245TjhPMWEybUw3THB2WWlWZUs0Nzl2LTNZZWRaUmdudi1RY1ZEMl80THpRb1A5TQ?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "4031d8eec42b",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 12枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uTlVhOFhpbXpSaEhnal9qcVpuZjJFTjZJN251ZTNKRUZvb0U4dzRrQmhKd1poTWUwZXpCNHc2dkZHLURlUG1QaTdZUjFxYmZFekJQT29hVXRqbFJkUnZ2UXVnVEVXb1c4LWNzYjhOYTRhZw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "e45e0c7bfb35",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 9枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmFjS0hTN0NaYWgxV1BmeWRsdHh2Um41NTlHTE1KRW9rYXdmVzdzUjRxR2dvLWxOZl96MElKbFJRSTRJWGxMN2V4VDlNdlBHV24zMzRSMl9BTVRBRVp5dDFicWZLelBaZzIwdXpjY2xzTF9WbzRrcUVUX25odV9EbmVzZ09CdUZVZEFVWU5SZw?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "90422bd0ba8f",
+   "title": "トヨタ『ランドクルーザー250』、ディーゼル車を一部改良…丸目ヘッドランプのオプション追加 7枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIdTM5YnFiNWFnQ2ZqWW5rbkxEQ0FJeHVDN1dhUU4xUENSUUM0ZEZUUHFmNnBYWUU5Xzl0MjdCcGR6QTFYekVnYXJmMER2RWh5ZHJlT2daek9EZm15YWUwMElYNjM4WmcxNTNLVlk2UlB4QQ?oc=5",
+   "published": "2026-12-14T20:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "35cc504d7f4a",
+   "title": "【↑】日経平均 大引け｜ 大幅反発、AI・半導体関連中心に切り返す (12月14日)",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zb01rRDRuTmVsM1VNbnZScEVYR1ZYeFV1bTJmLU5HZ20zYlJrRUpMRDQ2X1UzekU4S1ZON291c2R4dHd4VDFIQk1mcmNUSzVDMG1fNG9fVTBEYnBrV0pmSQ?oc=5",
+   "published": "2026-12-14T16:59",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "3dd3df735b3b",
+   "title": "トヨタが一部改良した「ランドクルーザー“250”」のディーゼル車を発売",
+   "source": "kakaku.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1KWlExUkFoaF9FS0FQRXRfZ0duc1lLNUtXWk1qVG1wNlM4NGNqdVFCLUY2TzJPTmphOUtZWUpxdDNKaXlfcG41RUhqNkRjaGM1eVZ4WDQ5NGxHa1d3Y0FZU3g4SkFDbkQwZXo0aDdsYw?oc=5",
+   "published": "2026-12-14T16:40",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "84c64c9a8334",
+   "title": "日経平均は大幅反発、米半導体株高と原油安を好感",
+   "source": "まぐまぐ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WOGhhSVpTcV9HSUZvNXRDWGFsUmJiQklVelAtTC1zc2RDWFhya0ZmQzE1OWc0UUd5d0NDRC1BQWJkcDhFWFUwZEM5ajBDVElzZ0HSAVJBVV95cUxOVjhoYUlaU3FfR0lGbzV0Q1hhbFJiYkJJVXpQLUwtc3NkQ1hYcmtGZkMxNTlnNFFHeXdDQ0QtQUFiZHA4RVhVMGRDOWowQ1RJc2dB?oc=5",
+   "published": "2026-12-14T16:26",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "49fba2cc00a2",
+   "title": "日経平均は大幅反発、米半導体株高と原油安を好感／相場概況",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DZFhrRDg5VUZNMVZIaC05VFFZQ0tLTk5jY0UzdThUdUZPazhUNUdKMW1NaHlGY0xEZTdHRFQ5ZE4tRjU1WnJpZ0QzR2I0bzlPOUdzb1hScXVxTFZycnhUdQ?oc=5",
+   "published": "2026-12-14T16:01",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "8d5310cab704",
+   "title": "日経平均反発、終値は1118円高の５万8683円 一時５万9000 円回復も",
+   "source": "- 神戸経済ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xTEw4OE5Qd0xSTEs0LW9oOGprakNpaGJZeEZKWmc2d1hId2xTR2V5OXFsc2t1cGFDSXJDNjdLeHpRX0t4ZGU0WktYZUZfbG94QXpSMEpHVHU5S3FO?oc=5",
+   "published": "2026-12-14T15:50",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "537b439f2db2",
+   "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】空運業 【下落トップ】保険業 [15:35](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHRTZjlmcHg4X0MwYnFhaDF4c0Y4c3doZERfN3hsWXJBZTJoMjNuZ3RQaFp0RVZTVVlZeXdDT0phVHRqZV9NZklqX1lscElSNjlyQzM4alhWR2Z0RzlpOWRMOXVNaEtPdHJZYnAxaUJuYjVVNE9qVDVwNzhGNTFGLWt6TlZCSDA?oc=5",
+   "published": "2026-12-14T15:50",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "f8bed3ab0e33",
+   "title": "トヨタ、ランドクルーザー“250”のディーゼル車を一部改良―盗難防止の始動ロック",
+   "source": "財経新聞",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92dzZFbGwzY25OcTkyYVlZRkhuSnB6dUNEdnBReUt3Y2Jqb05oVXJIaVJVQ2Q2cnJ3UkpVMGlyQkFVZlB4dUZXZDlLNUF1bU1lUElhVHh1cGVjZmZ1ZzdJSlphNNIBaEFVX3lxTE5GaXp0T0l4d3JjZ1ExMkFnSkxtRUtyaWpQQVRhWllScll4aEhXV1pHeVBfTFRYTVhfYnh5WjlmcjRzTmk5WXdncEFGQXlKRG1nT205V1VHZHBjVlA5UFJiZUpBdWdqdlBT?oc=5",
+   "published": "2026-12-14T15:42",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "ce7ab07a655c",
+   "title": "[写真]トヨタ、ランドクルーザー“250”のディーゼル車を一部改良―盗難防止の始動ロック（4）",
+   "source": "財経新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90WkNaOS1EUm8wSmFwVW92Wk56amNCY0xQeGhPQXk3SVpONUliYl9UdFdiRmdoLVV4b1p1ZEhCOUhpYTA4MnhleFFBOUNlYjNuaUtCcnlia2E?oc=5",
+   "published": "2026-12-14T15:42",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "156df8795880",
+   "title": "[写真]トヨタ、ランドクルーザー“250”のディーゼル車を一部改良―盗難防止の始動ロック（9）",
+   "source": "財経新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sMk5tZkJBVkgwUGN3Q2xqVmVlU3NsWktla2lpcW5NTkhsUzFhempOUUQxLXNjTEhzX0JJMmFyZDlDTW1kLW1FMk1aczV1dWtYdERCYndiSGI?oc=5",
+   "published": "2026-12-14T15:42",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "55b3c54dce87",
+   "title": "東証業種別ランキング：保険業が下落率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2ZSdVFqb3V2anlfRFBmMDlTNGU3ODkzeGozeFFBX3lxVUhlZXhwQ09qWmhXd1RkVUxWWkFfQWRHVWlzNndnTndmSTQyU1o3NTBMdFQtUEk0WWVmNTRvM0pvWXRlcVNuLUE1bmxRbDctRldBdllzOXZ3cFZNbE8zbjhEMjJ4XzQ?oc=5",
+   "published": "2026-12-14T15:42",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "ebe4b97b0e00",
+   "title": "トヨタが一部改良した「ランドクルーザー“250”」のディーゼル車を発売 【ニュース】",
+   "source": "webCG",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03UkIzN3kxRERnZ1U5NUo4RVNDU1BaekxVS0RNRzB5QUFBRVZ3TWhtcEdVVllvVzRpNEdONTVrT3ZkMk9sWVp2ZFozdkxKTmfSAVJBVV95cUxPZ1RudThaR3Zwd3JTYmx1eFdWZ2ktRG9VT3JwYkZMdnMxWWdwa3V4LW5mYS03MHNKM3hPOXBkQVByeWpWNGV6NU4tNDZpdm5Nc0lB?oc=5",
+   "published": "2026-12-14T15:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "a20f42012558",
+   "title": "新しいトヨタ ランドクルーザー“250”登場！ 待望のディーゼル復活へ",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBocGJieHdXWU5nV3RvbkZhWGFDanNqYWJSeFpmc05Jd2NzYms3NHNFVW1udWNhSUtQTURRWVBXNnJJZkppZlpzQ2hyT2tvS2RoeFFJdzRfZk5FWjFjRC1vbmJaYVRRMmJteXIya2JidVJFT2o2Sll1QTdwQWZZdFE?oc=5",
+   "published": "2026-12-14T14:48",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "b2ca5b35b016",
+   "title": "トヨタ、「ランドクルーザー“250”」ディーゼル車を一部改良",
+   "source": "Car Watch",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HV0RROTVXdTFobS1BS3MwOG5iMHNqT2JJYU8zdlByUE5vWlNYYUx2NHBWblhqNXd0dGd4dTFGYnRYXzJnWUdMUDd5ak90S2R2YnFXLXJDcGFTSHRhSURMeWZxd1c?oc=5",
+   "published": "2026-12-14T14:32",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "c496868a0784",
+   "title": "【Wリーグ】トヨタ自動車がデンソーに2連勝で首位キープ ! 富士通が2位で続く、ENEOSはアイシンに連勝で連敗を「6」で止める",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sNXRsZWFSRjduZXNXNER2bDVCQy1Pbjh1Y240bVo3b2duTHpJRjMwaERJRHh2aDFUMi1nSnplbHdHNEp1aGxVSTlmZUJ2VXc4eVZPeHlsNjBTbjhwVlVlLTN5eDJjUTBxX0hxNk1XWGZpaFYyOHFsb0JEcVJFb3c?oc=5",
+   "published": "2026-12-14T14:24",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "26cf4d505d5d",
+   "title": "【Wリーグ】トヨタ自動車がデンソーに2連勝で首位キープ ! 富士通が2位で続く、ENEOSはアイシンに連勝で連敗を「6」で止める",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0ZCQ2JlX1FEbG5IckNDcXZBVmxTQXE0d3BhT01vV2M3Wmd4RFVKMlAwQnhFSTc4U21YazJHU3Y2Ym02X3JiTjRKdXQ2cHppMlNuMnE4VDlYZUhwVEx4MjN4VTlhd2pWNGprZlNIWEpDdllIcndGaVhLUEF1LWZUbEVkazQyRTl6WVQ4VFNn?oc=5",
+   "published": "2026-12-14T14:24",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "e041729fc583",
+   "title": "【Wリーグ】トヨタ自動車がデンソーに2連勝で首位キープ ！ 富士通が2位で続く、ENEOSはアイシンに連勝で連敗を「6」で止める",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jMldzSnBjdEptY0xpX1BwSWdqMm1XYmVMUnVUSjFGMFk0eGtxbXlDRThsRkN2cXpxTDFwcjhCZGhKU0dnVGdZTExsTWJLeWtXSTl4cUJLQQ?oc=5",
+   "published": "2026-12-14T14:23",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "2d8b3767ed10",
+   "title": "【Wリーグ】トヨタ自動車がデンソーに2連勝で首位キープ ！ 富士通が2位で続く、ENEOSはアイシンに連勝で連敗を「6」で止める",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rQkpnQzdzSmpRczJkUFN6a2tReVhkZWZFS1ExVEtPY2Y5dEdGUnRHRkFBZUhJNkoxYWtkTVlXdlpyaXVHWU9PRWtFampsUzYyV3BxMHRtZXVQUkozRUUzRg?oc=5",
+   "published": "2026-12-14T14:23",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "c4ea62c8a226",
+   "title": "【Wリーグ】トヨタ自動車がデンソーに2連勝で首位キープ ！ 富士通が2位で続く、ENEOSはアイシンに連勝で連敗を「6」で止める",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13QXZQREI0M0tIbWNaQi1qa0o2WG13UHlFQWl1b1E1MUc3c09hb0VjSjMzRXlYRFRQNERhSjZNamI3UjV1T1oyQjFDVzRlNkhZU3ktdU5CS1lzeWc4NlVjdQ?oc=5",
+   "published": "2026-12-14T14:23",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "83fc65e55f6b",
+   "title": "ランドクルーザー“250”シリーズ",
+   "source": "トヨタ自動車株式会社 公式企業サイト",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sM3NrR0p5TWE4MTVPNEFiNDc3empIbUZuX3NQbXZZbDFpNkM2LWQ2bXpGT1p6Zmh4aGp5dVZBRmlZdTY0aV9lTVN3aGY2aVJldlJoUjVMdnJqek0?oc=5",
+   "published": "2026-12-14T13:32",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "c93ff4f9ad37",
+   "title": "日経平均は大幅反発、アドバンテとファーストリテの2銘柄で約415円押し上げ",
+   "source": "まぐまぐ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QWkZXN0JUSjdyNmdsNXJMU21GQ0poSW56TWN2RXBzakV0WXpxS09MN1FzR1VLXzYteFo5T0YweUpvcE9Nb29NZHZSMkZMVGNnRVHSAVJBVV95cUxOUFpGVzdCVEo3cjZnbDVyTFNtRkNKaEluek1jdkVwc2pFdFl6cUtPTDdRc0dVS182LXhaOU9GMHlKb3BPTW9vTWR2UjJGTFRjZ0VR?oc=5",
+   "published": "2026-12-14T12:43",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "cd890b231135",
+   "title": "後場に注目すべき3つのポイント～米半導体株高や原油価格下落を好感",
+   "source": "まぐまぐ",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xZ1pIekMwNlQzN3hjSEp5NUtBZnJ2c082UkZYSWw1S1ExbVBHRnBTVVlOZ3FVTmstbmxUVnF1a2szZEtMeV9VTDJmVFdISVQ4M1HSAVJBVV95cUxNcWdaSHpDMDZUMzd4Y0hKeTVLQWZydnNPNlJGWElsNUtRMW1QR0ZwU1VZTmdxVU5rLW5sVFZxdWtrM2RLTHlfVUwyZlRXSElUODNR?oc=5",
+   "published": "2026-12-14T12:43",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "ac265f3407a7",
+   "title": "【日本市況】株急反発、米半導体株高や原油安でリスク選好－金利上昇",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BOER2VnRXem5fYkVtSWpWZDNEM28zOU9CZ1BUNlVOM0kzUzhSOXdZRFRYSjQ5TTBXZ3FJUDhkYm5RdHVycnIwdWdQS2pnMnRrTWxpN2ZqclpwbS1rR2tqRG9PSndZWjREN2lKSkJ6WWJENmIya3cw?oc=5",
+   "published": "2026-12-14T09:29",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "5eafd4b524f8",
+   "title": "本日の【業種】騰落ランキング ＝ 寄付 【上昇トップ】空運業 【下落トップ】鉱業 [09:06](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMk4xUHV2Uy1WVldmNzBfZWZWcFVrTTM1QkVUMVBtV2duVG1EUE5TbnMxTlExOGdnaUF0RXFtNDhKWUxocU11STNtOXozZnFUY2Y5XzhQMmVGM1o0eWRzNW1RN1N5TzdUWnhZRlpzQ04zUEk2dWZmNWR5aUVyaFBrd0c0bllJZGc?oc=5",
+   "published": "2026-12-14T09:21",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "30de6ce2fabd",
+   "title": "医療・製薬用コールドチェーン機器の世界市場（2026年～2032年）、市場規模（コールドチェーン貯蔵機器、コールドチェーン輸送機器）・分析レポートを発表",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNNjVHY1F2RmphT1JIajVYVHdyY21CaG5IaE1La2FRbS1jT0RJb2tXREhfRlctOGVLU3VhSncwQ3p6QUVHQkdpOU9LWTlHdUk?oc=5",
+   "published": "2026-12-14T09:00",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "37e554cbc8ab",
+   "title": "クーペ風に大変身?! トヨタ『ハリアー』次期型、2027年公開か…新開発1.5Lターボ搭載 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5bGFiS2RVT2VJVlU1eDI3UDQ5NDVZRzFZNHY3UlE5YW5YQWJFb0NUNFJ5ZHZYS2xtTjFwS0hKWVhzRGV2RWhGeVNqR3JScm9oRHpMUWJ5bTFmVkVlaHRQclBSemxJOElQMTU4Z3J5SQ?oc=5",
+   "published": "2026-12-14T08:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "abbfbca7b544",
+   "title": "クーペ風に大変身?! トヨタ『ハリアー』次期型、2027年公開か…新開発1.5Lターボ搭載 4枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VX3hIRUdYXzJPNGU0elNyRW1fMTM4amxucHBfQ2dSMnA4WlZpVTdfZGhuMjNuTmF2djZNUDBiaFJkUlZKRVNLamN5RzdSRE9kOE5iOFBvQ0gwWlhhQmJsR0lhLWNOLVZfaXFneXRZb2ZfUQ?oc=5",
+   "published": "2026-12-14T08:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "7e9e6a0a3a8a",
+   "title": "クーペ風に大変身?! トヨタ『ハリアー』次期型、2027年公開か…新開発1.5Lターボ搭載 3枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tTjhKajRFLUlwd3EtejMtejRMNEtlSnZHMTFTUkY2YUZ0bEtGaWpoNHhsV0M0cFUyR0IzSXN6NHhkeDdHYl9adlUtcDVmS1BXMkNBTURyRDh5d0JSb2o1UkVQNTFyOGt0QXpMYWFMMldDdw?oc=5",
+   "published": "2026-12-14T08:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "3f09b2f7f7e6",
+   "title": "クーペ風に大変身?! トヨタ『ハリアー』次期型、2027年公開か…新開発1.5Lターボ搭載 7枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFhRbS12R3Z4QXIwVVJMZ2J0Q0g5bVRUMEliN3JVOHFTMldyaE9WR0NFZHd6c21xVm55UWZWWHNLblhlT1JjWE9pSndCQUlVNjlwVzB5Y3NqV0VrdWRxYUR1WWRHVkpmMWN1QlRGTThpWjVxQWlqdzRUQmJVamxTcHpqUGNocEZZaUJzVWFPdw?oc=5",
+   "published": "2026-12-14T08:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "c28b73a9d728",
+   "title": "クーペ風に大変身?! トヨタ『ハリアー』次期型、2027年公開か…新開発1.5Lターボ搭載 6枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdU1xYzlrYUNzam5xSEVLcDFQc25STF9IT1NOX3dfMnF0TWNKWk5Udi01Wl8xQmhiYk9qYVZoY2pralU4QWpuZ0c2NHdtdE55LWVyVDdMVzlBb3pFT0Z3NFZGMXY5TkxkSllTR1d6Mm5FTGpncWxhcjVlcmVuTGRfbGg5RjU5aVc4cGJfSmZwYw?oc=5",
+   "published": "2026-12-14T08:15",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "942b0752f55b",
+   "title": "電動化してもランクル? トヨタ「ランドクルーザー300」ハイブリッド試乗",
+   "source": "au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WRWJQSEppU3BXdmNPQUVDTDYxOFNkNEtDQXJxdkIyc3JNc3dnQ1ByMlBYalZpN29rU2Z2UzBYRWxKRV94S0JHc3pIQTBPY0c3bkhSTEVZTnlfNGlJSEU1NzFISW92amVmX0w3RFpR?oc=5",
+   "published": "2026-12-14T08:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "954ea63e2812",
+   "title": "水素で焼くとドーナツがふっくら【トヨタとBMWが体験イベント】子ども向け燃料電池車も",
+   "source": "愛知のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54MWZlbjF1c2xBMkxQNnFoRV9HLVNXWDgyQmdpVnpmdENiaVA2Mk5ZRmoyMUxtN2J2cmhzemlUMmlPbW1XQ0tTNF9UX2tlMkl0bmE0RWFfMnJFVjQ?oc=5",
+   "published": "2026-12-13T18:08",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "12072fd87210",
+   "title": "トヨタ自動車豊田章男会長がFIAイノベーション・アワードを受賞",
+   "source": "autosport web",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tMTY1WmVVdWVxbUdVT05NRGF1NXdkM2RaMXlQU0phTzNlMXQzekkzalhwM0lzLXo4Y1IxVnN2TEswUFBmeW41SXVKenplcnM?oc=5",
+   "published": "2026-12-13T17:02",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "16d1ea2635c7",
+   "title": "トヨタ自動車豊田章男会長がFIAイノベーション・アワードを受賞（オートスポーツweb）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4N1h2RDV3UVFLZTFzZmtyaDJxaWlvd05xSURXN3ZYUU1JekdRcjNJT0R2VVE4VXFXbTZVTjhrTGdwS3dYQUN4SVFjdkhRek5Tci1DaGE4b0o0UmZzaTRNNGlGeUNnaGhpLTJNTFRFNG5DOGlNcVdva0M0M25qa2c?oc=5",
+   "published": "2026-12-13T17:02",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "2167e51e2abe",
+   "title": "トヨタ自動車豊田章男会長がFIAイノベーション・アワードを受賞 (オートスポーツweb)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM3ZlbUlfNU5FUEZ2MGxxXy1ENElUWnNJeTNDRkZJNzRkdlNzdjEwdlgtUFlZZjVZUjVldWVBQjZ2ZTdIQjZiT2p5V2E5eDUzV3pMbnRDbUlWa0d2eURvRTRITE5HN0t4cU1MU0pvTXRrZjBLZE5mb2Y4U2REcm9IRWZ2Y09CU3lndlVuOVBB?oc=5",
+   "published": "2026-12-13T17:02",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "b4d35aec60e4",
+   "title": "【写真1】トヨタ自動車豊田章男会長がFIAイノベーション・アワードを受賞",
+   "source": "autosport web",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOZjNqZGtrbXVIT2pMZ1hSdGRQcTFvV0xmQjZyR3JURmZFd2NybzNNU2ZXUGo2cEJmVjdQc0h4YTlqc1JNVmNXN1pMVWZNUjY2XzRSR3hCRzJoeDZ1UUlrUndKaEhZN1pC?oc=5",
+   "published": "2026-12-13T17:01",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "8c531157f2b4",
+   "title": "焦点：豪ピックアップ車市場に中国勢が本格参入、フォード・トヨタの牙城脅かす | ロイター",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWo1OEJPaVQ3dDRmbk44VmNGRTd2RnFTWVBfX2tWdmg4WXZrQTkyZjhjeEtWTEVhblNZWXRobTU1Sk1lOUJMeGU4bFNWd2FmVE9GRzFUSDZhMUlCN0g5WGw0Z3NxSmZBRmY0UVdxWm5QRmt4RTlqOGRfR01VM3pIT2VvZVlwQXFjNGc?oc=5",
+   "published": "2026-12-13T08:09",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "6cd7ab7f53b8",
+   "title": "2027年は車載向け実用化元年に､｢全固体電池｣注目12銘柄",
+   "source": "四季報オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oeVQ1azdsU1g1YmtvOUlYSjFsY3lwMFlfY09uTHVvMHNKLTB0VmluZjFmS3RfVkU2Ym9NeE9ZWDNUQm1POU13QWtjYnFUWV93ZDEtRFl6WQ?oc=5",
+   "published": "2026-12-13T07:00",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "94f61f9417c7",
+   "title": "トヨタが初の｢レンジエクステンダーEV｣を中国に先行投入する覚悟 ファーウェイのADASやCATLの電池も採用",
+   "source": "東洋経済オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82T3dvLU9lS1IybmczengwN09PZnBHQjFBVG9Bb0FYV0xuUXNLMGVXd0R3ZUE0Zjl0M0E4M2lZdTNBdktWeGpGMGJzcHdaemk2MlRNWGl0RlVwb2V2emFr?oc=5",
+   "published": "2026-12-13T06:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "734df096f768",
+   "title": "FIA、上海で開催した「The FIA Awards Ceremony 2026」でトヨタGRとトヨタレーシングに加え豊田章男会長を表彰",
+   "source": "Car Watch",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XOVlRaFEzTXZuNlFaVWhVZzNRaEo5SWdfeWNMaVNrNW5WczRyNVRTT0dOSjNrMW42X0xGMFhSc2FFOUkwbjloVkRDMlhhQ1FpMy1ZOFhnTnhrLWFTOFhlb1d1aEI?oc=5",
+   "published": "2026-12-13T05:05",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "1b8064954e3f",
+   "title": "トヨタ・豊田章男会長が「FIAイノベーション賞」受賞！WRC・WEC完全制覇＆水素エンジン車での挑戦を高評価「私はクルマが大好きです」",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rNE5xNGtkTUhCeHBYa1RpSGIwaTczdnJsSkpCdlNNVzVPWURUV3FzVGkxeE1oQ3JMWTJuTWNjaW94cWVkN0t0dUowcGVHbnB4U2pyV09IQ0ZwVG1xdEJ0ZkJEWjV0ZThhMlktWW9GSXkzdGQ2QW9B0gF8QVVfeXFMT0RodzF5RU9kWkNiUno2REFUeTFsWnp2WHdObFZqSS1sU3pGUnd4bUhCaVJ4SWlENmluNm11Qk5ReXE4MzNsU0R4bFMtLWdualg1ajdvcERpcmxFbk9IYXBBQ3pKR3RuTDNfMWo2R0dONmd4Qkl5bTVEWnNOMA?oc=5",
+   "published": "2026-12-12T23:12",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "b35dc05d7c66",
+   "title": "米自動車殿堂入り「全員の栄誉」 トヨタ会長、式典であいさつ",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZWVNRdGNDUG9SNG9DR29JclU2ZC14SlVEWXJ3MmJNMnRGcmtBRjRSdXgxMDYxeU1RR1NtbUVXejZVUEt0a2lraGpadWxTTWFvT0xvZEp2SkYwdw?oc=5",
+   "published": "2026-12-12T17:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "868012a0b321",
+   "title": "トヨタ自動車のEV「bZ4X」（共同） - 日本車、迫られる事業戦略の修正 欧州EV優遇策除外の公算 - 写真・画像(1/1)",
+   "source": "西日本新聞me",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qelpNdkwwd0l0OFlmQ3JURzJEc0ZaZTltUWh1bVRTTDFhNGx4TGJ1S1I3cEF6RXlkMmxWemFfdlRmMlFHUDFzRVA3dE53OUh4d1JMNklBOA?oc=5",
+   "published": "2026-12-12T15:25",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "fbe7172d37ba",
+   "title": "【ハイライト】12/12 デンソー vs トヨタ自動車（大樹生命 Wリーグ 2026-27 第7週）",
+   "source": "スポーツナビ",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tbVkxTkJDRFpGekxuOURPX1dqazNINHBfcFlKMEUxME5DUzdEcldfdE5mWTNVREY1TE9xRWh2OXZscWFodldNeVpIQUdKX2duQVdGeGNnanZCOWV0?oc=5",
+   "published": "2026-12-12T14:59",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "1832b6d1b955",
+   "title": "日本車、迫られる事業戦略の修正",
+   "source": "埼玉新聞",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxODBNUlZLRXNMWUp3VkRiUTc4OFJRRV9fYUt0ZGcyeElfTEZyQVp4NkNsNi1zLW9FcTdZWExxNDYtMHJzZGhKSW1NbWpoSTUtN2hJaC1udw?oc=5",
+   "published": "2026-12-12T14:56",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "7642a823d4f2",
+   "title": "日本車、迫られる事業戦略の修正 欧州EV優遇策除外の公算（共同通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RVEd4WFV4MEdJZk1LNXlOTVFoWmwzOVh0SWtUN01VakFkb3pEUXZMZFZDZkotZ3dUZjN5R2EtRW13OWxUS1VSSjVPZktXSFFDbk9XOUQtWjFJNkRnU0VfcVl6S0RSa2dEeXFQbl9PZ2ZKWDIxSjctSWlaUXNCUXc?oc=5",
+   "published": "2026-12-12T14:56",
+   "kind": "sector",
+   "q": "\"トヨタ自動車\""
+  },
   {
    "id": "e82a1a893c0e",
    "title": "「フォルクスワーゲン津」リニューアル 三重トヨタ自動車が建て替え",
    "source": "47NEWS",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KZFI2d2NyQlUwajNfTnF4M2FHSnZ6bmlUZkpyLV9kZjRHVXUwZ0I2WERtOWoxb296aVphMG5weTZvZnItcFp4VkRWdw?oc=5",
+   "published": "2026-12-12T11:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "1758c0be2b34",
+   "title": "「フォルクスワーゲン津」リニューアル　三重トヨタ自動車が建て替え",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QQ2NPaWx5eDE3MmRVRXBhV3hjYjV5Vll6VEZQU2pITDRCQVplTWxWempHZVJKcXVMRWw4c01HQm5lckI1Y2ZLeFRaTU1IaEZVSE51SGd2cHEwcVVhQVZvblNDM0lXU2RUbmllQ3FEZjBNWnZxSDVlNtIBfkFVX3lxTE5EeDRPMjVVbW1FTFY2NlkyeWNmZEx6Y01lRnBOdk5iNnV5SmdjeXFfMVJjN1FuQUlIcDJrRFpsaExwT0pJVEhXSnpOUm5aekJQS0RXVW1vczAwclNOc3JqQTRQR0d5YTJpaFVoMzlkcnNOY1hzRVpVNVd0U3hHQQ?oc=5",
    "published": "2026-12-12T11:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
@@ -65,11 +641,47 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "bc2635f0c54f",
+   "title": "トヨタのミッドシップスポーツ『MR2』復活に動き？…土曜ニュースランキング 2枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhSWZyUVlMOGxPcl9uZXp3R3EtWVp6YW9wcUh5RU1pNWEzWHYwQ0xxZ0Fadk1jVWNyOTNyQTdHMkZrMkhkb1d0R21sc0tKRmdCTGVpc2pZTy1TT0hMb21tV2hmdFpIMkEtQ3I1TTNsVUhHQQ?oc=5",
+   "published": "2026-12-12T09:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "990b0484f71d",
+   "title": "トヨタのミッドシップスポーツ『MR2』復活に動き？…土曜ニュースランキング 5枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWXdIYkt4T19NWXAxYzVlZWE2cVRQazFSdHllSlBsbHZCT3haT2VONk0zRl9CcVBsSXlsWGUtcTRmRS1ZTU02eHhCV1VTMEtybUxFUWI2ZGVlUEJGZVZraGZ6Z3E0aEcxN2dPa041VjRFcUZzZ0p0LXVra3cwX1ZSZ0J2RnNOSWlpR3ZxcE13TQ?oc=5",
+   "published": "2026-12-12T09:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "4727380ed29d",
+   "title": "トヨタのミッドシップスポーツ『MR2』復活に動き？…土曜ニュースランキング 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTXo2UVRNX1p3SVR6MWMwczRqSUdMSU9lX2JuSkNjMGFBamx2ejFBZ1pYYU9kQnRUYTJabGtmVDVoYzluSFRKa3Jiak1yLS01YjZPektYaExvQzdDcndMYVdVUVFrWWNVVk43SVJvUHlyaUFya0M2ZjBhaVJOQzgwYWZpVG5ocWRxbm1CU2FHdw?oc=5",
+   "published": "2026-12-12T09:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "b6a9df0d48fd",
    "title": "「フォルクスワーゲン津」リニューアル 三重トヨタ自動車が建て替え（伊勢新聞）",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51Umh5d3loOWxWVEtnc3diSExZSW1IaVc3ckZjS0Q0cGFhRFFkWm1Hc3paeERreE1rRE4zWUw4eGE2UHpBcU5HOFp4dENIZFYwaTFmZjBCNlZLYTEzZTl0c1dOUW1LSUMwSnFqSy1sNzZGN0dnVEJ5Y1NvUk42a0k?oc=5",
    "published": "2026-12-12T08:05",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "549817630b53",
+   "title": "「フォルクスワーゲン津」リニューアル 三重トヨタ自動車が建て替え (伊勢新聞)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeDM0cl9XYlRCbnlHUlNIQm1FRW9lZDBpaTM0Q3dmSDN4M2xwWk1aU2k1LVAxMFlBaUFWQ1ZkaTRieU4yVjhMXzVJV1lvNUQ2VkdubVMxUDRJR2VyT01JUUxrZi1pd2RuUC1TLWZqdjdvNkZGd09DSnhzRUloeWNpQVR1bFVrLW5Sd1BEdEhn?oc=5",
+   "published": "2026-12-12T08:02",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -97,6 +709,15 @@
    "source": "沖縄タイムス社",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpWkgzM0lQY2FwSFAtaVd2Qkc1NlNQTkFWcEhkc2ttSjVZVExIamNyNGVYTFhGdU50c2Y5Sm9wZWRBLU1RcU5oU0pTTjBaYUNMRzd6ZlFQcEpGbGVsZ3c?oc=5",
    "published": "2026-12-12T03:57",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "dd716bde13d0",
+   "title": "「クリスマスも近いので」 会員からの寄付金で購入したお菓子などをフードバンク山梨に寄付 山梨トヨタ会",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EbUs1b29SX05Wemh5NXFMRHpOdnFZUWZGbVlMeWxuM3NJZFRiZWlqTHFEUHJ5TjJ4UTVXTUp2SkVIQVBiMTBBYnpDREtWQ1VVVkdXNktMSnI1UQ?oc=5",
+   "published": "2026-12-11T19:55",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -254,6 +875,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "b961d9ed92bd",
+   "title": "トヨタ『プリウス』はマイチェンでどう変わる？ 2028年登場、大幅改良の注目は 6枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KYUdNcGV1NTNhOFB2MWlfVlJRdjZtcWh5YkNZRi0xemx6MUFJUTRYOE5Xc1hNb2xIRzNxbER1blVTQm14Z1A3alc3RUN3bXhyUnhJOURwMEwzZTNWcUpIdTA1ckExZ25pNWptSVZ1eHFvZw?oc=5",
+   "published": "2026-12-10T18:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "b10f6894bc36",
    "title": "国学院大野球部が卒業生の進路を公表 前主将の赤堀颯はトヨタ自動車 日本通運、西部ガス、積水ハウス… 野球継続は11人",
    "source": "サンスポ",
@@ -270,6 +900,15 @@
    "published": "2026-12-10T17:00",
    "kind": "sector",
    "q": "輸送用機器 市況"
+  },
+  {
+   "id": "0a27f66947ae",
+   "title": "3年ぶりの増収増益でも、〝危機感〟を抱くトヨタの「事業構造改革」",
+   "source": "財界オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SEwwdjBjeUlKemF6RWJPaFM4UHZYeFRpX3JoeEhmMjFrTExYaXVXZFZFTklUQmlIQWJSZFF1el9KR1dvME95MWd1OW1CWmVLM1RMRg?oc=5",
+   "published": "2026-12-10T17:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
   },
   {
    "id": "0e87da1ef36f",
@@ -322,6 +961,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lVDRydUVNVDlZdV9RZkdYWndVa1EyMXE0TWl1UGY0Z0gySlI3WDNLVi0yLU4teG5fMVhJLUkwMFNQSV9iTC1KX3h2MkU3Wi0zWnVIdkk1eUgwRmZ2YUhBenJHUy1wMU1EUXlyNm92djMxUG5wOG5yVHBNalV4XzA?oc=5",
    "published": "2026-12-10T11:59",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "4e5842b40dbd",
+   "title": "なぜトヨタの若手が「ランクル40」を直す？ TOYOTA CLASSICのもとで進む「人を育てる」旧車レストアとは【PR】",
+   "source": "くるまのニュース",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54LUVOY001UWRoUm9EZnBVTjZMT2FZdk84YUdXOFVqQU9WRUJ3Y0VUeExYdXhUVVVybXdqNENHSks0SG1nS1VHai13TnhoWkktc25Ha0otTkktZzZXc0ZRT1l3?oc=5",
+   "published": "2026-12-10T11:30",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -412,6 +1060,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BYVEyZlhienkwWnc3YXB6MUpkMDMtdmhfcXBRaG13ZXp3Q2swYnhtbEE5b3h6UnM2QlpIdFZKRFQxRjB6YUt6SnQ1MVRzbG5RWUtMN1gtWEtJVlpRQ0RQWEpVU0lJRlRpNVI5YzhCR2kxX1g1TTYtdWpERTZZQ1U?oc=5",
    "published": "2026-12-09T17:40",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "5cd74517b978",
+   "title": "トヨタ、自社株ＴＯＢ終了 １億875万800株取得",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nM3FpbjZZUktFelVoREhsc0Y2djB5a0o4TDlKTEg3WXM4cUNiRVlLN2VtOFdPOEhiNWpfendkRFJWbkgyQTM2Slo3RnloQ1ZScHdWVEFn?oc=5",
+   "published": "2026-12-09T17:03",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -596,6 +1253,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "e736fc9800be",
+   "title": "トヨタ、「欧州の車部品工場」トルコどうする？ EU保護主義の逆風",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LaFo5TFVWWVNkeEw5enVSdTVuYzF3bUd6Z0p3MzF0czk4Z3dUcVNVa2JxWGtvZzBJdkI0YzM3YzVkRnJJYmhyXzRHY1VudGl4VzliNWtuRHZiUXBIc3VsUlZ6Qkd0RXM2S0FhaA?oc=5",
+   "published": "2026-12-09T05:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "7bf33911305b",
    "title": "【アナリスト予想】トヨタ自動車、27年3月期経常予想。対前週0.5%上昇。(アイフィス株予報)",
    "source": "Yahoo!ファイナンス",
@@ -646,6 +1312,15 @@
    "source": "Research Nester Japan",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFpHdXdvaUtTZEpnMkZ5LTZDTTE4NTNrM1BGMlpkWF9YRC1sbGpnck0yd0VDWVAyT0FhRzdGSUg5cGxNdzEtMHlMUVl0NEJQVC1BTkJVbVU2WnZtM1NKUEJuTUR6X0FlNHBQWjhmaTlHNzVoQ2lyVkYzYWxhVFRsLTNtT0ZvLW11NTQ4Zg?oc=5",
    "published": "2026-12-08T17:08",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "4195db103a99",
+   "title": "半導体製造装置市場の規模、シェア、成長率、分析、レポート（2034年まで）",
+   "source": "Straits Research",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTQ0TnMwSFhGZi1icDUzT0VHT2tpREVVWloyN1RQMlNwd08tNUxINnhyXzZNdnE4WnljQlA4U3pmTjBTUzhzbFUxcUhlM1dFVFJaOVcxRGlkMVREWHhRaktkZklDenJRV0ZvUVA5bDdEeng4bWpPeGN6Ykt6QTNVdFpWZnBvblRfZ3c?oc=5",
+   "published": "2026-12-08T17:00",
    "kind": "sector",
    "q": "輸送用機器 市況"
   },
@@ -717,6 +1392,15 @@
    "title": "習近平「EVの誤算」に世界がとばっちり！VW大赤字も「トヨタが健闘」しているワケ",
    "source": "ダイヤモンド・オンライン",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDJweTg1a1QycnlwdlV2VC1ON0Y5aGRxbTBYaHJSRzA1LW1ERHVMYkJHT3dlOGNnelJOYk16LWRCeDlaZ3YzMXlLVDJPMUx0TVBaZWFSQVhvTXRGVTJ3RDZZVkdtX25ZY19UQUl3X0gxa3BtUjFFc3J4WkQ2NnFHdHJDaUxyeWU1VUthYko3UWFPSHdpRkRGT1JmaGctWHRWdXlOWlhIQmdOVXE5N1dyWnEzNldfcHZZOUpJ?oc=5",
+   "published": "2026-12-08T15:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "bff38aec0aa3",
+   "title": "習近平「EVの誤算」に世界がとばっちり！VW大赤字も「トヨタが健闘」しているワケ",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZlpmZG9Cc1hwblNqLXROWWU0blBWMFlIOEhPTkM0b0ktdTBUMjdmSUYybjRuVGNuMDc5QjVGMlBNMEFwMDJYYXRMYTZqSUtpZlE?oc=5",
    "published": "2026-12-08T15:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
@@ -866,6 +1550,15 @@
    "q": "\"トヨタ自動車\""
   },
   {
+   "id": "a4d84b8ad933",
+   "title": "トヨタ『センチュリー』2ドアクーペ、2027年末に公開か？ 市販モデルを大予想！",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNHV5WWxXNFl6Zm9FSi0xLWlldGN1dVZLU2FCa0VJOWJBcnJXUTJvQXBYUHlHT3FIUnJFYlpLc0ZYVVRQdjJTYkxNYnEyY0Q4ZWNRRGdDdU56V0hIdmZ3?oc=5",
+   "published": "2026-12-08T12:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "f15e058580c8",
    "title": "「EVに乗ったのに、次はプリウス？」 充電器は故障、遠出も不安…約3割が「ハイブリッド系」を検討する根本理由 (Merkmal)",
    "source": "Yahoo!ニュース",
@@ -938,6 +1631,15 @@
    "q": "輸送用機器 市況"
   },
   {
+   "id": "b60f425ea548",
+   "title": "トヨタがめざす東北発リサイクル技術 廃バンパーなど、東北大学と連携",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16Njl6OTQzOFotQXFFMENmbmQ4LVdMUHF6UHA1N3hPZmlxaFdpdlppc1dnM2taSUdQQUNYRFZaeTRPMzJ4Tkx0b3pPUkRzMVlVZUYxQ1RKZ0d3U1kwT29vMUN6c2VPeTJKaVpDNA?oc=5",
+   "published": "2026-12-08T05:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
    "id": "0468de99f428",
    "title": "【令和8年熊本地震】トヨタ、被災地の交通情報確認できる「通れた道マップ」公開→SNS反響「これは助かる！」「こういう情報ってありそうでなくて…」「これ大事！」",
    "source": "山陽新聞",
@@ -961,6 +1663,15 @@
    "source": "中日BIZナビ",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NU3N0OWFmVkhycDJ2STRwNnNXM05VeVVPTGRhYkhzRGlaM2F1RTJ2MDRKaVhqYkZVYWdpTHB4TzdyakJIOVk1TllGV1ZHZFBGLWZXZTdFVHByamxkSmhV?oc=5",
    "published": "2026-12-07T17:33",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "a424b1865617",
+   "title": "トヨタ『ダイナ』など1512台リコール、エアバッグ不具合 1枚目の写真・画像",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMExHLUNqcHF3b3dnLTJnalVqblhMbjl4cFhiUFJoeGhlSjVCTUdQREVzRjdUaTVXdXZBWFpXZEMtM0R0d0p4UUlQQk50dzFsQ3pBaFg0NG5ISHVhTTFQT3pjLTIycjNsaXVLWQ?oc=5",
+   "published": "2026-12-07T17:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -1322,6 +2033,15 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEbFA1VUIxTDlMV042QjlQempNV0xjSERoR1F3SXo3VERHZDF2UXNDSjJBbzVsZWZnWmdFMW83aXdYREtrZ1IzUFhWcm9yazBkVnN3MUNvM1ZyTjlM?oc=5",
    "published": "2026-12-05T17:24",
    "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "9df1fb4a2bc5",
+   "title": "大樹生命Wリーグ2026-27 レギュラーシーズン 第6週 GAME 1",
+   "source": "Fujitsu Sports",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUUEotZ1NncENlMmFOMVQ2emZhTnVsdkVCZVRMV3RDcG5RbnhjdnhYc05LQlkwOHNOVXBxZWFvUUdtZGxIQUVkQ3BqbTZsVjZmd29WQkN6ZDhfcmFOeHBoUQ?oc=5",
+   "published": "2026-12-05T17:00",
+   "kind": "sector",
    "q": "\"トヨタ自動車\""
   },
   {
@@ -2429,6 +3149,15 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hV1JnV2VfLXZ4aW8wMl9IbzNfTm9LVnJpZTItekY1MF9xaDZjalU5V3hDX081ZUwwUDBsai1LNjVpbDF6X0paUm0wRzRsa25XSjVqal9GdkI4TmxIRGRuRjNYekx1ZW9aN3RwaV9WVQ?oc=5",
    "published": "2026-12-01T17:00",
    "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "1dbee570bd23",
+   "title": "ランドクルーザー“FJ”を一部改良し、丸目ヘッドランプとアドベンチャーバンパーセットを外装オプションとして新規設定",
+   "source": "トヨタ自動車株式会社 公式企業サイト",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBRVN5WEstaUJsa1BsZ1JGTk1zV2oyZjNOQ3FOeFVFSzFVZngtOGV2UmxZTGtOSHhCZUVCS3ZEZlNWUkF0VlA3NnhqRlRUVk5lUGFacXlsR3BGZmZQcTdoMFlCUTU?oc=5",
+   "published": "2026-12-01T17:00",
+   "kind": "sector",
    "q": "\"トヨタ自動車\""
   },
   {
