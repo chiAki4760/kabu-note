@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-15T12:35",
+ "updated": "2026-12-15T17:00",
  "items": [
+  {
+   "id": "0960659b1de5",
+   "title": "【12/15 今日の市況】日経平均485円安！三菱UFJ・三井住友FGが7カ月ぶり安値！半導体株に続き銀行株も弱気相場へ",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BVzFVVGtZTjNidEN1ZlUycEl0cjBKM0g1YTlWN2kzdTJ5OXhwTTJSQlFqSWduWFFMS0xR?oc=5",
+   "published": "2026-12-15T16:29",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "358bd8f51104",
+   "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】繊維製品 【下落トップ】銀行業 [15:35](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWJraUNWSFFvcDk5THBvVTdxRVVnOGdEZWVocjdVVUlxbXZzZElRVElzd1VUV2lnZFhMLU4zNHV6cE9acG9BVjI0TG14R3hDVGxSVEtvbUdYWEhQWmFVdGU4VHowLWVkQlllNnk4MWV6S1ZqUlFMbWdnRHZzSEQxTGlOU0tqdEk?oc=5",
+   "published": "2026-12-15T15:50",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "540661212eae",
+   "title": "東証業種別ランキング：銀行業が下落率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmtuRko0Y1pNYkozcC11bFNpNXVlZl9jSW5tam1GNWtSNlN0ejFJWjJWTllWU3Y2QnpKV0xiWkZtRllDcldhbTJNRHE3YjNuTEU0MTN6WFM4YTItM2IzdmlwTG4yelAwb3BuLVpYQ3VNOEprcUdZZmVKYXJxQzNucXBpMEJTV3M?oc=5",
+   "published": "2026-12-15T15:44",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "c528829f6d8b",
+   "title": "豪金融当局、銀行にサイバー防衛強化要請 耐量子計算機暗号移行促す(ロイター)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa0YwaFZ5eUN4U2MwYzZZMDZVMjZDV0x6elVZQmlrcEtxQVhvQ2ZWanVFYUlCRGx4b3RLQ1NlQU5ZVWdma09qNkNGS2FiQm1zS1dKcnhTVm9SWjNsVHdSVjF2aHUwSUhia3JrcHVBTm5rY0l2M3JQaXkyd3Bvb0NaN0xIS3hXa3c?oc=5",
+   "published": "2026-12-15T15:43",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "98d3b9f3f71f",
+   "title": "欧米為替：デイリー見通し ポンド・円／英金融政策にらみ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQWhRaE0zU1BPWGtmSjVOb0JvZDlKNHFXM3ZjS0hfOXR2TkZOTU51RWJtYk9EbVZfeXRHeUJSN3hNQ19zQ2w1QVgyVU9FNkNBSUQwWWlFWjJZc0E2aVlSOG5sTG8xLTRNczRRbFNpQllRRzVIenNxOUtrMTM2MERrYWh2M292WWM?oc=5",
+   "published": "2026-12-15T13:21",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "f42b00f542f5",
+   "title": "本日の【業種】騰落ランキング ＝ 後場寄付 【上昇トップ】電気・ガス 【下落トップ】銀行業 [12:33](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZl91dnJlb1FHTTU3Wm5qQnFaRzRIWmFPZ1Q5R1dWbzY3Y2VYUHVleGM1Ujd5aEZrQ2duV19fM0o0VUxxRi03MHRzenAwMHBQQWtCQnpGUS16NmJsSkFBeTNIc2hqRmlxbjlQZkFKaWdKVnc3VC1ybnN2R1FTY1N5cWtUQzJLYnc?oc=5",
+   "published": "2026-12-15T12:48",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
   {
    "id": "161be3031e32",
    "title": "本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】電気・ガス 【下落トップ】銀行業 [11:31](株探ニュース)",
@@ -101,6 +155,15 @@
    "q": "銀行業 市況"
   },
   {
+   "id": "a20fcc7b6728",
+   "title": "インドネシアで民間銀行再編、三菱UFJは傘下行統合 資産や業務拡大",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FYU55N2p6anc3bXBmYm8yb2dMLXY0allENjJ6d1lqOG1OVmR3dG5aajNJSnl6d0dYVkx5dE5VOFpNVEV3eHJfejNOUjRWV1hHWWtOVXl3cTBDeW9zdE5CTUo2QzJ4TjRGVFh2aw?oc=5",
+   "published": "2026-12-15T05:00",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
    "id": "58b0749c47ea",
    "title": "【欧州市況】債券買われる、天然ガスやテック株の下落で－株は小幅安",
    "source": "Bloomberg",
@@ -108,6 +171,15 @@
    "published": "2026-12-15T03:23",
    "kind": "sector",
    "q": "銀行業 市況"
+  },
+  {
+   "id": "d09320c9848f",
+   "title": "個人向け合同運用指定金銭信託「E-Trust王子ホールディングス株式会社第1号」の募集開始について",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fN2wtUl96eFFzZUtsWUd1X0ViZTZuZ0E3SnpUbDRaM0x3bXpmM3BHRmZodUJrS2tsak5oWnN2SzVIM3VKT0ZMeDVSb1pmY19EZ3VwVkp6WlgzTEkwak1JU2xudmp3bVMzRGkyR3l6YWc3dw?oc=5",
+   "published": "2026-12-15T03:10",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
   },
   {
    "id": "b5bc4e05c8c8",
@@ -281,6 +353,15 @@
    "q": "\"三菱UFJフィナンシャル・グループ\""
   },
   {
+   "id": "8904aec77843",
+   "title": "三菱UFJが「エムット銀行」でキャッシュカードを全廃",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMT2ZxWUdkRnJuTWhsVjhaUlJDRGZ6a3EyLVlEc2dJX25RRUh0X2RNM1Qxa0Jld3huRW55ZTFRY2hjZFd3eDVtZ3cyMGdqUE91bnN3QVpxUEw0Y01POHhF?oc=5",
+   "published": "2026-12-13T11:30",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
    "id": "7e8b50e0bee1",
    "title": "デジタル通貨は「共存」の時代へ Sibos2026にみる 金融機関に求められる備え",
    "source": "ニッキンONLINE",
@@ -407,6 +488,15 @@
    "q": "銀行業 市況"
   },
   {
+   "id": "2f6249c95a1a",
+   "title": "日経平均は大幅反落、米株急落とAI投資懸念で58000円割れ／相場概況",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sSHdRNjBuRTN4ZURNWkZ3Tjlya0pYVVpWMlNCb29remZUYTlKOUxtcG4wLXBSUVB2SnhXR3RJZy1OdVZDN2k0VjhZMTdwV28xcDZpMjFGTklWWUtMUGJsbA?oc=5",
+   "published": "2026-12-11T16:20",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
    "id": "d6f021a4039e",
    "title": "東証業種別ランキング：サービス業が下落率トップ(フィスコ)",
    "source": "Yahoo!ファイナンス",
@@ -511,6 +601,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwN045OEVGbW9BdHNtYnVVSnBHVFdWS0dhUU40NllrWlRqUXVaX3ljTFpRVFlnWEN6RlpCU04yN0Vwd3JUQ1ZuV2VJTkV1amxVejg3VTJpdVMweDFMVnZXSXRzcWYtd3BJdG5MbQ?oc=5",
    "published": "2026-12-10T20:37",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "4a7747c1f693",
+   "title": "金融庁、スルガ銀不正融資 全面解決へ「金融ADR」活用",
+   "source": "ニッキンONLINE",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wbFdMNTlGcWVvdXhuUUVEZWs1aE42Sk1wLU9PelBPTDMzVmhQNFo0ejcwMUQtVURpellOX0ppalM5LTREbUl2LTJBcDRFSkdwaVMzQkpn?oc=5",
+   "published": "2026-12-10T20:09",
    "kind": "sector",
    "q": "銀行業 市況"
   },
@@ -627,6 +726,15 @@
    "title": "みずほＦＧなど銀行株堅調、ＦＯＭＣ通過し一旦ショートカバーの流れ",
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vSlJuSEJHMVpfdFNITWtLeVVtb25raTdxUnJJMFhiUVRYc0tUUlRuMVhhM3ZldXNuTGZHcXYtdWdfa2hLdkRCOF81d1NhaGhJVDJkSFhTR0VGc05UNXVDbA?oc=5",
+   "published": "2026-12-10T10:06",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "9567982e51ac",
+   "title": "みずほＦＧなど銀行株堅調、ＦＯＭＣ通過し一旦ショートカバーの流れ◇ (2026年12月10日掲載)",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84VFBCSWhZSFAwcEhseXk3M19Cd1kyRzBmSURoRm9Vdlk3MkRudXFRTmpWUl9KMWNDMXNwY29QYXhaUkxFUGRMWTBEUGx3WjNqM3VqVVpFa2hnZS1tYlE?oc=5",
    "published": "2026-12-10T10:06",
    "kind": "sector",
    "q": "\"三菱UFJフィナンシャル・グループ\""
@@ -1253,6 +1361,24 @@
    "q": "銀行業 市況"
   },
   {
+   "id": "6965b0aa1b4b",
+   "title": "建設技研は大幅安、１４５万２５００株の売り出し決議で短期的な需給悪化懸念◇",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTOHlSMG1hM1pnd3hJaW1NRGJjRXdGUkdsdW9DdEFiRjVQYVFycEQ0aloxRWlHNzFXX1ppV2tZbW04RjNobmxvdElhaDBTdVI2ek9qRkVYMHh6dE1ESmVz?oc=5",
+   "published": "2026-12-08T09:23",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "116e2599ecfe",
+   "title": "建設技研は大幅安、１４５万２５００株の売り出し決議で短期的な需給悪化懸念◇ (2026年12月8日掲載)",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzdzZjdm5HcDRJTU45djVUQjB6Q01tRGZOSFd4d3BMRldla2oyUlZERkVRRlBEa3BlclRWNHBva1lPSnlPZTZqSVhGOE9LQ2x3NDVEekJSSHBpY0pTSnc?oc=5",
+   "published": "2026-12-08T09:23",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
    "id": "45cffdd8d5a7",
    "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
    "source": "ITmedia",
@@ -1762,6 +1888,15 @@
    "source": "ビジネス+IT",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjYWhIek85RVhPVjBWemtqdGFZM3piVHp2Z3dpYWJiRzBGMkNpbklRbGNnZFhfcGMxVk1jUE80SE1LRzNMdWdVbXctQWhlbUk?oc=5",
    "published": "2026-12-06T06:30",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "db50eb88132b",
+   "title": "金融資産350万円「妻とけんかせずに、楽しく暮らすことですかな」73歳元公務員男性の年金生活(あるじゃん（All About マネー）)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTZqNnd5S2hVdWo5WkJzazlzY2k5aU01MzR0LUEzWXlrVWViMFJMd2VJY2loRk9zR3lFQlN0NUQ5MUJGeGhkMzV3d25iNWQxNVJONjVoeHk3akpwOWJUVDIwSzUwMmowZHNWQ0hhLU05TDRWdUJzTlp2R2tmSVZvRDFXUndUMzQ?oc=5",
+   "published": "2026-12-06T06:10",
    "kind": "sector",
    "q": "銀行業 市況"
   },

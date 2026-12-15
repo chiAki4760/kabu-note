@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:35",
+ "updated": "2026-12-15T17:00",
  "items": [
   {
    "id": "a01e8551b02c",
@@ -18,6 +18,15 @@
    "published": "2026-12-14T10:00",
    "kind": "company",
    "q": "\"積水化学工業\""
+  },
+  {
+   "id": "50254273eced",
+   "title": "化学メーカーの大幅増益は、世界景気の回復を意味するのか：ごりおの化学素材業界最前線レポート（7）（2/3 ページ）",
+   "source": "MONOist",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBINFN4TXJxMU1IOUl4aEpWX3ZHd0JSSGVEVXFSVmF4TFM5UVFxY1dPYjFPMVZTejJqQjduSVdJVk52MW82UXZfT3JSM21QRzRhZVpDdVU1ZWpfRmZEQWZBd0Y3R2FnbUJYRmhBS2dzbTZZdw?oc=5",
+   "published": "2026-12-14T07:00",
+   "kind": "sector",
+   "q": "化学 素材 住宅 市況"
   },
   {
    "id": "ffde8d78a611",
@@ -267,6 +276,15 @@
    "title": "ペロブスカイト太陽電池、東電ＨＤと積水化学が生産や販売で協業…量産し自治体や法人向けに",
    "source": "読売新聞",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQUFOcklKb0Mza1NNTWY3bGp3bUwwZTNhTnREUUZKbkpHU0N6R0FBWjFiMEhub29BWDlZVWZvbHh2b3dMRXZSOWl4Y3o2NzRkb1VxRndHbnB4MmF6ajE0a1lWTDI?oc=5",
+   "published": "2026-12-01T20:32",
+   "kind": "company",
+   "q": "\"積水化学工業\""
+  },
+  {
+   "id": "d1c8bbe9c2e9",
+   "title": "ペロブスカイト太陽電池、東電ＨＤと積水化学が生産や販売で協業…量産し自治体や法人向けに",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83WnFNWTJfNVpzVGI5enQ0d2xKa1c5VUVNVnRwcUVDTGQtd0thUU52OWNXYUZJZVNGMXI3RzQ4UFNKS0xyUmpQcjhtYVd2SXhncVI1X195QWNSUWViZjVn?oc=5",
    "published": "2026-12-01T20:32",
    "kind": "company",
    "q": "\"積水化学工業\""
