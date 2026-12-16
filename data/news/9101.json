@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:00",
+ "updated": "2026-12-16T11:56",
  "items": [
   {
    "id": "5b7c5fc22941",
@@ -99,6 +99,15 @@
    "published": "2026-12-11T16:14",
    "kind": "company",
    "q": "\"日本郵船\""
+  },
+  {
+   "id": "f5764c24fd6f",
+   "title": "(株)商船三井【9104】：株価・株式情報",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmbUkteHBkV21ROEJwb0FpWTctZ0ZmWmRzYUxkRTljMXltVEhlMlZEMmlGdVJjOU9EbUk3WnBxYU9nLVJqZDZua05mMi1KbzlMSUE?oc=5",
+   "published": "2026-12-11T15:53",
+   "kind": "sector",
+   "q": "海運 運賃 市況"
   },
   {
    "id": "76c19dcfa6ad",

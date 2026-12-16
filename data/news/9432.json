@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-15T17:00",
+ "updated": "2026-12-16T11:56",
  "items": [
+  {
+   "id": "713fed0eba65",
+   "title": "本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】空運業 【下落トップ】石油・石炭 [11:31](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVJIMnVjR3NueTBvVFBpR3hmUW5VQy1iZXNuTFFNSndFdlVvYmdELThQQkJ6anlkQk4wbjBoXzY5T0ExX2dpTnpWSE9rVFFUMUl3cm1KcVhtZHZ2Z0VQNzRQS29sWVNDSmtvNk56QzhhbWk0UXFNdmhXZ2tsaGhLZ2EzT0cwVTQ?oc=5",
+   "published": "2026-12-16T11:47",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "223388ea9009",
+   "title": "本日の【業種】騰落ランキング ＝ 寄付 【上昇トップ】空運業 【下落トップ】銀行業 [09:06](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUjVOSVFyb3lXaTAwN0VJQkVPd25ORzN3dk93bjg2eGgwZ3RKcTlGWjlrZFNzejVDU0RfdmNqZ1d4QTBPcnFkSVBIT0VsLUNTdmhwWUxNWEJRRGxVaFE2eEx4Z1lKME45OU1LOE1MZGR3SjRIQVc3eng1eDc3c080QUltXzcxbm8?oc=5",
+   "published": "2026-12-16T09:21",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "e9c013007713",
+   "title": "NTTデータ「ローンデジタルプラットフォーム」に不正アクセス、京都銀行顧客の本人確認書類画像データが漏えい",
+   "source": "ScanNetSecurity",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUXp0eDhUV00wbHRfTXZQeG4zSlpuR2ZYRlJfa3hCSFBoOHl3dHN2NVJxVzllSndLcVN4MUk5M2pUV0diWmFxNWlqZkdqclJROGlubVJDMXJSRU5zYWxuMDdITnRWOXdRb3ZaYg?oc=5",
+   "published": "2026-12-16T08:05",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "29b00d881440",
+   "title": "本日の決算発表予定 … ニデック、ＮＴＴ都市Ｒ、いちごオフィ (12月16日)",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43NUhpN21RS1NGYTlvMUJ4Mkg3WGlqYTFKLWFXTG9oT09uR2NfQnJFT2hJMjh1RDVXeFVNak1ha3Q3cXRpdWp1WnNkRzFXLUFtWDhrWVE5SURQZDk0a2hOXw?oc=5",
+   "published": "2026-12-16T06:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "73031bb24f07",
+   "title": "NTTの木下執行役員「稼げる特許狙う」 データセンター向け光技術",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUzRyVXY1TTAxZGlqZ1NTTzBhR1ZINDhLRE1TVFg3NHBnR195Q3BxcG5rOE5maVAydmJFMlhDUHhsVlZLVHZoMFU0ZmdoTGlpZWUxZ2EyLTk4dkZvY2ZPTXZFY3p4a1RZZ0Rqbw?oc=5",
+   "published": "2026-12-16T05:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "181c581ad3fc",
+   "title": "検証 商品市況のスーパーサイクル（93）イラン戦争のパラドックス",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05Y09RMnFqbEhWcTBjV1J1SUY1Z0hjQXN3OUpTMFBTZWs2NEpQamtWejdoRjRjMG5fZmdZUGh6eVh2RGJ0SUNxZW1tVDVNVnpnYnlfSlFsNXE?oc=5",
+   "published": "2026-12-16T05:00",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "908276996837",
+   "title": "ドコモ分割統治、データ強大化を進めるNTTグループの再編が「もう一段の深化」へ…新成長戦略の全容、幻の“ドコモ持ち株会社化”構想が復活か!?《再配信》",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmTTdGdGNjb2wtT2xZald4V183Q0k3ME9nbkhFRE5ZUmwwYlh0NHg5RlhVY1VzWVVKOEMyRXctbjluOEtVTFJ3SEtKWjM?oc=5",
+   "published": "2026-12-16T04:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4d04b7304a99",
+   "title": "NTTプレシジョンメディシン、在宅電子カルテで料金抑えた新プラン 月額2万5000円",
+   "source": "医療テックニュース",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VTI2VXZlVFZNTGlwNFk3MDBOQkJRVXN5Rzg0SzUtX0xsbVZ3YTdtYTRQRTVxQ2xfbV9KOWJMWno1T1ZocG5lNmRUQUpJblVXUE9qM3ZvY0h4UU1lS0tuSW1BS3UwSGNvdzRSN2VaMA?oc=5",
+   "published": "2026-12-15T22:21",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "7e3fd22a451b",
+   "title": "公式ホームページメンテナンスのお知らせ | 2026年 | お知らせ | 企業情報",
+   "source": "NTTファシリティーズ",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlMVhzZUJQY3FVM212Mi1TdUM5VTdpRjh1T0ltam1TZDJyTlpSVHlBRHd0MHFUalJFYm9RdmdJQVVWMno0Wm5nOUpPMmtmSDhvVHFwZDBnVm9ZeHFFakVqQ0V0TjByQThXWFBZdQ?oc=5",
+   "published": "2026-12-15T20:33",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "edd87f847764",
+   "title": "MARCH以下の後輩の7〜8割が、NTT東日本・IBM・NTTデータなど大手へ「うまくいかなかった人は圧倒的に量が足りない」",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0NrbGlaOXdEN3VsRjlyUjk3WjA1bVoyNUtOU0RtXzJTU08yMzZJU1RWUFpCRGo1NF9jQWwwRDVlX2c5eV9SZXNhTXNlcDZVU2VGclNYekd6VWo0SjFMTFlTVWp5ejVjWl80cF8zWUdYcWFvWFp0eVljUk11aEFFWGVPMXhMTnFNVG94ajB3?oc=5",
+   "published": "2026-12-15T19:10",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "38872ad70622",
+   "title": "12月日銀短観から見た26年度業績見通し",
+   "source": "第一ライフ資産運用経済研究所",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBcmdQSWI5cHFIZ0xtTC0wODhuMVRyZmVtTjNOLXdRR1c3RGt5QUdHTjhfWm9KeVZrTU9CdWR1Y3dRUzF1ZGhQMU9FZEREWkpSSTByeEZ5UkJCYUE?oc=5",
+   "published": "2026-12-15T16:22",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
   {
    "id": "358bd8f51104",
    "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】繊維製品 【下落トップ】銀行業 [15:35](株探ニュース)",
@@ -18,6 +117,15 @@
    "published": "2026-12-15T15:44",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "f27f4d7aadd7",
+   "title": "明日の決算発表予定 ＮＴＴ都市Ｒ、いちごオフィ (12月15日)",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80b3N2YkcyRU9PbEZoVzVnVHFvTDdtb1p0UENpQU1vS25QTENWRUxRRjJSX2xfcEdOamllREUyc1ZHV1NMSXQ2TWx3X1hXdmMxWTNsTlJnWGtsYWduakpaVA?oc=5",
+   "published": "2026-12-15T15:41",
+   "kind": "sector",
+   "q": "\"NTT\""
   },
   {
    "id": "1620ddab6816",
@@ -60,6 +168,15 @@
    "title": "ドコモFG「dカード」の不正利用調査にAI導入 NTTドコモと連携、約75％をAI判定で対応へ",
    "source": "EnterpriseZine",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByRE9MUnB4TjZVNVBpZE1XdTJUQXZIdlhST0tESC1hOWt6dHdvbk4ySTJCNVcwSmRVaUR1d09rSGczYUFpU2pWMFlHSGtIVmJpdmdjWFJB?oc=5",
+   "published": "2026-12-15T13:40",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "b03fe710fe99",
+   "title": "ドコモFG「dカード」の不正利用調査にAI導入 NTTドコモと連携、約75％をAI判定で対応へ",
+   "source": "EnterpriseZine",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9USmtmSW15aUNMUnN0eF9ydE9EUkppZ09tQkE4MG5sMGx3cWpBdWZDREs3NTUyMDdOR05iWlFjT2ZVYWFZb004REVINHYtY2ZNLWYzNjhvb3U5QQ?oc=5",
    "published": "2026-12-15T13:40",
    "kind": "company",
    "q": "\"NTT\""
@@ -218,6 +335,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "903b64f06606",
+   "title": "パロアルトネットワークスの2026年「アジア太平洋及び日本のパートナー・アワード」で「Strategic Win of the Year (SASE)」賞を受賞",
+   "source": "NTTドコモビジネス",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40cm95LUY0a1ItWU1aejFhRk1zZzBndnRtLW5meVdTei1sUWZ1VnExUm9VTDhuZEVwU1hHUlNUOFFZX1diRWdUM3dDTkl1VnJFWllhcFgwS2hVbU96SG5qNGpEZnN0U1IxR1ZfVFI1c3VZUlZGcGVESGt2OA?oc=5",
+   "published": "2026-12-14T14:06",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "2b5d7fa5735c",
    "title": "12/13（日）NTTジャパンラグビー リーグワン 2026-27 第1節 ヤマハ静岡ブルーレヴズ戦 ｜フォトアルバム",
    "source": "クボタスピアーズ",
@@ -326,6 +452,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "db25b6185f9c",
+   "title": "【公式ハイライト】 LR福岡 vs L戸田｜NTTリーグワン2026-27 D3 第1節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Sd0FEcmd5ZXRPOXNDQWlGb0REeEJZaWtiNENWN29rbFcwTjlWbTdvbTBpQzBZYjdHM0NNSlNmb21zNXZZZHc?oc=5",
+   "published": "2026-12-13T23:41",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "4277010c7997",
    "title": "NTT西日本の「証明書発行サービス」にサイバー攻撃の疑い、学生・卒業生の証明書が漏洩の恐れ 京都大学など全国191校が導入、在学生約116万人が利用対象|セキュリティニュースのセキュリティ対策Lab",
    "source": "合同会社ロケットボーイズ",
@@ -349,6 +484,15 @@
    "source": "league-one.jp",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTUGZKQ3JIVnpHSzVJWVQ1RHBvVXdjeFluOGZRdkllZTNwREFQR0lyUUFuVmFxX2VjNmJsSTZWZjcxOXU3c19tb25XWUlLeWNncDBJ?oc=5",
    "published": "2026-12-13T16:44",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "553b9ffb27fc",
+   "title": "NTTリーグワン2026-27 D1 第1節レポート（神戸S 28-43 トヨタV）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5NGJwdVVMaVI1VWVQa1pMYVQtd1ktXzNXNFVBbWU0ZERBb2lvZEp2d01Wb3NtdC1Nd0JycHJaX0g1c01HdXNfQ3lva1dUM1YyQVpB?oc=5",
+   "published": "2026-12-13T16:38",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -389,6 +533,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "7d3493af660e",
+   "title": "【公式ハイライト】 釜石SW vs 中国RR｜NTTリーグワン2026-27 D3 第1節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43a21xbW1yNktldU9aM0RmVVZ2TWhVTW5qaHhxSHpVRTRhV1k2bFVEQm12cW9pa0YwSnhTNmpramw1MTQ2Tmc?oc=5",
+   "published": "2026-12-13T00:31",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "72de7009605e",
    "title": "【公式ハイライト】 東京SG vs BR東京｜NTTリーグワン2026-27 D1 第1節",
    "source": "league-one.jp",
@@ -412,6 +565,15 @@
    "source": "league-one.jp",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EQlB6NUhxZHR1ZmdpM1V3VlBPUU96SldHMTcxM1B6RF92eVJaLUQxZGZqU0VsZjViQ3diWWstWktPdTU2RHc?oc=5",
    "published": "2026-12-12T22:36",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4a74dbccc50d",
+   "title": "2026年度 NTT西日本グループカップ 第59回静岡県U-12サッカー大会 西部／天竜東予選 決勝トーナメント12/12結果更新中！あと2試合の結果募集 次回12/20",
+   "source": "Green Card ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wRVplSmVlbi1PTC1PNVVQQnhGZkNCVzNHUzhQTkxES19oRGtCa1ZwU3l3MVkxaFBsWGtZZlU2OFhpOHU5WlJSemVXZlQ2UVBWeGlNYmFrSlkwUWVoVjFCaUFB?oc=5",
+   "published": "2026-12-12T21:08",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -447,6 +609,15 @@
    "title": "NTTリーグワン2026-27 D1 第1節レポート（栃木H 21-21 B武蔵）",
    "source": "league-one.jp",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93NjJ5bV95LXFqR0t1UmxGbFlIbFh2Vy1tTlRJMW5UcVVVN2pDVldtSzNiTEZjQk8xellTek5OVlROcXJyNVdKalhFcDh6TU1VU2tJ?oc=5",
+   "published": "2026-12-12T14:35",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "b76458296c02",
+   "title": "NTTリーグワン2026-27 D1 第1節レポート（栃木H 21-21 B武蔵）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBEZm9GNGFsVDA3X29Wd016d0VBalI1ZTc4eWZTb3I2RlUtMDVIc3JQZ0JoNjBWMG1HZzRqY002QTRwbVlUMEE?oc=5",
    "published": "2026-12-12T14:35",
    "kind": "company",
    "q": "\"NTT\""
@@ -713,12 +884,30 @@
    "q": "\"NTT\""
   },
   {
+   "id": "661e21917a5a",
+   "title": "ＮＴＴ西日本 全国１９１大学が導入する「証明書発行サービス」で情報漏えいか サービス緊急停止",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zeTlBd040T29FTmhaY3gycHJjYVpieW1BalNnOEVoQ3hxQnB2Zjh1WlVqaHUzNThCazg4MHdza0I1OEoxa3dWM19JTjZwVTRiMkU5ZTJlT3hxWGsyVnNsNDhYSTZUdjlyeW5hTkdSNWN3bXVoZnBlZnQyZU84cGs?oc=5",
+   "published": "2026-12-11T18:06",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "b5e0b4476521",
    "title": "都内解体現場の窓を水平リサイクル、アルミサッシとガラス計1.7トン回収：サーキュラーエコノミー",
    "source": "ITmedia",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yQzVOWDFmeFI1VG1seDFnMmdQczZqTU95QUhacDhMT2JvRmN0U2lPMjdvQXdQSGg2azlDSjJnbnhrbU5jbm9tN0JkV1p3SGc1N094Y1JtcFlDWGlwaVJkbVBJanRDSTRVWWxGRw?oc=5",
    "published": "2026-12-11T18:00",
    "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "68aa41ac6f79",
+   "title": "【速報】NTT西日本が提供する「証明書発行サービス」に不正アクセスか 大学・専門学校が発行する在籍証明書・卒業証明書などが漏洩した可能性（関西テレビ）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqSHFoaVFDbEpfbTl5SUtyMGYwaWRwd3F0Vkh2bUxDMldKRTQ4RFdjZHZ6ZnZ5eUc5YmpoNm5PTHpzTWtEY1ItU3lGZDY4c3U5WWtlTF94bVAzM1RhbzBPMmRDaHFmSFZVdE9IM2ZMa0hfSVhyeDJ4dEltZ3NVUVk?oc=5",
+   "published": "2026-12-11T17:44",
+   "kind": "company",
    "q": "\"NTT\""
   },
   {
@@ -2124,6 +2313,15 @@
    "published": "2026-12-05T11:45",
    "kind": "sector",
    "q": "\"NTT\""
+  },
+  {
+   "id": "1cbe5ea348d4",
+   "title": "来週の【新規公開(IPO)銘柄】 ＮＯＴＡ、Ｂｅｙｏｎｔ(株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVlhDU0FGRXFzUko1aUM4U2djTlRFREpGUi14Q3BZTEloMjhWX2FidXZSbWV5WjJBUjZQdnM1NnhLeEFPZWN5a01icHBsaUgxbmRJYnF4MVIzby10NEFGWVd1b3RnYnFSSTNjRkM0dVR2UHJMQ3NQWlJzZFVmRHF3OWZBUzhkQkk?oc=5",
+   "published": "2026-12-05T10:30",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "08899df00fa7",
