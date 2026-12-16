@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:56",
+ "updated": "2026-12-17T05:03",
  "items": [
   {
    "id": "06e9232400e8",
@@ -25,6 +25,15 @@
    "source": "LOGISTICS TODAY",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxaktnYjdKRkZWWHF6OW1JbC0wZHVzNG9jWDhTcWRJSl9qS09hejNGRy00OW1Ta2VfWjlBLTR4djB2QjhKVVR5cGtB?oc=5",
    "published": "2026-12-16T22:09",
+   "kind": "company",
+   "q": "\"日本郵船\""
+  },
+  {
+   "id": "5eeca34ab9a6",
+   "title": "日本郵船、水中ロボによる船体洗浄の実証参画",
+   "source": "LOGISTICS TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nNGxRLTZ3VDdLQV9pS0h4cHRDN05CX01xQjhvWGVVbTRGakdVeWQ5RlhrLU9pTzJPdXl5czRnRTg1UjBxUVNwWnhB?oc=5",
+   "published": "2026-12-16T19:14",
    "kind": "company",
    "q": "\"日本郵船\""
   },

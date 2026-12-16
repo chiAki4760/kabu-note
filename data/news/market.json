@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:57",
+ "updated": "2026-12-17T05:03",
  "items": [
   {
    "id": "65afc48aca3b",
@@ -2124,6 +2124,15 @@
    "published": "2026-12-04T17:00",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "77b12af41c3b",
+   "title": "２０２７年はどんな年？　金利・為替市場のテーマと展望",
+   "source": "ニッセイ基礎研究所",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BYnRhOXZweUNzMzVRRUozVi1KTlR5bFNVb2RZb0lPR0IyVlRVRlhTcnliTWxHc0ItZGJhQTVUTmJMbDV1WlgwRUQ5RVc3bEVoS0JrdWgtbUhqSHVJUF9OeWRDdE81SjNpUEx6bC05TdIBf0FVX3lxTFBFUkNjYTRmQVdyY0x2UzVsb2x0N09uM1FpSm9tZDE1dHRXaDdjM3pFRmRsaHlta0lEd3ItMzhxdldsVFdsMk1yVWcyQy04SXR4NndsNy1xczZ1eDhVN0dOTU55ZzdPUzJQVzNRSmlXSHVCWS1pYTdQMnZGSEgxN2s?oc=5",
+   "published": "2026-12-04T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "2fa4a45c430f",
