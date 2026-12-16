@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-16T11:56",
+ "updated": "2026-12-16T13:52",
  "items": [
+  {
+   "id": "1d2d25d65c16",
+   "title": "本日の【業種】騰落ランキング ＝ 後場寄付 【上昇トップ】空運業 【下落トップ】医薬品 [12:33](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNU9QSXppR3JNd21Wblo4WG52OVpueUtZODZJRnpWRUR4aXhMbUphd3BmU2hXM05OM1pEZVZmQmVfd0xWV2NJYW11OWlEMjItOWJoWGh4UVc5bWJEMGNKLTFobkJHWnJHSm9GZ0ZIT0RTeUhYY2FVQURKV0VWX0xwVmFZQ0JibG8?oc=5",
+   "published": "2026-12-16T12:48",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "b824fbc03c4a",
+   "title": "ビジターゲーム時のグッズ出店情報について(NTTジャパンラグビー リーグワン2026-27)",
+   "source": "クボタスピアーズ",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CdWVSRjh2UkJieWxjaEdIM2dfZDNqRUFINDc5dVliMUNyV2xrZkt2amk4bTdpOURtSFZUNDZKUDZhRGU1c0xSZ0NQM3NMcExOcHdaX1ZIaW1sbkkyQU41VHVJbEk5VVdQ?oc=5",
+   "published": "2026-12-16T12:02",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
   {
    "id": "713fed0eba65",
    "title": "本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】空運業 【下落トップ】石油・石炭 [11:31](株探ニュース)",
@@ -434,6 +452,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "a7593793d866",
+   "title": "ドコモ「docomo 5G」サービスエリアマップ更新【2026年12月14日（月）】",
+   "source": "Jetstream",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNM2dwcDFDNHVGZzR0Z2hza21GRXhsQzZubDRBMXZ3SFBFejNDVmNBU2stU1lNcm1wZWZHZThaY1VNUmNUbVJFQi1uWEFFTmdKNHAwT0FPQU5YdU5lTEI4RzVzT3o4Y3Zyeld0TmcybWl2dG53ZFo3Qg?oc=5",
+   "published": "2026-12-14T08:09",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "beb9f3ace06f",
    "title": "AI・ドローンでクマ対策、環境省が実証…NTT東日本・TOPPANなど10者が参画",
    "source": "ニュースイッチ by 日刊工業新聞社",
@@ -466,6 +493,24 @@
    "source": "合同会社ロケットボーイズ",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV1UwbUtpRjdjUElya2xVWDZ2UmJabmhIX3Jlb0R2TjlvSkw3Tk1JNXVDSC1FZERYbVNXazhlNUlBdW1INVVPWkQ4WGVDd25NU2FwaGlScjJENE9ReFJXaUVtN2ZtdzJPOUswTGRHaEU4MXJiamtjb3hnc01tLUJ4aFFPXzEyWnlTbVlaX3RibVdQS3JxSTZwQk9MNVA0N2pZT2JFY0dBejJUSFZfdkE?oc=5",
    "published": "2026-12-13T20:23",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "97f76c59edb8",
+   "title": "NTTリーグワン2026-27 D2 第1節レポート（SA広島 31-65 川越狭山RG）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZS0pSeXpEdnpKQ2VrQ2VVXzZwdWtGcTdpZnFWZWRlYUhTWks1ZFJ2NWJYSEZUbEZrOTZlU0VWQ1VrQWlzY2tVNnpWajh0WnpZUVNJ?oc=5",
+   "published": "2026-12-13T19:49",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "50a83ca5acce",
+   "title": "NTTリーグワン2026-27 D2 第1節レポート（江東BS 20-17 S愛知）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hMFJkYWJvYW1sSkJVeWNDaFVUcnZFWm9DVTVnYzRxOVh1eXo0SXgzaVh5d2JKekZyb01VZlNWbzgyTmJtWkI3SVJwSjZJdTZqNW1J?oc=5",
+   "published": "2026-12-13T19:49",
    "kind": "company",
    "q": "\"NTT\""
   },

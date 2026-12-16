@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T11:56",
+ "updated": "2026-12-16T13:52",
  "items": [
+  {
+   "id": "9bf82b26a92f",
+   "title": "東証後場寄り 日経平均は一時上昇 ソフトバンクGが一段高",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTXQ3ODFNZDhIWXNBa0FDbHBUYVFNUTlwdkdyTHktZWFqQllTV0xBSndqY1oyc2IxenlaNUhvdzV6UHJmZngxMUtLS0JkODhHVmlHR0RVUS1ISjJpQzRkYUlaWl9vT1pOdy1qNQ?oc=5",
+   "published": "2026-12-16T13:05",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
   {
    "id": "e6b52e256654",
    "title": "東証前引け 日経平均続落、713円安 プライム9割弱が下落",
@@ -52,6 +61,15 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ2E1SEQ3T1E0dXBjMGF3dXBGeGV0RkpkTC01UU4weVlKOTVQcDNyY2lKVVJDR1ZvUzUwM2hZUFY0cTU5dGR5a3hyMnZPSEZlVGtyZUVLbmtqbXo1YTNlNzdtdkFDUHN4TEpsenotZGxIYU52dkl5TWptODROMzlURlVKMlVyZw?oc=5",
    "published": "2026-12-16T09:18",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "4b58f5990dc7",
+   "title": "日経平均、続落で始まる 米株安が重荷、下げ幅1000円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80SjJQZUJJeWpyZTM2RHg0SUkybXVEZFhKNDlldE5xTGUzVGtJU2tRZFZmaDUzdnllN2hHbjFmQU9lR1BBSlpxR2JuOF9IVmoyUEpjdjdUSENGRlZJd09uc1hBZGFYZURyWGVlcQ?oc=5",
+   "published": "2026-12-16T09:08",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
@@ -252,6 +270,15 @@
    "published": "2026-12-15T10:20",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "5a769bc0a8c5",
+   "title": "円相場、下値メド162円30銭・あおぞら銀の諸我氏 実弾介入は日銀会合後か",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QZnZjbGRRSXJKREtjTElXWmhFdDR3OFdxcXlKbG5zUEJXXzJ4aV93QU1VWEV1WjRjeEN6eWM4UDVvdUtwa1ZoTWlpalhuTXgzLUpXVGVn?oc=5",
+   "published": "2026-12-15T09:38",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "de9f777e6e31",
