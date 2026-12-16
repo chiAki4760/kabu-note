@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-16T13:52",
+ "updated": "2026-12-17T02:56",
  "items": [
+  {
+   "id": "8a6ed4caf2ab",
+   "title": "【マーケット情報】商品市況・為替・株式（2026年12月16日時点）",
+   "source": "NNAアジア",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsVjFTZHZ4cFgwZkdSU3MybW5JSmJ4S3pFdWFBQV9UbzRwS2FQTUhyVTFDNmV5a04tVU9oN1VlMHgwbXdidmc?oc=5",
+   "published": "2026-12-17T00:00",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "cd0123ce50af",
+   "title": "韓国大手貯蓄銀行5社、不動産延滞額が20%急増",
+   "source": "亜州日報",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPZlRXQUZOSWpnYy1UbkE4cFVGcXFqY0dYWXY5WW1NYm5uWUZsRVJzUHRmRWdtWVk1cF83Q0lBNkVscDBsZzhUcTVMZWxSWV9IOVNFZ2w1WmNsQ3VT?oc=5",
+   "published": "2026-12-16T16:21",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "fe0516d09a32",
+   "title": "〔インド株式〕下落＝金融・IT株が下げ主導（16日午前）(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnhuMDBJTnQ0Tm56ekVQYml1UzVCeWpwNWVFY3RpMXBXa1FMcmFXbV9SVmhvR0hzRjMtcnl0akZjSnVmSEVwSklpZWsyekhKOFVqVzdfZ1RQTjVrQ0JBbEtZTWVmYndyX29TaXdvWXE0YXF2R0Q1SC0tQ1QtMjNId3p3cXUzWHM?oc=5",
+   "published": "2026-12-16T13:59",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
   {
    "id": "41f379eedc54",
    "title": "市場の噂：日本のMUFGとSMBC、インドネシアの国営銀行に対抗するための競争力強化策を模索",
@@ -36,6 +63,15 @@
    "published": "2026-12-16T11:55",
    "kind": "sector",
    "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "1e80376593c9",
+   "title": "三菱UFJFG株に売り続く 銀行業指数は15日に「弱気相場」入り",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONi1fY1I2V3lFb1RvQWFWSUZKUWRMeGpRY2xDNDVHc3Z2aDd6Z1hackloeXBETHlRaE5aR1MtaGx1Yk8wemlRb3dGanVoTDR5QlE1OU5ES2xLRXk2cVFqTTY1ajB6dk1PeEg5Mw?oc=5",
+   "published": "2026-12-16T11:44",
+   "kind": "sector",
+   "q": "銀行業 市況"
   },
   {
    "id": "472da0aaddb9",
