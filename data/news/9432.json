@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:20",
+ "updated": "2026-12-18T01:57",
  "items": [
   {
    "id": "57515f3fdf2e",
@@ -61,6 +61,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTGwtc1N0WUMzaGJHSVdFalhfVThuRkZRcGt2SGRmRDlmdmNET0p0R3ZTLXEtdXBMekFKZHBzZlpGV2ZjWDdPd2Jna1QteFNfaTFNUlFWaWpYSTM2X185d3VkOXZhaDhUMlh0RA?oc=5",
    "published": "2026-12-17T19:08",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "839f3920aa81",
+   "title": "NTTドコモが謝罪 “工事の判断誤り”など説明 先月3度の通信障害（2026年12月17日掲載）",
+   "source": "日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQamEzUXhMS1pDSnMtaFA5X3dac25VUXBBUUJMTkF0b0U5ckxSWVJWNmlwUV9uQ3ZPM3J6dnl1XzZTWGdCME1qQ2ZhSktSY2doRzZFSXVPOGRHQkl4SEIxa2dyYWw5ZUljSGJwRno0d19WWkVveHcxVE9vcGg?oc=5",
+   "published": "2026-12-17T19:04",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -144,6 +153,15 @@
    "published": "2026-12-17T15:06",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "3b5ec08ce0f2",
+   "title": "「ブロードバンドユニバーサルサービス料」の改定について",
+   "source": "NTTドコモ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ramtwV0E0VTNkdGtfNHpvRHJFWXJoR3pELUVsT24yNnlNSUFvaEw4dkFGVFNxNjY0NjVCM0dXZ2tpcmxlWmhLYVlhLWtvbmJsb0RReUxSVmZKeDEwRnU5NzdvT3IzZ1c2Mi0tZm1B?oc=5",
+   "published": "2026-12-17T15:02",
+   "kind": "sector",
+   "q": "\"NTT\""
   },
   {
    "id": "06d81b26a072",
@@ -405,6 +423,15 @@
    "published": "2026-12-16T11:47",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "8a56ad6a5ac5",
+   "title": "NTTデータが実データで検証する Oracle AI Data Platform – 全10回の技術ブログ連載",
+   "source": "Oracle Blogs",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HcEUtMi1lYVhzSW45Tmh5dWpqMWVZMGlGUl8xOGt0TTNXN09DbC1XTlpYbVlzcjZFcTc4WGZieHZ2OG94Y3hTRU0tTWZGSGd1bmZ2eFNYYWYtMU1ZY0tKanlnaWdZVFFKY0FV?oc=5",
+   "published": "2026-12-16T11:15",
+   "kind": "company",
+   "q": "\"NTT\""
   },
   {
    "id": "223388ea9009",

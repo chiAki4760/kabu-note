@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:20",
+ "updated": "2026-12-18T01:57",
  "items": [
   {
    "id": "59256798cb45",
@@ -56,6 +56,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "39fd5c750ec6",
+   "title": "野村HD株が一時2%高 10〜12月の法人向け部門「前年やや下回る」",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SVWhUeUloSlJHeEJaOFppNkVCamg1M2R3U0o3OVNXZWdUdzI0OU5wVlQtQlRkZ3lXSG1EcHVTNzFRTVBNN3M5SnI2ZVcyX1RfUjBfZndDb20wc2JPRnp0b3lDS1hKQmtPU0loOA?oc=5",
+   "published": "2026-12-17T14:12",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "893abe89c696",
    "title": "日銀会合（12/17〜18）の注目点｜1.50%への利上げ予想、年3回目となるか",
    "source": "OANDA証券",
@@ -97,6 +106,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44cVZEcFFBM0JqMEpMSzNuV1VBbGlSeDFiZWg1WWZqOFhfT0JoUE9BdVQ3QWp4YVJUYVJwVWg0bllBUEJaVFZ5OHZwbnpvNWZBXzR3YnBFampveW1KNVBtX25xdkdvUENUSkxXUQ?oc=5",
    "published": "2026-12-17T10:13",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "da652b326aec",
+   "title": "日経平均、800円超高＝東京株式（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HX0hfRElnT1d0RDNJeS0wbEROYTR2OWlkWEFCZVpfMUowS1VNd0N1dG9JRU13b2Rad1Q5RVJpWENVcnVjR2hzOFhQZnRWQ3BwNEFxT0xhOGhRNXJrTFFCdU1NelFRTTZ5ZFBVWEFZam5ZX0V3MDF5bWprUU45dEE?oc=5",
+   "published": "2026-12-17T09:30",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
@@ -214,6 +232,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTXQ3ODFNZDhIWXNBa0FDbHBUYVFNUTlwdkdyTHktZWFqQllTV0xBSndqY1oyc2IxenlaNUhvdzV6UHJmZngxMUtLS0JkODhHVmlHR0RVUS1ISjJpQzRkYUlaWl9vT1pOdy1qNQ?oc=5",
    "published": "2026-12-16T13:05",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "97d5a668f8e4",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で急速に下げ渋る",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaSmxhV3JYcEtCblpFX0ozdXBXaDVveE1SNUNBU0tkclZyMW44dERyS2w3S2tHdExXc1o3Znh2cjJwQ2liX1pOMmJPOU4ySlJyQ0JGTjJhUmpnR05OdVM1MGpn?oc=5",
+   "published": "2026-12-16T12:31",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
@@ -792,6 +819,15 @@
    "published": "2026-12-14T07:30",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "1027eac52ca0",
+   "title": "【米ドル円】12月第3週の為替相場にインパクトを与える「重要な経済指標」【解説：東京海上アセットマネジメント】",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92MnBGRWRPRW14YWpYRWE2V0dLWTFiemg4dGc3azRXQVJlWFlPRlRzSVFEMWhfZnp0amtneEFZenpKREx1eUpjWmJsWGlWdXdCaUVSNA?oc=5",
+   "published": "2026-12-14T07:21",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "1763683b884c",
