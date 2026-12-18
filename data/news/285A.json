@@ -1,11 +1,200 @@
 {
- "updated": "2026-12-18T01:57",
+ "updated": "2026-12-18T22:50",
  "items": [
+  {
+   "id": "01d9e0a5fbd9",
+   "title": "「新経連株価指数」組入および除外予定の銘柄について",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15RjdoWEdZZXZGUXNhLTkzVGI5eHB6SngyMWxpRlo4ZmpRbUFoNzZyUm5LVHVkaWdubUpreWM4WVhRd1ZvTUhkM0pqRnJaX3FNZFFud2VydUJDaXFZR3NScUM2OA?oc=5",
+   "published": "2026-12-18T17:59",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "ebf1f2baa108",
+   "title": "金属蒸着ミラーの世界市場（2026年～2032年）、市場規模（銅ミラー、アルミニウムミラー、銀ミラー、金ミラー）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9acjBSSy0xaHVIMTB0aGZCSVZzZkdlZjc4elRORXpsam5IaXNUVU5Cbl9JNmwtUkFaaXZDNVZoME5odDQzQUVFZ0prNzZxTjA?oc=5",
+   "published": "2026-12-18T17:30",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "9d90d75b65aa",
+   "title": "キオクシアが東芝のフィリピンSSD生産事業を買収 AI需要増に対応：27年11月に完全子会社化",
+   "source": "EE Times Japan",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjOW9ab3NzS1ZfYXZOV2hReGJfdk0yUU1neXNjNUdsT2hvejJ4Q1d1Mzd0d1ZlRU8zVDRSUmo4Xy1JR21fX194N2hsNU9zU2JCWlZwTTFoTDZRZjQ3S0I3RGFDVXladkx4eFV2NVdEWQ?oc=5",
+   "published": "2026-12-18T17:04",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "647231351cd9",
+   "title": "キオクシア、東芝フィリピンのＳＳＤ生産事業を買収 製品組み立て",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNHRqVktXVFlMSkgwbGRiSXVuM2d4NVJ4QnY3RzdJRU5Kc2xEY3hCaGR5ZjZLRC1TYlVKakpiYkp6YUU3bENNNmNxLTZTOU1vNDlVbW40NlU1emUzMHdMRXY2SndzVlB5UjQ0M1h3QTlEazZMU3I2THF3dFRRak0?oc=5",
+   "published": "2026-12-18T16:36",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8ef827bcb8d1",
+   "title": "キオクシア、東芝フィリピンのＳＳＤ生産事業を買収 製品組み立て（ロイター）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxOGIzVkdial9NdDBDU2h0Rjh6TDd1aktjM1JiQldtTWxoeFVQUDlwcEcyc28xZ1BwYUhERll4NUs0Z1VSM0NXVTNaMFNNeVpZd1FzdGNFRVlDcE9Fd2VEZElFcElWSi1WMm1KWm5kYWRiZzg1Xy1odXJoejZKS2s?oc=5",
+   "published": "2026-12-18T16:35",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "d5c4139a0a14",
+   "title": "キオクシアHDに不安、SSD最大60%値下げ－国内首位のバッファロー",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KM3Q0ZUgycUR3TkJibFdnLXVpRF9hX24zalBHNGhDZ2YtYXNDYmJEX2h1N095RmpVNGNZckg3RmYybkh3eXF4QlkxNGZtUk4xU2hOVHlLc2JId19qU0d1TVRYVTVXeTNpZWFhbmF2VTJvYVdaZFFR?oc=5",
+   "published": "2026-12-18T16:17",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "4d5105e88d06",
+   "title": "一時ペースメーカー市場は2032年に21億～24億米ドルへ 高齢化と救急・循環器医療が需要を支える",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TMDlkTjZzVDhnaFBkZm1JRmtyVWtKMXFacFlVNUxlWUNNcHZ6YmpBUTlTWDJPTkN5dnd2SVVWS2t2NzdqbHdqY09YMTBuajd3VTJRRG1CYUU2VVA4RmViWGpzVW9ROXM0c3A4eGpkc2kzUHIxSmc?oc=5",
+   "published": "2026-12-18T16:09",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "656d1b9cb733",
+   "title": "キオクシア、委託先の東芝系フィリピン社のSSD生産を完全子会社化へ AI需要に備え ｜Seizo Trend",
+   "source": "ビジネス+IT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDTGhUTUtLdVJodGpCeWhkSTV0Zm04Q25BNkhZRkVOTzh4Y0tlV3pHaFRnWDc4UWZFbERNUEpCUnpLdFp3NzlpVTJKa3E2Y3M?oc=5",
+   "published": "2026-12-18T15:42",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "26fabf14422f",
+   "title": "キオクシアＨＤ－3日ぶり反落 東芝のフィリピン工場買収 300億円超で組み立て内製化＝日経(トレーダーズ・ウェブ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1RNbDJIRlRiRWJwUHlpMXV3VnpEMm02WjN3cEF5VjU5QnNDX2NGNm9DcnRRQ0FweGo3Sk92djRfcnhSUEtpOWNveVRJVXZ5LWlCelNxTHpwYzFEaDRzZ1hUcmdIMUZVSHNTOWNvdm44RHpHUWt6eGdBX0JUZFZxdUZJRm9Mbk0?oc=5",
+   "published": "2026-12-18T13:50",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "37f19c7eb5c3",
+   "title": "キオクシア、東芝のフィリピン工場買収 300億円超で組み立て内製化",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16X190cjZsYkZ6ckR4c2tZS183LUFHdzE1VWIzb2NPY2dWaW1HeGppUUhHUmR2UHFrOEczQnh1S2x3VEFVLUdMcENqcE9ZbzEzWFVKbklRT0RSekNMZ29kdzEwZko5OWx1dWFIUg?oc=5",
+   "published": "2026-12-18T13:41",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "574abe617006",
+   "title": "世界の船舶通信・航法機器市場動向、年平均成長率4.3%で拡大継続2026-2032｜QYResearch",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XNlpJSE8tc21uUzktSU9jX18xWGRRV3FsQ1VIenppOHVWX1VTR0J2bHpfQl80SExWaGN0SnR4TDRYcWxpdnlRM2dzWjB0WnJpVTdFcXc3MA?oc=5",
+   "published": "2026-12-18T11:51",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "c45d5f9e9843",
+   "title": "キオクシアは一時プラス圏浮上も再度下落、米マイクロンは時間外取引で下落",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DeXRGcEtwVUV2MHVPb3EzeHVobG8zUWE3bFJhNW1zOWNCbDQ2dlpPTklsZndOTWZfc2xVRHZ4c2h6YzIxQzVlTk5vcWJZNHlFVmRJM256NzBGVFFPanMyUQ?oc=5",
+   "published": "2026-12-18T10:53",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "7ffb2f23ac62",
+   "title": "キオクシア---売り先行、マイクロンが決算発表後に時間外で下落(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGtRWkFVd2NrYmJKNkJya2VTb1lRU2JjZ19vdDRGVVFhbmhUTk9SSC1wLUJiaVRUUExtWVZLNnYtQnJYczBQa2tIUmlqYUtnd3pEY2Nmd3h4SXVBbTVKRzdWQlhvSDJ6OWhGMVhwelV4eFQzcXdIVEo5WmM4cFJjVEFkelk1Wm8?oc=5",
+   "published": "2026-12-18T10:38",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "fddf1f81ca6e",
+   "title": "キオクシア5兆円、村田製1兆円 2026年の半導体／電子部品設備投資動向",
+   "source": "EE Times Japan",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ORHJSOHNpdmpXYVpaYVRYc2pubjlpVnZKS2J6dmt0R2htbF90TG9MYm80LVJCY2VJT1RoeC05TUVLd1Ezc1U3QnloWGhPdks1amxVaWRtUnVmak1iQndHWmJHRzNZSjBSQTlxNVFaTQ?oc=5",
+   "published": "2026-12-18T10:30",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8073e0792aad",
+   "title": "キオクシア5兆円、村田製1兆円 2026年の半導体／電子部品設備投資動向",
+   "source": "EE Times Japan",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJWWVZakFIS0szR3kwS0FQZzlYNjJjSnJQNUF6T3lfdlpuVHBSLVRfeVZNbWFTR0FjZThyZ2k1SkpHdGdxbmpsZU5BV0czQjktX0NrQ2lhQkdob0txTkRCdDh1OGhnR1BWOWx0b1RBM0dqdw?oc=5",
+   "published": "2026-12-18T10:30",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "b50b4baaf8c5",
+   "title": "キオクシア株、売り先行 決算発表の米マイクロン株が時間外で大幅安",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ybldGMjlsY0w3MlFYMTR0Mk90bUVRQWtuWC1JVVp5cm5UQTRIQTRPa2JiSWZKRHVub3ptbU9za01CVmVtRWlvbWJ0NTUwcURwUXpJYXRNM2RjMmhWV2Z5RkRJVjlUVWR3cEZnRw?oc=5",
+   "published": "2026-12-18T10:22",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "a2b9f1dcf8dd",
+   "title": "SurveyReports.jp、国内工場のフィジカルAI市場を分析",
+   "source": "とれまがニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9odXpVU1dyUzNZWklsV3dNWWVkTjEzU3RqeHp3MmdtdTFqQzFZUXk2OHBfeEJoR0lER3F3ZVdzV2pHTUtvTS1fNjZXQmhfaFRSZjNLWndwbHlzdG1QQ2MybGNBMzR2UQ?oc=5",
+   "published": "2026-12-18T09:27",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "2e9d7a4376c8",
+   "title": "レポートオーシャン株式会社プレスリリース : 神経学診断・モニタリング機器市場、2035年に249億米ドルへ拡大予測、CAGR 7.2％｜脳神経疾患の早期発見と高精度診断を支える次世代医療技術の進展",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmeU5JWUxIX2xONXB4UndrQWgzdmtRLWN1NEFweWthYnBSSTVIQ3pDZGNOUlJLUFV0T2psM3gteVUwYkdlelI0MVNFek54eVVHdjJLdE1FSVp1c1Z3LWN4dlpaUVVNbk5t?oc=5",
+   "published": "2026-12-18T09:09",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "9e36ca90cee8",
+   "title": "寄前【成行注文】買い越しランキング キオクシア、三菱ＵＦＪ、ＳＢＧ [08:36]",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qTTdmU0xwWWNzbjRFNlNzU2JGVUtzS3paV3VMLWJqbVNLYzlUc1V0WFNCT2NxTWxpY3FBNjUxWlZaWDBrNjlYWHlZUy1ILV9HZ21xbEt5SU1uWFpyQ05EdA?oc=5",
+   "published": "2026-12-18T08:36",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "7e2bfb4130a4",
+   "title": "［新連載］キオクシア、成功体験捨て実現した高難度メモリ サムスンに2年先行",
+   "source": "日経ビジネス電子版",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54MWN4QjBxYm1ZNHpaZ1ZfaGFCRzVNMVBicVhKb05MX05yNEtDbUJ2RE13Y3ZuMXcyYllvbS1uNnpZdmlQZ2xMdkx4UTlIUFFBZndIS0E2UGxILVdScEd4OHpFMVFhWlk?oc=5",
+   "published": "2026-12-18T05:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
   {
    "id": "d4bdb8cd7fd6",
    "title": "キオクシアの苦い記憶",
    "source": "日経ビジネス電子版",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GM0pPMFhubUVVTzF6UU5JOXBTanYyU1F0Y0FHMUFOMDhtOUc0c3cxT0pyOG9UN09DeXVFb1dWanJCakMxODdpWjhfYnN4ZWpEakdmYVNCdkZxd2FGSUMzWTZ3?oc=5",
+   "published": "2026-12-18T00:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "da73da846861",
+   "title": "キオクシアホールディングス 太田裕雄社長に聞く 「いらない」とされたNANDが必需品に",
+   "source": "日経ビジネス電子版",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lMHJ6a0ZmcnJHeExwRHZIWlZlcC1fTlZPemx2c3lXOWhXX0xwRVRncUFfbU5EN1dRZDVDdGt2dU1pWlV2V2tfdVVRZzBhRDFFYkRyTzlhU1doRExFS2RWMWdkaU0?oc=5",
    "published": "2026-12-18T00:00",
    "kind": "company",
    "q": "\"キオクシア\""
@@ -65,6 +254,24 @@
    "q": "電気機器 市況"
   },
   {
+   "id": "e0b2571a5d84",
+   "title": "自動車用ラジエーターファン市場は2032年に90億～120億米ドルへ拡大予測、電動化で冷却需要が変化",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vWkg4cE9uM1dyY3JtU0FHSmlvMGQ1eExvMFJocmVTQ2l5ZTFmeWtUVGZ1SGJoTnB3ZktpeWFoVXAyc1pwb2l0Zkc3R2ZQTDZ3amZHUQ?oc=5",
+   "published": "2026-12-17T15:09",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "7a816ad9da35",
+   "title": "キオクシアＨＤやソフトバンクＧが上昇(主要銘柄の後場寄り付き)",
+   "source": "QUICK Money World",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PeURoTzdWNEN1NmRmSUNha1ZfNWJnMGt5S0lUSkV5azNNSUhRSkN0Yi1lbHpyeFVmcF9mdUdMLS0wUmJXUE5kZEI3aGVEa2xWVDNyZ0N3?oc=5",
+   "published": "2026-12-17T12:50",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
    "id": "2c94fa119c63",
    "title": "話題株ピックアップ【昼刊】：ペプドリ、キオクシア、ＳＢＧ",
    "source": "株探",
@@ -90,6 +297,24 @@
    "published": "2026-12-17T09:50",
    "kind": "company",
    "q": "\"キオクシア\""
+  },
+  {
+   "id": "21552524b78a",
+   "title": "日経平均は492円高でスタート、キオクシアHDやニデックなどが上昇／寄り付き概況",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03d0FadllUS3B1WmxoM0k3MmY3YnBZMmFTTzBkNFN5NVN0a1A0b0JPZmtTeHJxTUZDQjZiaUhZN3c1WjJWdVlLLWlFUW1icnVZd3ctYjBxTzNkNDlxYXdlTA?oc=5",
+   "published": "2026-12-17T09:34",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "9b5f68175ac3",
+   "title": "【日本市況】株反発、AI巡る好材料相次ぐ－円162円前半、債券先物安",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85LUdYTDc0X0pjWHFqeUMwVXcwTU5HVnVCSWJJR1ZxNG5rby0zenlrcTZrMDZuMG5rWHpZS0ZKQ3JEeTZ3Q1RucWlPRmdJU2F3SG5fUUZEMUwtOEpTS3Bzc3huXzJkTnZkU2xnV2tTTVhuR3Z3YUZR?oc=5",
+   "published": "2026-12-17T09:22",
+   "kind": "sector",
+   "q": "電気機器 市況"
   },
   {
    "id": "fd51348eba56",
@@ -200,6 +425,15 @@
    "q": "\"キオクシア\""
   },
   {
+   "id": "5a8a1980721b",
+   "title": "キオクシアのAI向けメモリや村田のMLCCも 2026年新製品記事トップ10：「メタボ腹の奥に届く」超音波LSIが1位（1/4 ページ）",
+   "source": "EDN Japan",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WbEFMcnhLS3FZY1Q4Rjk4WTk0M0lOdFFsYzgxNFpXNTlkUzFpeVpreEQwX29NV0d0OHVfR1JObE10Ny1pUGVJTWpYb2xlRmpwQXZ2eWEybFlYLWJlZ09ZcWt1V1ZyTW1OT2tj?oc=5",
+   "published": "2026-12-16T12:30",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
    "id": "01426c604fee",
    "title": "ETC機器市場の動向と2033年までのCAGR 12.7%による収益予測",
    "source": "pando.life",
@@ -207,6 +441,15 @@
    "published": "2026-12-16T12:19",
    "kind": "sector",
    "q": "電気機器 市況"
+  },
+  {
+   "id": "f23d8cddd0a4",
+   "title": "キオクシア：第8世代BiCS FLASH（TM）QLC フラッシュメモリを採用したPCIe（R）5.0対応クライアントSSD「KIOXIA EG8シリーズ」を開発",
+   "source": "共同通信PRワイヤー",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2YTVRSUJ3N0czLUlXNThGRGUxbnROSWVTeHJKQTN3c0VPSWcyV29rUHlQUzRVVFA0dEtHbEN6TksyZlhlMHU4NHVkOEVpSDlhME5rM3BfM1J2R0k?oc=5",
+   "published": "2026-12-16T11:55",
+   "kind": "company",
+   "q": "\"キオクシア\""
   },
   {
    "id": "f49c42b93ce9",
@@ -1635,6 +1878,15 @@
    "title": "今日の株価材料（新聞など、5〜7日）キオクシア、最大2.2兆円の自社株買い",
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0talQyNk9DMkFsWnNFeTNXSVhhOUlybXAwTWpfSVJSN2d3WWduTll3bGlzZUlfVVdsd2VFQURiUUd4ZE5WQk1xSjR2OUR2NThEUEhIVmVVZ2h5NjdPblRvVENYMl8yQ2hpSm5XUg?oc=5",
+   "published": "2026-12-07T17:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "cd4189db920c",
+   "title": "中国YMTCがNANDビット出荷量シェアで世界3位を維持、キオクシアとMicronを上回る Counterpoint調べ",
+   "source": "マイナビニュース",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91V29qX1hQSEp1YnpWN0lMb3BkS1FBYXloVnRpdzhaWm54LXp2Z19Pcmx4cExSb19HQ0xtODlmVFpJbkVadWlsaWFUcHJOcG92aWMyUFlXVndFTjZtV25lX21HZXU0blV3?oc=5",
    "published": "2026-12-07T17:00",
    "kind": "company",
    "q": "\"キオクシア\""
