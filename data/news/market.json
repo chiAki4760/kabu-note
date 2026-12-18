@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T22:50",
+ "updated": "2026-12-19T01:30",
  "items": [
+  {
+   "id": "335cf2caa93f",
+   "title": "日銀が政策金利を1.5%に引き上げ、年3回の利上げは37年ぶり 日経平均は6万円台を回復 | ファミリーオフィスドットコム",
+   "source": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9WZWdZbFZNZ3lINWswNHdUQ3VYRUR4MWZqNkNjMWhYTF9jT2FrNEFQNFYtcWxxYnNLMVVB?oc=5",
+   "published": "2026-12-19T00:43",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "1130673ea2d2",
+   "title": "金利ある世界：円安警戒強める日銀 来年も利上げ継続へ 米追随どこまで",
+   "source": "毎日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mNC1nTWNzUzQ2WTJteEFvVXVKZkhmeGl0Njd3QkRMQi1LdE5BTEdoUTliYVVmRnVULTJvc213UkloQUNTaFFXYmtnZXFnN25rRnhjTkd5M2UwWENZdG5PWWZoVXdWc3RY?oc=5",
+   "published": "2026-12-18T21:18",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
   {
    "id": "e2f0bdbc5173",
    "title": "【緊急解説】日銀1.5％へ利上げ。次は3月？ドル円相場の行方は",
@@ -88,6 +106,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUllXWFltQXhCUkwwdkdtQ2lEV1BtMGFOOXJ6cGRJS0NrRFBnQjB3MHlteEpfNUN6S1RQYVFVNmRmOElOQmNUQWRnWFpJNE5ERVlaMUozREw2Y05mSFpjdG9USkNSX0F1cE91WQ?oc=5",
    "published": "2026-12-18T16:05",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "f35fbe6ac322",
+   "title": "日経平均大引け 続伸 716円高の6万482円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Mb1ZRc3Q5b2JhYUE3aF9lX3I2SVhWUEdDa3JKTGZZMGg0TWczNDhlYU5YQ2doZ0RZajl1a3E4Y1R5NUtzSHRtRDd4TTVFVEZST3dsUkxRcDJwMnJPRUhTUVREdkRGQnpwc0Rodg?oc=5",
+   "published": "2026-12-18T15:36",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
@@ -362,6 +389,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "7e23ef4db242",
+   "title": "日経平均大引け 3日ぶり反発 1732円高の5万9765円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfWFFvN3U1Unl2ZXJDV2NSOWt6V3BIekkxTU9RT0JwSjM4OWN2Y2ZjZ00xX2IyX2V2dDVOMENuaUN0aEt2ODNEZ1IzX0F1MHVpbExfejRsVVhxa2pHNkFsblp1cGkxYzhtSGR1Ng?oc=5",
+   "published": "2026-12-17T15:36",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "f263b9991709",
    "title": "全銀協の加藤勝彦会長、長期金利「再び上昇する可能性」－日銀利上げ",
    "source": "Bloomberg.com",
@@ -493,6 +529,15 @@
    "source": "BigGo ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3QjNzNHh0VExhR0JWY1dKMHVFRWdUMmtWdlVzcXlpdVdOV0ZyU2Z1OF9FZ1Q0OFpFM1c2bjhZLVNENlBHVXVYbWViSFJOQjQ4V0Nuc1g4ckFMOVp1U3pjY2paY3VWUGM0WDlCVE9ZdjNveloy?oc=5",
    "published": "2026-12-17T08:55",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "31756480be37",
+   "title": "円相場162円前半で膠着、日銀会合と介入警戒が綱引き",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mMTNURzZLOVNoTk02VkRjQlhMOWZtWFRpbV9IRnM3ODVGWkY4NlVEcTNkX0FuSDlralJPMU5NTDRENW9jcHNiSm5MLWtrMFhKaUNIeTNBcWFqT0hIdEFiTWR4REpIU3hVa1BfaFNQSWhzUXNm?oc=5",
+   "published": "2026-12-17T08:25",
    "kind": "market",
    "q": "日銀 金利 円相場"
   },

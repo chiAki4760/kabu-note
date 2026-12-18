@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T22:50",
+ "updated": "2026-12-19T01:30",
  "items": [
+  {
+   "id": "1e9c5e90714f",
+   "title": "東芝グループ、TIPのSSD生産事業をキオクシアに譲渡へ 2027年11月完了予定",
+   "source": "EnterpriseZine",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqUmFCWldUQ3F2eWFmQ0dxX0hpVFJYYm5EMjJ3WlRsMEQwWGZ5OEQ3MkowWF9aMWlTajNVRWxjN1d4ckU1WXMxU3lYNnY5NGlBcGZka1hB?oc=5",
+   "published": "2026-12-18T18:13",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
   {
    "id": "01d9e0a5fbd9",
    "title": "「新経連株価指数」組入および除外予定の銘柄について",
@@ -762,6 +771,15 @@
    "title": "骨盤底筋リハビリテーション機器の世界市場（2026年～2032年）、市場規模（ワイヤレス、有線）・分析レポートを発表",
    "source": "アットプレス",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RWDNMUWEwMnpBRkNoNldZck5lYkpZYWdSMGxwYmtOSDE2Mkppbmt4aUhvOWtTVUFKN0pMLTlaRkkxejNFN0lzakpXTi10UFk?oc=5",
+   "published": "2026-12-14T15:30",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "7387b5fcfbad",
+   "title": "骨盤底筋リハビリテーション機器の世界市場（2026年～2032年）、市場規模（ワイヤレス、有線）・分析レポートを発表",
+   "source": "Newscast.jp",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kdWVfY2lZMEVIX2VjdDB2Z2tBWjRSVXJmVHIySU1ka0NfRUZ2dUFqNTFTQktRVGI4Yk1IMTFNOWV4NnZxWEwzb3lGWGJ5SHM?oc=5",
    "published": "2026-12-14T15:30",
    "kind": "sector",
    "q": "電気機器 市況"
