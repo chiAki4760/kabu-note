@@ -1,6 +1,411 @@
 {
- "updated": "2026-12-19T01:30",
+ "updated": "2026-12-22T01:51",
  "items": [
+  {
+   "id": "0d1083c5011b",
+   "title": "NTTリーグワン2026-27 D3 第2節レポート（M成田 18-7 釜石SW）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RS25zTDI1ZDBrYmpfbU54emVPaWNnWVF5REx2enlpdjFIRkxUeUpiSUNOUmtLX0J3QUFvVk8tZFo2MlNqVnc?oc=5",
+   "published": "2026-12-21T19:24",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "acb5e14c364d",
+   "title": "NTTリーグワン2026-27 D3 第2節レポート（L戸田 12-54 日野RD）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE42YmJGV1hoT0hZbTdCRmlLcFFSNjVld01fMHFaUE5VWnhzQ1hHVXhyZ2tHNlkzTzZfSFRJYnJEeWoyRHQtSWc?oc=5",
+   "published": "2026-12-21T19:24",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "c4e7ee3796e9",
+   "title": "NTTリーグワン2026-27 D1 第2節レポート（横浜E 13-29 東京SG）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9wc0luemR0OFUwY3VURUp1V2Z3c2VGWlJNLXBWYlhxZDRTbHpCTFRJdXBtY0xfNUJXT2dnS2xaWmliRlhSN0E?oc=5",
+   "published": "2026-12-21T19:19",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "2efd21993bfd",
+   "title": "NTTリーグワン2026-27 D2 第2節レポート（九州KV 21-36 花園L）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yLVlFWlpvV0N5blNtcVN3QXI0eV8yX1dmVDMxSl9aXzV2cEhKMTJMSlE3bXU3N2pmUjNtd1pRd2VJLXRBZnc?oc=5",
+   "published": "2026-12-21T19:19",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "e2aa0820b010",
+   "title": "NTTリーグワン2026-27 D1 第2節レポート（静岡BR 29-7 相模原DB）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBjZFduUkllNHdGZ2wzcVJYMDhzODlGWFRPRHNndW10NVpQSFNJanFqTWZUVGFtbDJwRDFhMTJDMTBzQ3A4S0E?oc=5",
+   "published": "2026-12-21T19:19",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "bb811da93d9d",
+   "title": "NTTデータ、耐量子暗号への移行支援対象を拡充 新たに公共・製造業",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tbnlEVnkydTJreXZ1ZFlNV24zVmlOdF9seEdzcjN3ZkdzaW9RQWg4Zk1pVkRFSVF4M3FJcEE5VmRsUFRpMWRjQVFtUEhZdGRvUUVzSXBkb3g0cE1FbmJnaDhCeG8tM3RvQWw2bw?oc=5",
+   "published": "2026-12-21T18:30",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "6503e9993372",
+   "title": "コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」 9大学で被害",
+   "source": "ITmedia",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JZmlHcGZDWVBnUF85Y0hkWkJPenM5cDBMMzJTRDl5SEZSOU56c2FxYXBidmtIWEVZMzhoTG8yRTljdUNxUlREdzNRTDU3YU9nNDlSUWJEM0toSHpKUmM5NzZfM1RPbF9FS3c?oc=5",
+   "published": "2026-12-21T17:12",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "28b39c0243d6",
+   "title": "NTT、耐量子暗号移行を支援",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JdGt2dnFJM01IZUVlTXZYN210bl9DeERwRjdaRi1kRWZNZmlBc0hNbkRLTlVzNVpKSXFRaU9NR0xIT2xkMkM0RHVfNk5YOFM2U3ZMclFTbDI?oc=5",
+   "published": "2026-12-21T17:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "fee192e32a57",
+   "title": "NTTグループが示すPQC移行への道筋 通信を止めずに暗号方式を柔軟に切り替え",
+   "source": "ビジネスネットワーク",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wLWpsaHpCWU8tdjRua2s1SEJlOE1JcjJqREF4UnJUOUtuTFBGWTFUaWxGUERnSlpiWkF2X3Atbm5qUWpNM1ZUTlVzYUItejRMR0Zj?oc=5",
+   "published": "2026-12-21T16:43",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "c838c0ea18ba",
+   "title": "詳報・NTTが暗号危殆化リスクへの備えを要請--今後の運用では柔軟性を",
+   "source": "ZDNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8waHJiZEJTRE5IX0NkNnd3c0RVZ1FyUXkzSmJSZTJUQnVtT2N2Z2xuUHlLMTFwSE11Q3dfY25CNlFQckRtU2RaZXRhN2twT3RMeWRJ?oc=5",
+   "published": "2026-12-21T16:35",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "96a9d8a3e244",
+   "title": "NTTデータ、耐量子計算機暗号への移行を支援、暗号の棚卸し用Excelファイルを無償公開",
+   "source": "IT Leaders",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15VGdYRWctb3FEYVNWMTdma3lQTGM2em1TaTdnVnhodEhaS2VOdUpaQ2lia3FZT1R0RXc4WVJwX0REOVRYOVVLck5DQ191SzIzQWZR?oc=5",
+   "published": "2026-12-21T15:56",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "dbf316b65c2d",
+   "title": "ＮＴＴファシリティーズら／技術継承へ競技会開く／１４０人が参加",
+   "source": "日刊建設工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sZUZNMHd1Z0hYTmE4VzJTVUtJOVpxX0tYWU05R3RIcTdwdXQ3OHdpRzVsdG01TENFMnRudGNXQkdyUWpzQVZZ?oc=5",
+   "published": "2026-12-21T15:43",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "09d99eae06ef",
+   "title": "NTT、AI時代の暗号システム要件を提言--PQC移行支援ソリューションを提供",
+   "source": "ZDNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Oa1dvSC1NQ202Q1dmTnpIMzRxUllzRFdYaE9wcDd1bGZUYlpPelRQXy1SZDJSSGtLMFltUzgzeEctcVZYMENraTBqdHdnRFhNbVZr?oc=5",
+   "published": "2026-12-21T15:38",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4bbf93169099",
+   "title": "ヤクルトレビンズ戸田 vs 日野レッドドルフィンズ（NTTジャパンラグビー リーグワン 2026-27 ディビジョン3：2026年12月20日）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56LWs3dUtpX1ZrVzhBTHVyNlBqUnBEWXZ6QldmYXpYTnVlNjgtWW90V1F3REE5Nmh4bTBFV0paU0FKWXA4RHNTUw?oc=5",
+   "published": "2026-12-21T15:06",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "276b72b30420",
+   "title": "NTTら3社、風力発電用風車を無停止で点検する基礎技術を“世界初”確立",
+   "source": "ビジネスネットワーク",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xa2RTejlrd29UNXQ3SHd1NjhNMERTUFhmM3dfLTAwOWdhVGRiMmJvVVMzN0NpNkx1UlFxZWFhOWtEaGZXZnA0a2pMbzBZZHJlblM4?oc=5",
+   "published": "2026-12-21T15:04",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "62e6f75031ae",
+   "title": "世界初、風力発電風車の無停止点検に向け、ブレード内部を調べる基礎技術を実証 ～ドローンに搭載したミリ波レーダによる内部センシング技術で保守運用の効率化に貢献～ | ニュースリリース",
+   "source": "group.ntt",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlT3FBVXFWcU9od3Z4QWZMeUVaRnFjYk9IUkdLNTFPRXJXNzlfMW44WFBxZTF4dDF5T3VrNWd4UXNjc3BNZnBSLWMyQUhfUkVPVjB5MF9Tc01rZWQ5cnJqODBFNW1OLU0?oc=5",
+   "published": "2026-12-21T15:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "76dc92676ebe",
+   "title": "NTT e-Drone Technology、農業用ドローン2機種の直販で金利・分割手数料ゼロの3回払いを導入",
+   "source": "ドローンジャーナル",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3dkZJX09NQnFraVZYbU9BRWIzazB6T09SeWZnTFNCZ3NQbExrbUo5TDZSR0dGSnVSREZvVmRKaDFlTmNTRVZqc1NjTkJvenp0U0lCak53Q1NrU0NXRmFzYVVrVl9EYk9WVVE?oc=5",
+   "published": "2026-12-21T14:48",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "2ab04f1f6215",
+   "title": "NTT、暗号技術のPQC移行に向けたソリューションを強化 金融以外へ拡大も",
+   "source": "Impress Watch",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lTjBsWkhWOVlYeWZYNTUtSGE3cEIxX3c2bnNQaWJBQTdZY0NqWUsyaHItTUZiSDVnY3QxanQtU3dEYmxxR2hob1hxMDAxWHZIR0xZZFo4ZDVvNTZmWU5IVHM4ZkM?oc=5",
+   "published": "2026-12-21T14:36",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "38a9678928cc",
+   "title": "NTT、波長帯一括変換で既設光ファイバー網の伝送容量を約5倍に拡大",
+   "source": "OPTRONICS ONLINE",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WaVFtZVp1R3NTOWpfakp0VXJVWjVVQW1TeEd0OUhWSVp5QU1GWndYQTBvbXNmSGdfOFRBZmZWem1rcUxsRmMtX3NGWEJsTW5sN3hHMVY5NmhQb2d0NHc?oc=5",
+   "published": "2026-12-21T13:52",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "18be75e5f27e",
+   "title": "NTTグループ、AI時代の暗号システム要件を提言 PQC移行支援ソリューションを提供へ",
+   "source": "EnterpriseZine",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pS19KU1NDbzdCRnFxbFJGYmJEa0xtR3U2TEJ5TVdKUWlKd1o0LVZMNElIZGlpQ1hacVBMSldBYzV5ZTV1eVhtb3V0OU1jXzBhVm9zcjdB?oc=5",
+   "published": "2026-12-21T13:50",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "09d2406a5a60",
+   "title": "NTTリーグワン2026-27 D1 第2節レポート（BR東京 6-18 神戸S）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KZEFMS3EwRUdmNDlSMUd6S082YmRlMHE4dzE3eFc2OHZBZm1qMFp6M3gyamNuNzFmQXFtQklxMWJtalpSTXc?oc=5",
+   "published": "2026-12-21T13:14",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "980e47a7249a",
+   "title": "みどりいっぱいプロジェクト｜地球環境保護活動",
+   "source": "NTT西日本",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQVlVRNFJIbm9XOG1ueVdnc2poTks2ck5kaGpjYmcxNzJtbnFyWlRsZVFKMVlyUXViY0JjeHV3SXBMeFA4OFZSYWE3U1hBUDN0VWZyOFVULXVubTJzN3c?oc=5",
+   "published": "2026-12-21T12:44",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "50c971270b44",
+   "title": "伝統と革新が融合する舞台。先端技術も駆使し、人々の労働や雇用を支えるワークライフセキュリティ事業部",
+   "source": "NTT Data",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCbFdJazkzRFFfVmEzWDdTajhJcUx0djRPTlpPVTUzWHZIUXQ3amFDRmFSN1BDZVpqOV9CTnZOeGFoOEpwby1GLXJjWWJSWlNaY2Jqb3oxUXlWdF9FOXJlVUlXV0pNbjl5ZkktVXRqWWFlUVE?oc=5",
+   "published": "2026-12-21T11:06",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "82bdc8d219ce",
+   "title": "【試合レポート】12月20日(日) NTTリーグワン2026-27 第2節リコーブラックラムズ東京戦",
+   "source": "コベルコ神戸スティーラーズ",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaNlM5eF9QSXFjbTNjVDk3TVFzQjJjZUxQWFp1dlJQdFR5Rmp3U2tTWXBQVEc2amYwVFh5eHJyMnZ0VHNFLUpReE9sNk94N05RdTJnVnA2VlFCUVA0Ync?oc=5",
+   "published": "2026-12-21T10:22",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "a9fdf8bfd3b8",
+   "title": "NTT、波長帯域の拡張により既設光ファイバー網の伝送容量を約5倍に拡大する技術を実証",
+   "source": "INTERNET Watch",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VQXJRU2dxWmdKS25na0VvOUFiOXJXYkdHMlhtUkItcHVzOWloN2sxc3k3aFNjRVMwcVRtbl9aVkZkaHFidEltQVVUTlJFcFVLMkNQanVYY1IzSmRQcVZrUWxfUjFhUzJ5OTFZ?oc=5",
+   "published": "2026-12-21T07:30",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "9498d4bcbdad",
+   "title": "NTTデータの30代後半、課長級の年収は？【1万件の口コミ情報データ】",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iLWhwQW0xZnNuQjdRMUVxVzB1QTdCX2J6SFBrQlJkV3RJOWtpRDU0TTkxcUxNdmtqSE1UU0QzeFZHaHh5RzJFU2F4bGc?oc=5",
+   "published": "2026-12-21T05:35",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "cc2ef25ed3f3",
+   "title": "【公式ハイライト】 M成田 vs 釜石SW｜NTTリーグワン2026-27 D3 第2節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IajJteGJOX0VQSnVyRGZIQmpMX1I4b1dNTThsYzduQVVFcGxaVTJPb0JCNUVCUXBMY01iQkk3QmoyQ1ZoRUE?oc=5",
+   "published": "2026-12-20T23:15",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "9b9e179f0aa2",
+   "title": "NTTリーグワン2026-27 D2 第2節（九州電力キューデンヴォルテクス 21-36 花園近鉄ライナーズ）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tSGptLU1qNWh1al9INHRNUGdMMVRTYjJKTW11NGpTcThLTUtTMVJqS0NUNkRVTE9GLW5hZHFOdERmLVRRa0E?oc=5",
+   "published": "2026-12-20T20:40",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "37d08c9a2b91",
+   "title": "NTTリーグワン2026-27 D3 第2節レポート（中国RR 35-22 WG昭島）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1sc29FODJGRXdRaERzSFdBVkhQdFBnaV94eldERWN0ZmFxejNub0tPeHUxN3N4UFJNVjBHaFJvQnFlVHpBakE?oc=5",
+   "published": "2026-12-20T18:34",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "fdd8f3a2e271",
+   "title": "NTTリーグワン2026-27 D2 第2節レポート（S愛知 63-14 SA広島）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50T2VFdUZOdHRZSHVSMHphNHIzZGQwN2FwcmJvQnFKR29WVmFkUThGSGdHbFVRdXd6aXppOE9KZGo5RXhkUlE?oc=5",
+   "published": "2026-12-20T18:09",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "bd5ae9d23ce1",
+   "title": "NTTリーグワン2026-27 D2 第2節レポート（RH大阪 34-21 江東BS）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nSXgxc3JqQmYtLXkyekRCakQteVhUR2RJR0Z1WkpHVUtNSGgzSHp4RVBVdXVwNXFhU1RsWEowZHdzWjVmUEE?oc=5",
+   "published": "2026-12-20T18:09",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "daf08ffe69ff",
+   "title": "NTTリーグワン2026-27 D1 第2節レポート（トヨタV 33-43 S東京ベイ）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvbEcwS2lFSE13UUhoZHd0S0ZlRFFSMWUxazhGOTRjbjRxWWZhUGdacFZjVS0tNi1abGdsVVdlQTdkVnUxWkE?oc=5",
+   "published": "2026-12-20T15:44",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "194b5755564c",
+   "title": "NTTリーグワン2026-27 D1 第2節レポート（浦安DR 36-12 栃木H）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DcTZaYnBDOXQ1aTRncTVQYzlaUWNZTFBZSE1zRTk3cTdQYVY4RmcyRTU0MG9CZk5wMVY2cjZwcVdrU0hJRlE?oc=5",
+   "published": "2026-12-20T14:05",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "d655a647b3f9",
+   "title": "東海興業 vs. JR北海道 / NTT東日本 vs. ジェイテクトStingers 仙台大会 男子 【限定】バドミントン S/Jリーグ 2026-27｜視聴画面",
+   "source": "J Sports オンデマンド",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16SFlxR1pVekxQaHFOQkRsYVdXWkd5aWZnRlpZeWtQX252a0lodERLQ2lHYjFiaVdka2xfbkZ4aC15RnRGU3ZROGRDQjVPdDl5Qm1yNHlUel90YURtLUkyLWhhWVpldw?oc=5",
+   "published": "2026-12-20T09:50",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4b751b3535bb",
+   "title": "信用残ランキング【買い残増加】 ＮＴＴ、東京海上、ＡＲＣＨＩＯ",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tOFVGZDNGQi1uUWk1VHpwYU1LZHJfdVVWVXJpN3YzWExwaVRrQ25pTzY1X2pCZmxEMGlzQ3YyanJ5QzBsbG9TczJlUTFSZGZOVDY4SU1Cdm9SU0xsTVhtcg?oc=5",
+   "published": "2026-12-20T08:10",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "360ab9312c80",
+   "title": "信用残ランキング【売り残減少】 レノバ、Ｊディスプレ、ＮＴＴ",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wLTRyeW1paC00SWhjQi0yQmYwUENXQllHLUc3RVlyVV9NN0pMN2ZYbHdZSmVyS0xDcWlmSEpNZEFuUXkxZzNwOTFlMEpmR3dGNXNLYWhtZ0x3c1hxS1lKWg?oc=5",
+   "published": "2026-12-20T08:05",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "5eaa9ec12102",
+   "title": "NTTモビリティ、武蔵野市で2029年度ついにレベル4実現へ 2027年1月から実証",
+   "source": "自動運転ラボ",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yQmNrTjFURGRCcldYVHhVR0lhWEtuQTJ3eGc5cGdaVTZ5ckdvMlh4Y0o5QnBwTXAzQTVDOUsyVENHZlExS3VZXw?oc=5",
+   "published": "2026-12-20T07:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "971f278f4275",
+   "title": "【公式ハイライト】 B武蔵 vs 埼玉WK｜NTTリーグワン2026-27 D1 第2節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1HY2gyR0hEbTd4TlNPQ3hRbElfWnRfOW5BVjE5N0xBOWxFX2MxWEdBZm04cUF2VFJMdjM1RGpLV3FEeHZzWnc?oc=5",
+   "published": "2026-12-19T21:17",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "7f7596abb308",
+   "title": "NTTリーグワン2026-27 D1 第2節（東芝ブレイブルーパス武蔵 19-31 埼玉パナソニックワイルドナイツ）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxNmJCM1NmcUZyT2N4bk45Q3BfbnpHNzM3XzM0UkM4QzNnZFkyLUNfT1dfV2h0RWV3eXlNMU5XNmhWbVp1ZXc?oc=5",
+   "published": "2026-12-19T19:46",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "775ff389bce4",
+   "title": "NTTリーグワン2026-27 D1 第2節レポート（B武蔵 19-31 埼玉WK）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95blRUMzQwSy1yN0FCaUdoTzhKRkJNVmhnUlFFWW5UTGVsZzM5MUVEWXFESGdSZEhhN1lFUWEycWU4MGpkeWc?oc=5",
+   "published": "2026-12-19T14:30",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "8d14e977cc93",
+   "title": "NTT：澤田純会長、サッカー日本代表監督：森保一氏など各界のトップが“世界を揺るがすマネーの正体”を激論！",
+   "source": "テレビ東京",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaUkxUTWllbjFtM01ocUJOMG5yamFqVmY1MXR4RkQtQjJBRWsxbXFkaC1ndlRDMlVkWGRQeGJBaVRKQ3UzeVF2cGo2dmFHNE1mWjVPb1FGcUhKZFpJOTV2NFE2SU5fcW5IcHFxSGdIeDRSZw?oc=5",
+   "published": "2026-12-19T00:12",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "f1328e6c2bec",
+   "title": "【北海道で震度5強】NTTドコモ、KDDI、ソフトバンク、楽天モバイル 影響なし",
+   "source": "khb東日本放送",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SVFdRSnU4bFRQdXBYelVpWER2THRIYzlUZ09HUC14dGpOMWtvNEJnVzNWS000Z3NrcmdPblNaNE1fUGV3S2lwQnJCNnFwS0U?oc=5",
+   "published": "2026-12-18T23:16",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "28c844e13a6b",
+   "title": "【北海道で震度5強】NTTドコモ、KDDI、ソフトバンク、楽天モバイル 影響なし",
+   "source": "テレ朝NEWS",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GYndnODktTS1wbVNScnRIQTdockZSYXJhaFZ2ZkI5QXdsemxad2cyd2pBN3R1TDlBVENoOWFfczE0S2xWRWNzOVE3X052ajJHeFBaZ3g0emhyZFVTUmJPYjZsUU9YTTc3bktua2pvMVBFQQ?oc=5",
+   "published": "2026-12-18T23:16",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "67eed75685de",
+   "title": "横浜キヤノンイーグルス vs 東京サントリーサンゴリアス",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42MVZuOGdHdDRSa1N4dU9tcGR6Tk5UTDAtcFBOd3I3Wk9RaTJFMFdyRVhMZlpURXVRODJQbWFLbFl4WTRGN01kaG1heElCWENLNDc3VA?oc=5",
+   "published": "2026-12-18T22:14",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "93e595bc86ee",
+   "title": "ヤマハ静岡ブルーレヴズ vs 三菱重工相模原ダイナボアーズ",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2VnhGYzc3Y3RjaFdyN1cyRW5JQ3YxM25qWnJrQVJfZnVJQmpQeVB0TWtFVnRnSU9ENHRwZXFZYldHUmpfNzlhVEtFclh6RVdWeVpGMA?oc=5",
+   "published": "2026-12-18T22:14",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
   {
    "id": "0e9d5feef4e0",
    "title": "[浦安DR]大敗からの反撃へ。 スプリングボクスのタフガイが導く再出発",
@@ -25,6 +430,24 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zWXdoR1UySklDandVTXpRV0E0YTMxc1hKeXpKY1JYLTdRNTQ3dEVFLUZ4SW1FNjRUSVdFYmpzN2stZVZ0SlREZWFESGdfWHZfdTNLWFQ1TFhpTnZreGZOX1RMOXdLVEZXbVZxbTdVWF9SaFpVaTJSWjhFd2s1Q1U?oc=5",
    "published": "2026-12-18T20:27",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "7158a63089e1",
+   "title": "NTT澤田会長やサッカー森保監督など豪華スタジオゲスト出演決定！12月28日(月)22時～「WBS年末３時間SP 世界を揺るがすマネーの正体に迫る！」",
+   "source": "テレビ東京",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4LU0yWmxvYmxQSXlqanQzdTcyMHU0dWttUFVGTk9jUUtCb1k2OUV1M1duUmhsa1J4ekpnTGVHcGRoSFhWWE9wQkVVQksxanpMM0kyeXBEZHpocUYwSjgtVFpXZUxCQQ?oc=5",
+   "published": "2026-12-18T20:06",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "14d6c237803f",
+   "title": "NTT西日本の証明書発行サービスにおける情報漏洩について",
+   "source": "東京大学",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tQUU4TEVKTXVETnhqTmF2UzJtano3NFgxTHVadU5Sd0RTU0hKUk1mQ0RqaDJBeDd3WVlOQWRxc2E1Nkx3ZkxwT0FxcmhmdTAtRndpeDhyUFl5bGNQZ085M1ZsWUpVRGVsWmdjWQ?oc=5",
+   "published": "2026-12-18T18:30",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -101,6 +524,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "021407752a0c",
+   "title": "NTTドコモ 不正アクセスを受け、対象顧客に一人1000円の見舞金",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RRmV5R2Q0RFVXeFNXQnV3eTlXcmRMakd4Y0hSZGtiZ1dVQVF3aE1ZQzVacWM5cnRtMjVjWm1vbjZvUWNGMVdGQzhvb0FDVV85SDhpTTlLbw?oc=5",
+   "published": "2026-12-18T15:14",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "9670d6535d9a",
    "title": "NTTドコモ 不正アクセスを受け、対象顧客に一人1000円の見舞金（TBS NEWS DIG Powered by JNN）",
    "source": "Yahoo!ニュース",
@@ -114,6 +546,15 @@
    "title": "NTTドコモ 不正アクセスうけ対象顧客に1000円分クオカードを送付へ",
    "source": "テレ朝NEWS",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WNEl6eFVGR3NrVnZNV1BWLXRmZ0lYcUZ1TGc0aHR5M056YlNnNEtDcmpJd0cxQXlaSFZfMVVIWVBYRk9uSjg4d3N2MVNRUS1GMW1DVHpzYWFBc2gtZFBkMS1jUTZ0R1ZUeU1XYkg5azJyUQ?oc=5",
+   "published": "2026-12-18T15:05",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "633fc560f914",
+   "title": "NTTドコモ 不正アクセスうけ対象顧客に1000円分クオカードを送付へ（テレビ朝日系（ANN））",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfaU1lMV93U0Y3Zl9SSmxHYzNUMDBpUXBKRk1DSEdLUlNQZjc2b29JUkF3emxaZGZSUHdFb2ZGQ1M2M2dER3dseVdENy1tWHdBVVFreDhCT3J4MzlheEI4V2xtNUdxNkNQdk96NzBiX1BjMVVDMnNTVVV2b1h6QWc?oc=5",
    "published": "2026-12-18T15:05",
    "kind": "company",
    "q": "\"NTT\""
@@ -144,6 +585,15 @@
    "published": "2026-12-18T14:52",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "8f12f1e06121",
+   "title": "「証明書発行サービス」への不正アクセスについて",
+   "source": "立教大学",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4VUhsR3FQYURjYjlHdk9vQ0xTd0pwaUMzcF8zSXdYa2stOXIxbDctY3NaUnZJbkZoc0RFSVpVRjlaMzVqUkxUYkhZeHFtS1JsNGVWbk9qQ2JTcGxUb05QRDdIbVBUVlRoektZ?oc=5",
+   "published": "2026-12-18T14:45",
+   "kind": "sector",
+   "q": "\"NTT\""
   },
   {
    "id": "f3f960632d0b",
@@ -1181,6 +1631,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "f0febd3b2eb9",
+   "title": "宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mcGFkUWJ3SFlBN3ZQc3pjV01LSzB3dmZKRGc3OG9od0Q1b25ieHdqdVRMazlkT1hWNkNqVHZKbWVLNDVEODBZMXZJWjhpSXZvLWgwX3ZsVU9KcUxsSGdhamZkT1pWODBmLTVn?oc=5",
+   "published": "2026-12-14T10:01",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "fca92bc84367",
    "title": "NTTドコモ、Android XRを搭載したXREALの有線型XRグラス「XREAL AURA」の取り扱いを開始",
    "source": "kakaku.com",
@@ -1793,6 +2252,24 @@
    "q": "\"NTT\""
   },
   {
+   "id": "549feb34f4ae",
+   "title": "【厚生労働省／NTTドコモ登壇】企業内キャリア支援の進化を考える特別イベントを開催",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hOW9hc3NvWVFHYVZNTEZ2WE82aTA4S0s1MFRzaVRGQkxDTGVSRUtLSWNMSHMtYzdYanpUZ2tuc2d1am83alM0T05OQ3VabXZqUWpiR2NTUVp2LTRMVlNjc19vTXFLTzRnVXdv?oc=5",
+   "published": "2026-12-11T17:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "cc235d78ad81",
+   "title": "2026-27シーズン スタジアムMC決定のお知らせ",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zZlZHdGEydzJMQ2xuMGlnbWExazJXU294X2J5RkdrbWVwMVpBVzRFS0JYQUlTaVNKT0tDS2xyU29Kcm5NdFhlNm1qUl96c1NNclh6SkI5UWtiUVNEdkVXUzRDX2w0dGlhdl9j?oc=5",
+   "published": "2026-12-11T17:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "30d5386b9342",
    "title": "NTTドコモ特設ブースが出展！豪華賞品が当たる抽選会や、なんでも相談会を実施",
    "source": "セレッソ大阪オフィシャルウェブサイト",
@@ -2108,6 +2585,33 @@
    "q": "\"NTT\""
   },
   {
+   "id": "7b680fe26314",
+   "title": "「LINE WORKSラジャー」が、NTTソノリティのオープンイヤー型ワイヤレスイヤホンマイク「SonoVo Grip」に対応",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnTHgtT1hwRjFaWjkyQVdiY0s0SktNVlA2ZTVVclZxVE9YQVhLMmVlNXNseGRlM2lMSjZfblBzR2xUTWVqNTN2OTJJYV96VlMxYjQ5VWhqQzBqX3pkX1FaeDNsaTNQUjJIdjg4?oc=5",
+   "published": "2026-12-10T17:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "c3e23c02d904",
+   "title": "「docomo presents THE MUSIC STADIUM 2027」を開催",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdVppNHpxN21Zak1wZUZnU1V4YVNPNDQ4UWtCeVVMU2pHRlF3cTBHZkczcGR0OXdSWUVyWjZ0U3NpRXNOb1dHOGsxTEtTNzNQNEt1OTJWYWNRc2luc01tamFNTlluLXVycmE4?oc=5",
+   "published": "2026-12-10T17:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "06ddb794ea28",
+   "title": "イレブンラボ、「ElevenAgents」と「NTT CPaaS Voice」との連携で、企業の電話窓口への音声AI導入を支援",
+   "source": "www.tv-tokyo.co.jp",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RNXJxSHRZU19ROU00VjBvMjgzRFhvRWxldzhnSEVEZ2VOaU9OXzJoVFZEc3BNSkVfd1RxQkJTUDBNeVZ3UXZNVzJTRkZ2ZjgtdmllRktTU3Q4cTk2U0RmTVlXS2VKNGktVWR0Mkdn?oc=5",
+   "published": "2026-12-10T17:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "80186421c70e",
    "title": "「フレッツ 光クロス」「フレッツ 光ネクスト」などの提供エリア拡大について ～新たに球磨郡相良村の一部地域で、2027年3月15日からサービス提供開始～",
    "source": "NTT西日本",
@@ -2213,6 +2717,15 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YN2pLMjJQeGJyb1lDN0ptYWxObFpONWZtSU5hRVNQMzFTX3lUeGt5dVZvWm15TmsxX044R0lVVGVYa3h2dURkQ3dock9kTFlLRjJwdFNOaEk0MlFILWZBbC1zWHJ2cDg?oc=5",
    "published": "2026-12-10T15:00",
    "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "21e163442596",
+   "title": "「NTT Researchが挑むシリコンバレー発の先端研究」と題して、NTT Research, Inc. 小澤 英昭氏によるセミナーを2027年1月21日(木)に開催!!",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZktKaFJ6TTFUV2I5bFBENkhQNlp2Y00zZWMxbHpHM2pRZmk3dHRkVmY1R1lCTHZEMjFNSDNUY2lLWDRZMnFZTjZIZ1RQdTFxZUhyMy1WTHMzZUZOazczeGtOT1BnaTFMWEtr?oc=5",
+   "published": "2026-12-10T15:00",
+   "kind": "company",
    "q": "\"NTT\""
   },
   {
@@ -2347,6 +2860,15 @@
    "source": "コベルコ神戸スティーラーズ",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxV2U2UjVYS3pGU2RHa2lQTjlmTFJMNkExZm8xdDhKc1JCcWpXMDF0Ny1mVzVyMHhMbC1Xb3h6amNXczMwVExaV0VmdW9MS1VxT0E4TGNPUXZScU9FeWNtWm1aYjBGY2F3eEE?oc=5",
    "published": "2026-12-09T17:02",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "d2a9cfea6af9",
+   "title": "株式会社Jiffcy、Tokyo Tech Week 2026「NTTドコモ・ベンチャーズ」主催イベントにてピッチ登壇・ブース出展",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iR0N2ZlhYUGZmbkZDd3FVRkNKZ2JjOEQ3RkhNZEJ4ZmhXVEV5OGl2WWZqdl9CSmliTHVkUW9Oc3RWOThhZVBvTzRtZU14OFl3cWFVNUdHdUNSNnlURmI1SmhQYkVKdVZ6a0o0?oc=5",
+   "published": "2026-12-09T17:00",
    "kind": "company",
    "q": "\"NTT\""
   },

@@ -1,6 +1,213 @@
 {
- "updated": "2026-12-19T01:30",
+ "updated": "2026-12-22T01:51",
  "items": [
+  {
+   "id": "4b9e764504ec",
+   "title": "キオクシア 熱を利用して「劣化から自己再生」する宇宙用SSD開発へ：汎用品をファームウェアで宇宙仕様に",
+   "source": "EE Times Japan",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBndE1zZjJkTUVRdkdBZWs0d3hZbkdIcl8wdUpSMVh4VEZGdG5EV0lZVWNRZW1rRUpnSEpXOF9IYnRyclBJOFJrMEtwUk5lSERvREYxNXZ1WTE4YkswOXF3WktEMmNQdmVmWUtOYTF0cw?oc=5",
+   "published": "2026-12-21T21:57",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "508a02c58a64",
+   "title": "東芝、フィリピンのSSD生産をキオクシアに譲渡",
+   "source": "LOGISTICS TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oYW9TR1lmdk5GMUh0WDdQUGV4M2RwSEdtaEVWRjlPUHRUNVRhbnVxV2k4ZGdwM2Mta0FWdUE5RW9UZnJ6SU5kcW13?oc=5",
+   "published": "2026-12-21T21:55",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "186742a18c39",
+   "title": "キオクシアの宮島CTOと渡辺副社長、キーマン2人が描く次代メモリーの勝ち筋",
+   "source": "日経ビジネス電子版",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBTjR2cTVxR0MzYkNwYnpJblNoOHRrMkE5WURSblhCM2lPaEw4X0Frai1SNDdSZnJNWnRqUzNGbmNyeHZsTTNLNGE4MDVYMTc1dU93VmV5NGQyempJUlpXS0psMUFxVzA?oc=5",
+   "published": "2026-12-21T17:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "a88c87f5882c",
+   "title": "キオクシア太田社長にズバリ聞く「AIバブル崩壊懸念」をどう見るか？・アパホテルが「自前主義」からどんどん脱皮・【地銀93行決算・総合ランキング】3位千葉銀行、2位北陸銀行、1位は？",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBac1Z1OUctN21vT0tQNi1IWEdHY3FSVk8xR3loanhGNWpFdEFmTnU4TVlyb21hUHowdjBaSnY3RjJsUDlxX25TdkpmclM?oc=5",
+   "published": "2026-12-21T17:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "b0ee17fc3927",
+   "title": "キオクシアＨＤ－大幅続落 マイクロンの株価が6％超下落 12～2月の見通しが一部市場予想を下回る(トレーダーズ・ウェブ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMmhyRlZpdVNneXkxOTRHVzdJLVJaM0tBbkswbkVuNFM2aUVPVWtRV3ZKallsTHI4aXhKNGtzSUdpQU5vZXJoZms4ZHhiLXc4RktoNkZRU01DdFFOZUY3MVpkVDk0Umh4TFkzdjYwZTY3TktxX0hLa2lVMWhUbGNNUkFTcXYwdWc?oc=5",
+   "published": "2026-12-21T10:59",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "b6651ee6c77f",
+   "title": "キオクシアＨＤ－大幅続落 マイクロンの株価が6％超下落 12～2月の見通しが一部市場予想を下回る",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ocUJfNEJFQTE3aVN4M2xBV2V0YTNtVEU5Y0pHSlVwUEgwemNuNV94XzF6aTZRR0Q2ZEVZSFc3N3NXc2Q0ZDZMdWg4UTdZcWNlVTB2eEFxT21yRjg4MGdNczJxelBjVGFibnltWVBZbw?oc=5",
+   "published": "2026-12-21T10:58",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "76f4cc0204ef",
+   "title": "宇宙戦略基金事業における「宇宙線および温度変化対策・熱を利用した自己再生SSDの研究開発」の補助金交付決定および研究開発開始について",
+   "source": "KIOXIA Corporation",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yLWFrTFZWdTRJSzlWek8zcUJLMU9GN2oxWnRGeDlNNEU4eDJaS1RSdnNfWmE1Snd6Um5LNUJBSlA5dnI4SVdtWXhDYnc0eXV5QWhBYjRUeWtla01TRmt5YVNEcFluU1RfYmtHVQ?oc=5",
+   "published": "2026-12-21T10:51",
+   "kind": "sector",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "d930c156c01f",
+   "title": "今日の株価材料（新聞など、19〜21日）キオクシア、東芝のフィリピン工場買収",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90UVpBZDByOWZNYlBCMVd0RV8xNU0zTGxDTHF3akw5dmVBS0x2WTN6VG9WcHZhNmFXYmwyVWlXbk0xMl9fSl93cXVfc19Xb1B6aDZrU3BkcFJjc1FRdy1Od19nYWlPdVhGQUpzSg?oc=5",
+   "published": "2026-12-21T07:22",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8d1af6a80797",
+   "title": "キオクシアに熱狂、半導体市場は空前の拡大期 メモリー頼みの危うさも",
+   "source": "日経クロステック",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JQ0dxY2pyb1E2c2ZadFp5RHBycjEyUnpGRGFWRkVLMzlabDB2QnJOTG9UYmRqNUZzTkt0Vk5UN2tpQ0ZmMXFPS1lhaHA4X3d6ZzFkbl9HTjZuV2M2RmdCTVJKYWgzMkpiem9oaA?oc=5",
+   "published": "2026-12-21T05:01",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "efce91c5bd48",
+   "title": "キオクシアの屋台骨は傍流から 照明消されても守った「日の丸半導体」の矜持",
+   "source": "日経ビジネス電子版",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ObURoT1pHS0thR1JvdlJudGpZb0Z2TzNjUG9BMVhmdUNpem9lS2RkM19xQy02bnBtUEd1LUN2LUF2MUFfRjBLXzctZ2pWazlmbnBtbUE4ZU9qcF9qX0tNdlBLdUNJRzA?oc=5",
+   "published": "2026-12-21T05:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "b7d4bba965e6",
+   "title": "キオクシア太田社長にズバリ聞く「AIバブル崩壊懸念」をどう見るか？エヌビディアとの2大プロジェクト、27年の半導体メモリー需要と価格、5兆円設備投資それぞれの行方 | 総予測2027",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlSUZ5YkJzZ3hiZ0tYSS1XNUlTOC1ZSjNzUk9jdFFqV2o4N1lkcEJXUW4xdVR4OXpOLTNWZ2RUX1VJN2s2YnEybU1XdjA?oc=5",
+   "published": "2026-12-21T04:50",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "2f4a57c2cd25",
+   "title": "【キオクシアHDよりも心配なAI・半導体銘柄】巨額投資への警戒感に利上げが重なって… 「億り人オブ・ザ・イヤー」5位の成長株テリーさん「期待できる銘柄が見当たらない」（マネーポストWEB）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZTNKQUNqR0hFczlEOGFWVmNZcFFmZklXVTd2aGJhbldma285cnI5NTlNazFFcUEwLWVSQlZxNnV2dndKUE5BektVcFhzMzNmaGpMQlBZOWtheTZob1RiN1hFeVphb1owanFJbHBua3otRHFsWFRUQVJGSWlPRm8?oc=5",
+   "published": "2026-12-20T15:15",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "9da526225a1f",
+   "title": "キオクシア、東芝のフィリピンSSD生産事業を買収へ。東芝はHDD事業を強化",
+   "source": "エルミタージュ秋葉原",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YaDlxREhyY0RmSTNIQU1MY1JZOUtORG1SRmhLMG9yMVpFU3VNUjdOOU9Qc1ZDeU5mMkRYOVZOR3BkWGJMWUhJU1B5bzZoSVlQR3pCZkJYeTcwcThEdUtsVQ?oc=5",
+   "published": "2026-12-20T09:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "39c1a7f2fb02",
+   "title": "東芝、SSD生産事業をキオクシアに譲渡 むしろHDDに注力",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam5wLVhkUzZZX2ZZQ0NoMnA2VlZGSFVkVlZTUllkUDBWV2VjYjh4ZTltNXF4M3prdnQxLXZwTmVJcUs0a1NUa3h2MU4wZWx0UVBNRFRqTXAycE02cFFZTXpWMFFUVXVyN182WEtFN3NZZ0M5aU53WEktemhtNGRJaDhfaU9HZVVuN25hVERn?oc=5",
+   "published": "2026-12-20T07:25",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "f2356b81ba01",
+   "title": "東芝、SSD生産事業をキオクシアに譲渡 むしろHDDに注力",
+   "source": "CNET Japan",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Sb0JaUm11eU12MVpSa29ETm8tVXJVclk2QXpYamFkWHdJMFFMN0Q5Zk5QWE5QSFlDU0lPNEYyNi1Ea09WczJjU2pOeGJRVWNVREE?oc=5",
+   "published": "2026-12-20T07:25",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "5874f2c16622",
+   "title": "［新連載］キオクシア、成功体験捨て実現した高難度メモリ サムスンに2年先行",
+   "source": "日経ビジネス電子版",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0hCYWFjamtQMDA5eThHa0dEWWo4U2NRNjFQMk9vVnJGc0N4RDZKYmNoa1Q2RzhwdXk2TkMzRmtJNnk5aWNuN2NmS1ZETzRudDV4YkpGRVA2Y0RjcHlsS3F4S3BYaWQ5TGFBLVhsZ0tMU3duUHUyWW5QMTc1Mjl6c19pY0RvSlRXMGc?oc=5",
+   "published": "2026-12-19T17:22",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "4dfb9bad9967",
+   "title": "47歳「資産1億8000万円超」で“FIRE”した兄…保有銘柄は「キオクシア・フジクラ」など“AI銘柄”が大半なのに、下落で「資産9000万円以上」減少と聞き衝撃！ AI関連株はもうオワコン？ 株式投資でFIREは危険なのか（ファイナンシャルフィールド）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMGdsS3hsYVlxNEFJWXJNLVFuMVlDLTFnRzRTNEY2RWdJY0xlSjYyUUdWOVd1QVZHXzRSYk5rczdreG9Za3VleVpfOGtZQzd1V1BCN2ZQNnI3NF9OQWRHTUxZNU1aT2dYZGlZaWdTVXRES3JtenJGdERyOUptREE?oc=5",
+   "published": "2026-12-19T13:40",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "40e0e0cc2602",
+   "title": "キオクシア株に漂う割安の限界、好業績でもPER10倍の壁",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50eDBSNzUwTGcxY1lEaVFjTWd5WFBQVjU2WmxsdnkydFRUOWI1YWw5S0tUMG1OX2Raa0M1TTRsdmJIQV8tY3lQUWJKRUpGbmctRmxUc1NxdGhMYjVXS3JZ?oc=5",
+   "published": "2026-12-19T08:51",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "75aed5fa990b",
+   "title": "「JX金属CTOが語った」「キオクシア×NVIDIA」 注目5本 - 日経テックフォーサイト",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0FjZld5ajdIdjg0d09sVHRnM0U5dkxBQjAtallPVzk3X1ZpU3QtSDRURDlVLVZyTy1rb0p2b2RKbml0a2JvSjZwdVIwZ1ItSDlBSXB3UFF0OXI4LXBaSHc2U2hpRGZvREFfYy12bmJVSk5ZaEszWm0zY0NadDlLYWozQXZUWFU?oc=5",
+   "published": "2026-12-19T08:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "b71e8ad93390",
+   "title": "キオクシアの自社株買い「発行済株式の25%」は米国上場の準備。消却しない自社株買いで株価はどう動く？（LIMO）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtSk5xdEZXTTdBTkdIWmJwNWJSVm9tUWtYMlM5WExOcllWOTlGd0s3aGw2MmdIMi1yU29sS3d1Tm9venlaUW1QY0Z5UjhfRlVfa2ZxRjZSaFRGWURQOWYzTXdNZDA1T1hHZTJWeFppYkNkY0xVTkVBT3FmeHh3Q3c?oc=5",
+   "published": "2026-12-19T07:52",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "545f811e39ca",
+   "title": "半導体株に明暗、キオクシアHDとスクリーンHDが急落－東エレクは自社株買いで反発",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFVVpyQnpnVFVVN0RWaDNqajA1djZjOVdxNVhwT0RzTzRuUW9Ob1NXTkVtMmlWaHdBZFlZbjRURjNSamo5QW5CclRDZk5VMVlfb2pvRjJjOS1MWWxpM1A4bEwwNVVKRUVoRjBFWm9td01rRDZh?oc=5",
+   "published": "2026-12-19T03:20",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "7a751b5b5d0c",
+   "title": "【キオクシアの自社株買い】「25%」の株は米国で売り出す予定。東芝などの売りを米国の投資家が吸収すれば、株価の重しは外れる？",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3eDUxV252d0J2MEN4R3JhUk5EZV9BajF1ZkdQUjNZcGRCR0tKRVhCYVZOOEd0VjVZZ1lacVYza3J2NS01c2JNbUY2cXVDc0dKREE?oc=5",
+   "published": "2026-12-18T22:02",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "aa31ddcd85b6",
+   "title": "キオクシア「好決算なのに株価急落」の謎…元半導体研究者が衝撃を受けた“たった1％”の数字",
+   "source": "みんかぶ（マガジン）",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iTnVpdFFnbV81bjdRX214Mk9OYlVRajBiNDRUbmhQOFZCa1hIeUlXd2NfU3oySm8zUkV6YnhpakhBd212MkVncHlYZw?oc=5",
+   "published": "2026-12-18T19:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
   {
    "id": "1e9c5e90714f",
    "title": "東芝グループ、TIPのSSD生産事業をキオクシアに譲渡へ 2027年11月完了予定",
@@ -29,11 +236,38 @@
    "q": "電気機器 市況"
   },
   {
+   "id": "fa38f8cf1b7b",
+   "title": "キオクシア、東芝系フィリピンSSD生産を子会社化 AI需要に対応",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jUzNJRG9UWnBxeEtJLXNpUVRpVk5wbm9MN1hDZEdjYV9wZTZZekw2aDN1b3ljdjl3SXRkN0tWTTBPVF9sc3ZaZ1pxdElwWThiTU1kLXhtdkllWWgtWEdhcE1rWVJDd08tS3EtUkFCcnlEMWxZ?oc=5",
+   "published": "2026-12-18T17:05",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
    "id": "9d90d75b65aa",
    "title": "キオクシアが東芝のフィリピンSSD生産事業を買収 AI需要増に対応：27年11月に完全子会社化",
    "source": "EE Times Japan",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjOW9ab3NzS1ZfYXZOV2hReGJfdk0yUU1neXNjNUdsT2hvejJ4Q1d1Mzd0d1ZlRU8zVDRSUmo4Xy1JR21fX194N2hsNU9zU2JCWlZwTTFoTDZRZjQ3S0I3RGFDVXladkx4eFV2NVdEWQ?oc=5",
    "published": "2026-12-18T17:04",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "78509758b3f0",
+   "title": "東芝グループ、SSD生産事業をキオクシアに譲渡",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGSE9VdUZyMUJvVmkxSWpmdlFpbkFRV0JiNzN6WjJGUzBUclo4U2NpTk5kUDBMcm8xbmRXQmYzTTJwdVRhNlZfZEZIRkFEYkdPMGFVLWgyQm5IR1lnTG5Gb3NvanF4Zkdza1RHSw?oc=5",
+   "published": "2026-12-18T16:51",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "bec1e63112b2",
+   "title": "上場2周年＞キオクシアHD、上場からの2年はジェットコースター相場。公開価格の100株14万5500円が最高値で1087万円、ちょうど2年後の12月18日は288万円に(LIMO)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOElwdkVXYlBPZmtwd3FLbEJ6NFVJbmdmQkdSVW5tRWZhaFdBUi1tcHNYOGJkSnV1Qk5GOERpOXNvX1VydkhON1Z4d0poRmtHZ0VPdGdibG9scHRSSVVEd1R0enBBV2FXWmV1ME44SVFaSWxZbTlFUHpUZlZSN3ppVkFjZFFXNHc?oc=5",
+   "published": "2026-12-18T16:45",
    "kind": "company",
    "q": "\"キオクシア\""
   },
@@ -51,6 +285,15 @@
    "title": "キオクシア、東芝フィリピンのＳＳＤ生産事業を買収 製品組み立て（ロイター）",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxOGIzVkdial9NdDBDU2h0Rjh6TDd1aktjM1JiQldtTWxoeFVQUDlwcEcyc28xZ1BwYUhERll4NUs0Z1VSM0NXVTNaMFNNeVpZd1FzdGNFRVlDcE9Fd2VEZElFcElWSi1WMm1KWm5kYWRiZzg1Xy1odXJoejZKS2s?oc=5",
+   "published": "2026-12-18T16:35",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "1fc79bf194c5",
+   "title": "キオクシア、東芝フィリピンのＳＳＤ生産事業を買収 製品組み立て",
+   "source": "ニューズウィーク日本版",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WRnJpVktEUWFpOUtnYWlDdnJfWGd3aFdQc0dtX2NNZ19SZjBRd2I0bkdCMTlReTlMZjBhUjMwLUd0OW5uZE1QWTZVSHNjRW9WV3A4OXhfc3B0QQ?oc=5",
    "published": "2026-12-18T16:35",
    "kind": "company",
    "q": "\"キオクシア\""
@@ -79,6 +322,24 @@
    "source": "ビジネス+IT",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDTGhUTUtLdVJodGpCeWhkSTV0Zm04Q25BNkhZRkVOTzh4Y0tlV3pHaFRnWDc4UWZFbERNUEpCUnpLdFp3NzlpVTJKa3E2Y3M?oc=5",
    "published": "2026-12-18T15:42",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "8fca70eaa383",
+   "title": "キオクシアホールディングス[285A]：臨時決算に関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OcUFfXzNWQ1Y2Z1ZmQUt3aFc3X2NESFh4SWtWM3lDSG03TFdzOEx5WHdRcVo0OExOZFFYb3pCVnF3OE01VjFwc3A3T0R6UWNIN2dyX204dzRSMVlMWW9fWXRYYm16M3N1R3c?oc=5",
+   "published": "2026-12-18T15:30",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "1802f20fbff2",
+   "title": "キオクシア、300億円超で東芝のフィリピン工場を買収へ SSD組み立てを全面内製化",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jOEp2eDA4VkdHS0J2cVBVSjJ5c1VEV0dZTGNaYjZIUndpMWk3Q0N4UTBVX3VpQWw2TUZoaV91M3hUWXpseGpwSUZDZ0xCVU9qSFNxRkR6Q0ZrMy1LcDJaM2ZSbGNjMXhFT3d6VF9BRnVkWXBD?oc=5",
+   "published": "2026-12-18T14:25",
    "kind": "company",
    "q": "\"キオクシア\""
   },
@@ -173,6 +434,24 @@
    "q": "電気機器 市況"
   },
   {
+   "id": "2337f8663986",
+   "title": "キオクシアＨＤ－売り気配 マイクロンの株価が時間外で下落 12～2月の見通しが一部市場予想を下回る(トレーダーズ・ウェブ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3BVUU1EaXdJR1dWQVlleWhQb2lVVXROckIwbHU5dXQ1RC0wZ2tKbzR2SHYtMmI0WjhGa3g0WjVrdFd4dVZ3YWYxWmdpeWJ5UXRGLVdvS1N2Si11TUtpWHVOR2liRU1SaF9JOERrMUlmMlZTdUd3RnhySkJYemVXMzR3RS1kLTA?oc=5",
+   "published": "2026-12-18T09:02",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "cc0988056b87",
+   "title": "キオクシアＨＤ－売り気配 マイクロンの株価が時間外で下落 12～2月の見通しが一部市場予想を下回る",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNV19LTlVHbUx5QmE3bU1ydk1lTjR5cmhWNVhaQ1VncHFOWWR0MGk1dnNoSzRnalc5RmVOMVJsRzlFbERwcnFVTmtiaUlnNWtQQTk0M1VndjZJRWxHREJKb05vTlhBay1YamJZc2pPTQ?oc=5",
+   "published": "2026-12-18T09:02",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
    "id": "9e36ca90cee8",
    "title": "寄前【成行注文】買い越しランキング キオクシア、三菱ＵＦＪ、ＳＢＧ [08:36]",
    "source": "株探",
@@ -182,11 +461,29 @@
    "q": "\"キオクシア\""
   },
   {
+   "id": "9bf4722196a0",
+   "title": "個別株戦略（前場）ナスダックが大幅高、キオクシアＨＤの動向を注視／アドバンテスト、ノリタケに注目",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44cXBzeVZwcm4tNFlGNDQ4c1o2bjlVdnVXbG9LcGd5YTdHRkY1ZnVwX182RmJMVWw0cWh2MXU0SWtKb25WWEtfdGN1d3l6UDFUQlFyVXpTd2JYWFJkMHhYb2xUUmlodlAxbWg2Nl9BNA?oc=5",
+   "published": "2026-12-18T08:32",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
    "id": "7e2bfb4130a4",
    "title": "［新連載］キオクシア、成功体験捨て実現した高難度メモリ サムスンに2年先行",
    "source": "日経ビジネス電子版",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54MWN4QjBxYm1ZNHpaZ1ZfaGFCRzVNMVBicVhKb05MX05yNEtDbUJ2RE13Y3ZuMXcyYllvbS1uNnpZdmlQZ2xMdkx4UTlIUFFBZndIS0E2UGxILVdScEd4OHpFMVFhWlk?oc=5",
    "published": "2026-12-18T05:00",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "5ab806141ff5",
+   "title": "キオクシア、岩手に第三工場を新設へ サンディスクと組みAIストレージ需要を獲得",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13N0JYb1JIOWVQRWQ4bk1faHFqZkNyZFdac0J0WGZUdnh3VXpQanU2Ujd6d2diWkRGRmR0UVNKUHVidlBnMmM1ZzY5dGM3OGp5eDVGLWNBdmc2bGliS0FYeVA1N0JvclJZanF6dFZNVk9RMm01?oc=5",
+   "published": "2026-12-18T04:30",
    "kind": "company",
    "q": "\"キオクシア\""
   },
@@ -225,6 +522,15 @@
    "published": "2026-12-17T21:30",
    "kind": "sector",
    "q": "電気機器 市況"
+  },
+  {
+   "id": "bac9c0d3aa06",
+   "title": "キオクシア空売り、大引け急騰で含み損120万円 20歳デイトレーダーの「仕方のない負け」",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KeS1VbGVQQjk4NktTVHV1Z3FFelNGcHZTczYyeldYbUZrbjJIc0liQmVvNTRLSjdCS1hVeHNpeVhPTWtrYm9pcnY0eEVjTW51WWNNcmZ0elo3Vk5LdmpiRjZrNkZfZXlrM0U1NWZRV04tal9Y?oc=5",
+   "published": "2026-12-17T19:35",
+   "kind": "company",
+   "q": "\"キオクシア\""
   },
   {
    "id": "7ed4bbdc5503",
