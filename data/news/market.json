@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:51",
+ "updated": "2026-12-22T04:58",
  "items": [
   {
    "id": "0d75e93f337f",
@@ -119,6 +119,15 @@
    "q": "日銀 金利 円相場"
   },
   {
+   "id": "b628becf7703",
+   "title": "２１日の東京株式市場見通し＝日経平均、６万１５００円視野に(ウエルスアドバイザー)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV0h6NTlTTXQ2NXl3UVhwTVBRNzIyRFEwbGx3eXJBMHhNN3JOZXVMdFo1d0Vselp1TW9QSUVuekwydE1RazlKN1BheEVrRTZKYUJkZmgteTNtR0VNaVFURklKdld6X3kzSjZsQm9FWlhVYVNNYlFSdi03ZlBJNkt0OUVfZTZsaE0?oc=5",
+   "published": "2026-12-21T07:51",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "acc7a4674491",
    "title": "日経平均はレンジ推移、材料難で手掛けにくさも＝今週の東京株式市場",
    "source": "Reuters",
@@ -169,6 +178,15 @@
    "source": "外為どっとコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vZmpEQWZ2NUFPeWFHMjcydklhaVZTR3JzVl91MEROTEtFNUhhVTkxTTVZdDQ0aVluZXpmeG5rWF9ndjJtQzBQOC1lZkVBWGNzdjNUNkNweEpnaFBKOEpneUIwTQ?oc=5",
    "published": "2026-12-20T10:24",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "f1f2875d053a",
+   "title": "米財務省、異例の円安けん制：「深刻な過小評価」と名指し、日銀に追加利上げ迫る",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYjBwd0ZMLXoyYmhJRzFJQkY2dFE5Q1pYV3U5b1AxcXpEWGcwbGcydDBSWlJyanU4ZlNRYWlBaUx3R1lsTGxoUGtyVWZ6WlJLMXJ6UFByenJlZ3dDbDZVVmh5SGtZOVZGVDJfVFd4TjQ4VE9x?oc=5",
+   "published": "2026-12-20T03:52",
    "kind": "market",
    "q": "日銀 金利 円相場"
   },
@@ -492,6 +510,15 @@
    "title": "日銀　政策金利を1.5％程度に引き上げ　物価上振れに対応か　今年3回目の利上げ",
    "source": "ｄメニューニュース",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0Q4WVE4YzZlcW92UkRUWF9Vbmc0NDJ3Y21KaDRlMUJtaHlGRGpWQkI1UXVaamRVOWlvVWNkOTlfY1ktT3ZOVVYzRmcwVGN2MWpxU2pFOEhLNkduNnlyN0EteFJqZnc1akVDUTBqZUJET0NZcV91bnBJbWpJYkZDX3pva2NkcUpJS3fSAY8BQVVfeXFMTzg1VXNfQldyb3dPaG95a28xcU45SVF5MG9KbjJfZlplUUdsY2QzOThzQmx1WGxQcGljRUQ4cWNYMkhJQk5uTDN2dVRpNjQ1TmppMDZHSDRDUHVYNmpVVEwxcVJwN1ZrbDlkUTM5c3ZTQ1V1RXlLOERKMndQWUd6TkFzVVpOci1ibHVJR25JYTA?oc=5",
+   "published": "2026-12-18T11:58",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "0b487e500ecb",
+   "title": "日銀　政策金利を1.5％程度に引き上げ　物価上振れに対応か　今年3回目の利上げ",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWFKUWhFRWIzU2ZrSFBEbjVBenowZExfTWctYVhvS0N1ck10VkVRcS1lMVJ6Y1NOMG05bEJlUjF2cTBvUGJBbE5pMVpMZHdfY2hYZzdIbUl0Vy1MMEc3Wk1MLUgtbHR4bmwwdFJrV0pqOWgzMTgtbkVRYnc1YlVqeW5UempjXzV2SDl4alJxMVBYVy1hUnNXWEhEalLSAY8BQVVfeXFMTzg1VXNfQldyb3dPaG95a28xcU45SVF5MG9KbjJfZlplUUdsY2QzOThzQmx1WGxQcGljRUQ4cWNYMkhJQk5uTDN2dVRpNjQ1TmppMDZHSDRDUHVYNmpVVEwxcVJwN1ZrbDlkUTM5c3ZTQ1V1RXlLOERKMndQWUd6TkFzVVpOci1ibHVJR25JYTA?oc=5",
    "published": "2026-12-18T11:58",
    "kind": "market",
    "q": "日銀 金利 円相場"

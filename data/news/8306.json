@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-22T01:51",
+ "updated": "2026-12-22T04:57",
  "items": [
+  {
+   "id": "3ede44b5b64d",
+   "title": "木村拓哉がMUFG「エムット」新CM出演、妹役石原さとみから「お兄ちゃーん、お兄ちゃーん」",
+   "source": "日刊スポーツ",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMG1sM1dnWkFpQmMyRXR5TTh0UWhDMUZxU2lSNHhtdUdFNV9RMG9hZDlCVnphUG55bmcwckdTcnc3SWZKMzFqVkt6cjVpSGFQRVhzcFFpS21LNlZhLWk0N1Y0Y2NVUGJ2Xy1ZaG1SR2ZMQm5nZkZvamZ2V3kxalNxazRlVUl4clNrb0g4X3FPV0NxNFRZenc?oc=5",
+   "published": "2026-12-22T04:16",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "bd64826d2ce5",
+   "title": "木村拓哉 家族のような関係性に注目 石原さとみ、水上恒司と共演「エムット」新CM（スポニチアネックス）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05NlpTVmpCT0JQbVlGdzZBUzhOVFFmMWdfdmoyLWJqaWhSaUJoMVBGM0VyeUExUk9uT0lYeFpVRkwySW13S1ZXVUZmcG1sNG95YmlhWU1KSkVLYnBYbXIzZGVZcHI4aTdGeGJyTHBYcTZ0RTMtNm5CNXN1cjVycEU?oc=5",
+   "published": "2026-12-22T04:09",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "f0ea36e5de67",
+   "title": "画像 | 三菱UFJ参戦で3メガが中小企業金融にそろい踏み､三者三様の戦略から見えた勝敗の分かれ目､待ち受ける消耗戦の落とし穴",
+   "source": "東洋経済オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GSDhCRk52NTkyU0FNanJiWkFXZGhjQVY5M282SXNIMm5KRTFOU0lVREJKV0wwOGE2RGZYd3pzbzFhRjg1aUxPZlBuWDJvZ2pMdDhaQ25xWQ?oc=5",
+   "published": "2026-12-22T02:22",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
   {
    "id": "b9291dc53504",
    "title": "【マーケット情報】商品市況・為替・株式（2026年12月21日時点）",
@@ -196,6 +223,24 @@
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jSC1WaDZCVkN1U3hYS3B1bkY2REdiWm1TMjJWeWVRUFVFcHptejlhdXVLOVRNY3ZoQWM5bjJ1X1AyUVpoWVhuNzJTcEpyY1pOUElwV1JpLTRrR1I0Um1WbQ?oc=5",
    "published": "2026-12-20T09:30",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "269893867065",
+   "title": "マーケット",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWDZscG83MnpXY2xXWkJ0MnBReVlPWmx4N0FEUnpUM1g3REpBdjBNVWxmUDRPSHBQWUg0SzFDRTBuUEVtZ2tIcGRRekJhUkhCRGNPQWpaWS11M0NROUN2b3I1a0NNRmVFaFpTWGoxOEV2ejlHVVVpRmhnRVUwODJYOThzRWZnUzVCcVpjb1k2d0tWRi1udHFza28ycWRzV2p0WjMzNC1vSFE0Z0Q1QS1LOVNGYjBQMkxxOFU2cm5GcGFLUTQxdUU0MDZFTGFoMXZYeTV3QXF0VzB5QlhtaVNnVQ?oc=5",
+   "published": "2026-12-20T08:18",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "64fecc6b2658",
+   "title": "(2/2)SBI系の銀行アプリ、提供先13行すべてが停止 原因はアプリ基盤Volt MXの脆弱性と判明 ｜FinTech Journal",
+   "source": "ビジネス+IT",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yM25SQmFTTm00d0Z0N3Vfa2pId3l5VXJ0TWdNUFpEMTFZZnRvakJpUFEtcHlpSm1SX1lrRE8xVGI3X3BiTGhaenZPMnJMTjE1MlZIZDVtcDA?oc=5",
+   "published": "2026-12-19T15:45",
    "kind": "sector",
    "q": "銀行業 市況"
   },
@@ -825,6 +870,15 @@
    "title": "【欧州市況】利上げ観測後退で短期債買われる－株は5営業日続落",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVVMdlU2YmhLdk0yVEpLa0t1Ynk5UHJBRWFTdkExSWlOWWZMRFNuMl9XTktMSThIR0tYTVA3RDZpcjl1ZkRQWE5LczhkOG1lSDVoSGFLdUFXbVBxbkFjQ2hSVkIwZUdfRXpkeDRUS0tIWDlGMzg1d2E2NEcwb3NyeVhmU00xUDZDNUw0OG5B?oc=5",
+   "published": "2026-12-17T03:23",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "7b1c56583e69",
+   "title": "【欧州市況】利上げ観測後退で短期債買われる－株は5営業日続落",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NV0hzRWhaV093elNTTXBHbkFDMnl6UWh6WEQteWFybkd5b2E2VlRpNkp2cTQ0RGdyY2pkSXFHRVQxdEpjeVZLNS1wbC1pRUJnSno4cms3OWhJYUd1NmtjNklMMTJLZmVoTEo3QnJ1cDZycWRBMVFJ?oc=5",
    "published": "2026-12-17T03:23",
    "kind": "sector",
    "q": "銀行業 市況"

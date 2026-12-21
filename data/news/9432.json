@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-22T01:51",
+ "updated": "2026-12-22T04:58",
  "items": [
+  {
+   "id": "bdefc58bd2ee",
+   "title": "マーケット",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRENKZm5BeHFSaFNaemNWczNuelVpMTRWY0VWaWQyVVZKdXIzdzZCd0Z0QVYyaXctdVBPUC1RMnFCdEpDY0Rjb3F6TzB1a3NFSk9wOVBvc0tuWEdxNHdFeXYyMl8ySWc0b1dMaFNrWEJpcXh0akgyNUoxbnpSd1dWX1hzLUd3QlhWdGl5ek1jdlA1M0M0N2JBQVNQY3RmMC0zdmpQamdGZVozUlMwZ2ZEb2xMejI0VjdLQ2ttUWxsbFFpenBlQjBPOWY2SG9tVl9yTjlsbE9B?oc=5",
+   "published": "2026-12-21T20:38",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "a5b5c3db960b",
+   "title": "本日の【上場来高値更新】 Ｆ＆Ｍ、富士フイルムなど22銘柄(株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWR1RUo5TzQ0UGRLQjd0VkZQZmlGWGZ2WWNkTUtqQlQyR2VQZXhfVE1uOEdRSm1CalJtdEZhQ2hLNklEaHFpMjVmNGJ3MGVPYkpxdVBGOWpsSUlWWW1ySHBaNVFsVS1kUWJ4aXE0NEdabVlnQWtpRk9mZ0xjQ2dJVi0zNmhMTzA?oc=5",
+   "published": "2026-12-21T20:10",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
   {
    "id": "0d1083c5011b",
    "title": "NTTリーグワン2026-27 D3 第2節レポート（M成田 18-7 釜石SW）",
@@ -74,6 +92,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "e8dde916eefe",
+   "title": "NTT、暗号更新を支援 AIで安全性懸念（共同通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IZTk3dUhwbGNRemhuRDNndXRMM0hHR0tUZHZ2dVdYVmdIbGFaS1hWcjlETFRlUWhLVENnU3VUYXJQMEQwYjdtbzI0QVB3T01sMEtaYXJmQWZYTWQ5UHNOYnhTY290Mm5PbGhKYzd4RVVPR2RtZ3k0SDBsbV9nX1U?oc=5",
+   "published": "2026-12-21T16:53",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "fee192e32a57",
    "title": "NTTグループが示すPQC移行への道筋 通信を止めずに暗号方式を柔軟に切り替え",
    "source": "ビジネスネットワーク",
@@ -101,6 +128,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "e78190ec8716",
+   "title": "本日の【業種】騰落ランキング ＝ 大引け 【上昇トップ】機械 【下落トップ】水産・農林業 [15:35](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWgtaWlObklHQW8xN2dqa1dGN1FwdU1LS3ZLeXJ2NDktWFc0RVpaQ29fTVRJMEdYd3lpc05aMWRuTlU1SzlpQWFVZFNlakVkZlhxVm9hYVRXYTdVamRPVklGRnVmX1JCRS1KODlSNFNONTRrVGpCV0JwMzRnb2s1clVibzFmRzg?oc=5",
+   "published": "2026-12-21T15:50",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "dbf316b65c2d",
    "title": "ＮＴＴファシリティーズら／技術継承へ競技会開く／１４０人が参加",
    "source": "日刊建設工業新聞",
@@ -108,6 +144,24 @@
    "published": "2026-12-21T15:43",
    "kind": "sector",
    "q": "\"NTT\""
+  },
+  {
+   "id": "83acf8bfd1e0",
+   "title": "東証業種別ランキング：機械が上昇率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDAtekpiMlU2aGpwRWdsam05SWlFN0Y2enMzOTgtbHppd0drMS1vZGZjZVluU1ozclg5NzUxOUw0dFRuVGtaRUMzTEdSWkpLdGlwcmJzbU9Jc3U5YVMyOS1BVjNpSHN2N3RDbmFSOVM5dTRCZkxRMnJMcjE4dFBhNkxPaDVTSE0?oc=5",
+   "published": "2026-12-21T15:41",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "08723ca9dcd4",
+   "title": "〔東京株式〕6万1000円回復＝幅広く値上がり（21日）☆差替(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVlBlcjdlSmlZWE9vRlA5a3VCMS1Zak1HYTNaNm1JS0V2ODlydFJKMjllajMxNUJhcU00X1NVNVp6dHlReWd2NWdJamlCcHR2amVOZGJnOUJMNE1oWHpHUEN3VFhaNnJOcmFTVkk2Z0ZBUE9XQjl1NEVHWWsyb2JKdEJKY0tlZEk?oc=5",
+   "published": "2026-12-21T15:39",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "09d99eae06ef",
@@ -146,6 +200,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "0f95d2d958d1",
+   "title": "日経平均は971円高、今週も経済指標などに関心(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFdDREVaQ09zWWVkbmJIX1NWNHYxZUtkd1J5VDJiN2hFa3JNVThXaXkxRG9pVnEzRVFBYU9XREpBd2dQQmkwYWlwNzY1eHdNZXp3RmZ4c1h5am5YTGNJdEphYmZZRHZRaWRIQUdnSHdiZDV3bmRVVV9hZmZiS2liZnBEWWlYTFE?oc=5",
+   "published": "2026-12-21T14:51",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "76dc92676ebe",
    "title": "NTT e-Drone Technology、農業用ドローン2機種の直販で金利・分割手数料ゼロの3回払いを導入",
    "source": "ドローンジャーナル",
@@ -173,6 +236,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "a28a8fa772cf",
+   "title": "日経平均は969円高、韓国KOSPI堅調で東京市場の株価支援要因に(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEhmcUpqZ1UwcnZaUnNrYjRXeTFWajl1U2hlbUtuNXg4VlZrS0RTbmxCcDA5aFFydkRYdDJOTnR5Z1F1T3dpRWRnMEJUa0pVTjFsWFNNdjZvaTIwWFJKTnUxaU1hdXZneUVaNmRxNnV2b0VLTjA5YmFWdElGNEFDdExsdjBvVmc?oc=5",
+   "published": "2026-12-21T13:52",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "18be75e5f27e",
    "title": "NTTグループ、AI時代の暗号システム要件を提言 PQC移行支援ソリューションを提供へ",
    "source": "EnterpriseZine",
@@ -191,6 +263,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "f6e0822bf60d",
+   "title": "本日の【業種】騰落ランキング ＝ 後場寄付 【上昇トップ】機械 【下落トップ】水産・農林業 [12:33](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT3NsUGVMZDltVkRVenJQSTZVSHNmY0pWM3R3MHJrSFVwNXVFMktoQnJfSmswRzRBRFVKYWF1VmFKSXVQbXBYR25vY1h4dVkxMDZmclRwOU9HVlJzM0FDbG02b0ZlSzdUSk8xZ2szUWUwNkNrcnZsMkxKd1hHTXJUc1Y2czZEMUk?oc=5",
+   "published": "2026-12-21T12:48",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "980e47a7249a",
    "title": "みどりいっぱいプロジェクト｜地球環境保護活動",
    "source": "NTT西日本",
@@ -198,6 +279,33 @@
    "published": "2026-12-21T12:44",
    "kind": "sector",
    "q": "\"NTT\""
+  },
+  {
+   "id": "fd150e53ea9f",
+   "title": "本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】情報・通信業 【下落トップ】水産・農林業 [11:31](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcFpqdXhUSU0zQnpncnZIMjNvc3RYRGhGWTllQ1VJbU5xUjBza2dPWlVwSUNBbjZKMnhYaVBTWl9TbUhRRHRzdGZzTUN4X3YzcktEN3JhTnNuVDVWMmVZTmRHUEo4MWtLSm1oNXlXZFZEQzh3VTJuSFYxeUQxSmlKemZfaWdjLVE?oc=5",
+   "published": "2026-12-21T11:46",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "d41bc9998e31",
+   "title": "〔東京株式〕続伸＝AI関連株の一角が上昇（21日前場）☆差替(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUURWdkFfeFNpODRkemM0b1ZUWDQyVkpyN0RvXy1PMy0ySFNVSkhFdlJlbEZVbTlvVmJpdUFWOWM3MmV1MVVHNW5UUXQtZzR2X3lMZkNVSTJEWFkwUUZ6aHoyWkdleHNVQ3RPVHdrRExCV29oeFo4WmVPTndIQkV2WkpFN3ZUcFE?oc=5",
+   "published": "2026-12-21T11:39",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "591d9418fe08",
+   "title": "本日の【業種】騰落ランキング ＝ 前引け 【上昇トップ】情報・通信業 【下落トップ】水産・農林業 [11:31]",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04NmdWTXdfU05vNHRmTHVoR19hV2V1TXd5eWc5TFJtYVotZEloRmN1SVotY3ZwUEJ3dW5uXzhPcXNDMHdISkN6dHRJVFB3WjQ1T1ZadkhVc1NGeTdVM21TQg?oc=5",
+   "published": "2026-12-21T11:31",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "50c971270b44",
@@ -218,6 +326,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "2f18749c6499",
+   "title": "本日の【業種】騰落ランキング ＝ 寄付 【上昇トップ】非鉄金属 【下落トップ】水産・農林業 [09:06](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUWdzczJSRE15R0ZkR3lpUnNCQmt2elF1Mjg5UXVZZjdleTlkZEs0NDFLS1pLSWt2ajBPT2FQTVFkVW1BUUl3WFZVeUFNSkFkbEVFRmhEc1ppVUc5QjJacWF0NHBfYVp1OUdqVm1ab205c2xVVi16Z0lhdEJqeEV4clhzdUQzdUU?oc=5",
+   "published": "2026-12-21T09:21",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "a9fdf8bfd3b8",
    "title": "NTT、波長帯域の拡張により既設光ファイバー網の伝送容量を約5倍に拡大する技術を実証",
    "source": "INTERNET Watch",
@@ -236,11 +353,29 @@
    "q": "\"NTT\""
   },
   {
+   "id": "050cc3c8282e",
+   "title": "【公式ハイライト】 九州KV vs 花園L｜NTTリーグワン2026-27 D2 第2節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6N2s1TFczZ3p5bU1KYmhmVW84MDBUc3I0akFINmszdVpXcmdwVFh6NW9vM1NZbm9PSExYR2YtTjZocllER2c?oc=5",
+   "published": "2026-12-21T00:44",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "cc2ef25ed3f3",
    "title": "【公式ハイライト】 M成田 vs 釜石SW｜NTTリーグワン2026-27 D3 第2節",
    "source": "league-one.jp",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1IajJteGJOX0VQSnVyRGZIQmpMX1I4b1dNTThsYzduQVVFcGxaVTJPb0JCNUVCUXBMY01iQkk3QmoyQ1ZoRUE?oc=5",
    "published": "2026-12-20T23:15",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "fa0302c7a532",
+   "title": "【公式ハイライト】 静岡BR vs 相模原DB｜NTTリーグワン2026-27 D1 第2節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IT2xVaGF3RHNKUnhQNXNnSVBXZUxReTJ6ZUlYdnAwZTBXRWlOYkg2a1FOT3VDZG5GYV9vQ0RDNkxjWURFU0E?oc=5",
+   "published": "2026-12-20T23:10",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -279,6 +414,15 @@
    "published": "2026-12-20T18:09",
    "kind": "company",
    "q": "\"NTT\""
+  },
+  {
+   "id": "781e7eb65f55",
+   "title": "今週の【新規公開(IPO)銘柄】 ヒューマンＡ、コスモルート、ユニフーズ(株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGtXdkg3V1dCZUxURmk3eDhDUGU0QUplUHNvYVF6Q0ItZTRGNU9wUGplWkhEa09fNDI0dHNLOTljM2ZqeDBENHJxNGYwMFY3bkJpTTlzVXh1d1BLWDRwcThjR200RVBGN3dyUXdQTUZiTDNGTGp6eDMwYk1FTlF1RTRTMXhGeUU?oc=5",
+   "published": "2026-12-20T18:00",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "daf08ffe69ff",
@@ -360,6 +504,15 @@
    "published": "2026-12-19T14:30",
    "kind": "company",
    "q": "\"NTT\""
+  },
+  {
+   "id": "33e53ab52d28",
+   "title": "週間ランキング【業種別 騰落率】 (12月18日)(株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFFnSVg2eExvSFJHM09nSVZINjZMS1BuVzNsNnNkTWthUlQ1VUVFZGhab0lycTlXdi00SjBCaHhCc2RnNWFqRk1xVzNkdlU0NFZHMFlUU2p3WExxXzNoRnMzMDQ0MjVRUGw2RWM2M3hUbk41MVlDZ2haSmprSlkyWEJldHc2MHc?oc=5",
+   "published": "2026-12-19T08:30",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "8d14e977cc93",
@@ -511,6 +664,15 @@
    "source": "Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmhQTXltV21vdnl2UnlUMENScjdySHdJLWU1QURaZERUazlETWFGb2Z3TEl4VWFkUGx1SUZHNzZKNVlFakMyVC1nOXhYWkhrSEZsdTdybGtFR3hvU2ZIWWNtMXg2SGV6Vl9yczR4SElWZkJOalY1Si11cEZTN0MxV0xTa29WU00?oc=5",
    "published": "2026-12-18T15:50",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "f75902c0f0fd",
+   "title": "4412 サイエンスアーツ",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rZ1JIUTY3NlJNN2x1M3Vyd19VWXRHMlNoSUYwLU1QWVFOZTIxNjE2SGtOUjJUUUxIUWhiMk1PeXVSTWZWb3NoMkh1NkI5d09hWTM2d1ZGOHFFV1VNNHFIenNLM0tfcHc?oc=5",
+   "published": "2026-12-18T15:30",
    "kind": "sector",
    "q": "情報・通信業 市況"
   },
@@ -2871,6 +3033,15 @@
    "published": "2026-12-09T17:00",
    "kind": "company",
    "q": "\"NTT\""
+  },
+  {
+   "id": "64dc9ab26f78",
+   "title": "（朝）米国市場は3指数揃って上昇　セキュリティ関連銘柄を中心に買いが優勢の展開",
+   "source": "マネクリ",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HRVNUT3BBSEdIREVwak9oT0lxa2k0Wi04bDhUVXJoZ09LSkNmNTdPai1VQ1pjQ2ZRd0ZtR1lacmFJc3RWZFpEYmg0RmYxdlVpUl80V9IBV0FVX3lxTE5JQmkzMGVIS3ZDUC1Rd3lDR0NYb3haLUJaMk5BUHZ0bFQ1Z0xsaHZseXYxNFdMQ1RpTzFFNDBtQmstSDRDYkwtMDd3VFcxUmdxWUU5YU1VYw?oc=5",
+   "published": "2026-12-09T17:00",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "30b7fb2409a4",
