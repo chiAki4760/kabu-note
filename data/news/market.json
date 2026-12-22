@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:58",
+ "updated": "2026-12-23T02:43",
  "items": [
   {
    "id": "66ab63bbe2a8",
@@ -7,6 +7,15 @@
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTlNBdnRWZUNEclZGMGpwdUlVX3B1VGw0bGVMel9iNWZDejN4V1FHdEVoV1FlYW5Hc05Sei00SFI3N0p4OEhsLXVaVzdwRUlLNzVONm5OMUlneXhMY1pmTUFfNEUwem8zNUwzeHZpNzNUWnJXdEhzR184UXBSTUJIWEhJMU1ydw?oc=5",
    "published": "2026-12-22T16:26",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "b3db1b495a8c",
+   "title": "日経平均大引け 4日ぶり反落 425円安の6万1013円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jY1NwTEdWVHhJTElUQjRzcWZzY3oyOGc5S3I0bEt0aDN4cmFHUHZkTDVneVZNOEwxel9jSWhrMzZQUmRPSmpOM3FsMGZHRFp3VU90bXhwZGtuTkNjRHd6WEpsT2FxQ3FCZU8tNw?oc=5",
+   "published": "2026-12-22T15:36",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:58",
+ "updated": "2026-12-23T02:43",
  "items": [
   {
    "id": "113e6a1297d0",
@@ -7,6 +7,15 @@
    "source": "IndexBox",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbDUta2xDQVBhQlRnTm5iODV4WUVHa1R5YzNEMzZPV01odnJVWGpsTXNYS0RaX3pmSkZ2ZjRRWW03YXJCUzJVOGZvX3ZBcVlzV3VydWZXWDctLWFCWmlxYWFiRlV3anVXVTBSSmZ4SkRxUjc3NnN1bThxdVlpZjFYdmN5RzEtSEJwbHVjbnowelFwWk00eFNFM3RzZ3EyUnMwV1A0UWExcnZLZUc1blVWNHRwb0lNSHdmYVNpWUp1YV9BY2RYQUJ4VF9RN3Q4MVEyeWZoakJId0JXaDZNTGE0?oc=5",
    "published": "2026-12-22T19:22",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "a0d68231a257",
+   "title": "耐放射線電子機器市場、2026年に18億5,000万米ドルへ拡大、2032年には25億1,500万米ドルに到達する見通し",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qY2c1SU85RDNCSnZMTzA0TUFZRU55VnFaNW04cTZ6ZTBrWDY1QTJGeUJidDlZT1VGNEY0RmlQWWhiSjhIZm00RElaNGlnY2VzbWJobk9lRQ?oc=5",
+   "published": "2026-12-22T19:00",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -110,6 +119,24 @@
    "q": "電機機器 市況"
   },
   {
+   "id": "59040dc8278f",
+   "title": "工場自動化・産業用制御機器市場：競争ベンチマーキング、製品開発、技術ロードマップ",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LcUU1el9WaGZSeUgwRF9RbXgzU0NLcFJYZFI1cEMtXzh6aHh2a2hGVnlnVUwxNnlFZHRDZjhqb2dkTHI4ODV5amdqMHNYeV9hRUE1ZQ?oc=5",
+   "published": "2026-12-21T16:09",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "616e9b50690e",
+   "title": "日本の銅張積層板（CCL）市場：新興用途、業界の変革、長期的な市場展望",
+   "source": "ニコニコニュース",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zbjdLUUpoM2w5bTdoTUFkY1UzX05wMUhBdHV3LVFZcG5RYktQdkJLd3hEUGs0aXdLOWdud0pjRlRGcG4zQ09wc0RvS2I1Z1U5Ui1GWg?oc=5",
+   "published": "2026-12-21T16:09",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "50518772ac67",
    "title": "電子ディスプレイ市場の規模およびシェア分析：新興用途、業界の変革、長期的な市場展望",
    "source": "ドリームニュース",
@@ -159,6 +186,15 @@
    "title": "フィジカルAIとセキュリティで社会インフラに貢献 日立が誇る「剣と盾」とは何か：製造ITニュース（1/3 ページ）",
    "source": "MONOist",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kMFgyRVVJZE1kS2dIbHJWbUstU2h5MzhPQ1laRGpsaVBST1hVQ0NsLU9fT3BzS3d6c2J1b1lQOXFxY2RjVERYZF9RNnlTa2gxYndQdEVNQ1R1VTdOb3JaRUtqUHhyTDBuRjA5S3dHbw?oc=5",
+   "published": "2026-12-21T08:30",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "f89e891be3e8",
+   "title": "フィジカルAIとセキュリティで社会インフラに貢献 日立が誇る「剣と盾」とは何か：製造ITニュース（3/3 ページ）",
+   "source": "MONOist",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQkRxMktkZkVCNkk3T09BSDc0aUEwSm41MkUzczFRLVc5NWxWYklmbExBV0FKSEJzdzRlS253RWxFTXQ2NWxTbXY3eUFMbG1WdDFwcHkzYjZHU2tCNmlXSl8yT01DM3B1b05JbjhvTzRxdw?oc=5",
    "published": "2026-12-21T08:30",
    "kind": "sector",
    "q": "\"日立製作所\""
@@ -587,6 +623,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "9477f60db631",
+   "title": "「この木なんの木」歌消える 日立、ＣＭ刷新で技術発信",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXNEdFpfalZHQTlRODVjdndkdGFqYVhWSms2Ml9KTzYzTlZrTlFtbEw1N1l6NzgweTJmeFRqbllzV1lZZVFyU09lQU9HSWQzU1p4RUNJbDhhMjYxQmxUMGlHMUM4ZUgyUkhSYnRobVVzSGpSekFjQ2lBSTJ2UV9obTNxUlhCYUw3ZFFUU1dUVQ?oc=5",
+   "published": "2026-12-17T18:29",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
    "id": "64a431c36fe1",
    "title": "日立・東芝連合、台湾新幹線にN700ST追加12編成 約1240億円で正式調印",
    "source": "BigGo ファイナンス",
@@ -960,6 +1005,15 @@
    "title": "画像・写真 | 日立、「この木なんの木」CMソングを21年ぶりアレンジ 新たな企業CMが公開 7枚目",
    "source": "オリコンニュース",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MbERCYnVuX2VZalM0SEVTOUZtOFJ2dEFHc1A5UFNqSmwzSkxOc1kzYWs1aEpJMUVYS3FhdHl6ZVY0NUM2UzBjQmZaZFJKSGRveHJvUUdIVVBrQQ?oc=5",
+   "published": "2026-12-17T11:00",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "2041d47ae486",
+   "title": "画像・写真 | 日立、「この木なんの木」CMソングを21年ぶりアレンジ 新たな企業CMが公開 6枚目",
+   "source": "オリコンニュース",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zdjN0VHFNMWc0TVFIajhROGdnbThrUlpTNlV1VmFKT3hpeE51RVkySUptXzRzckgyS082eGVoX0NOcFBVLVkyZnowTzg1RHNhUUN4SnZudVRLUQ?oc=5",
    "published": "2026-12-17T11:00",
    "kind": "sector",
    "q": "\"日立製作所\""

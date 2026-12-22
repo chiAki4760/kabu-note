@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:58",
+ "updated": "2026-12-23T02:43",
  "items": [
   {
    "id": "8ddaaf6ca837",
@@ -9,6 +9,15 @@
    "published": "2026-12-22T22:46",
    "kind": "company",
    "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "db41428a4361",
+   "title": "日経平均22日大引け＝4日ぶり反落、425円安の6万1013円",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xcU0tbFVhcDE1WGNnTFFwVHJrWU1JQzVzYjVWWWNERmo5RGpQNnBFMmxiQjdRUnpUM3h2NUQ0bjBnYU9hVWN6dVkzcTFxRnRpSmc?oc=5",
+   "published": "2026-12-22T21:30",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
   },
   {
    "id": "ce3a9bc434d6",
@@ -45,6 +54,15 @@
    "published": "2026-12-22T18:31",
    "kind": "company",
    "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "7a8cf38fc0d8",
+   "title": "【↓】日経平均 大引け｜ 4日ぶり反落、AI関連株の一角が売られる (12月22日)",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVjhVNnhKOFdYZjFhMkZ6S3NNTEhjSXhVVl9qcUhhek9OQ3hQWkFOcjV1ejNfUjV2MmVKOFg2cHBrbnNXMzZVUklUVXhYMDg0VUpXQ0ozYXpCNk5YRGFocg?oc=5",
+   "published": "2026-12-22T18:16",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
   },
   {
    "id": "2ce3780fed66",
@@ -105,6 +123,15 @@
    "title": "後場の日経平均は17円安でスタート、スクリーンHDやベイカレントなどが下落",
    "source": "ｄメニューニュース",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1JRN2FocGpaZ3dMQ01sNFB5ckhZZ2hvb2VraUFwMDhMMUxzeHZ2Z3JTRWlsdDg2Z1JZUnBIVFRJMUwyek83NVZVd2ZCWTlXUXhHZWNKdVVCYnA1eXpFNW80WXppcGFhNVQ0eFR5cTBuN3J1UjhFcUNaZ2NORmVzWHI0U2RQOW1hRWJBZNIBjAFBVV95cUxNd1JRN2FocGpaZ3dMQ01sNFB5ckhZZ2hvb2VraUFwMDhMMUxzeHZ2Z3JTRWlsdDg2Z1JZUnBIVFRJMUwyek83NVZVd2ZCWTlXUXhHZWNKdVVCYnA1eXpFNW80WXppcGFhNVQ0eFR5cTBuN3J1UjhFcUNaZ2NORmVzWHI0U2RQOW1hRWJBZA?oc=5",
+   "published": "2026-12-22T12:55",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "76e360acff68",
+   "title": "後場の日経平均は17円安でスタート、スクリーンHDやベイカレントなどが下落",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR01NQXY0U2JmM1pPTGc5WE01SDQ3NWpzV3FWdmJrbmE2LUpyWmJ4bmtwM1g4M3kxR1ZvM09GNWRPQ1FfbVhOMHQyanBaUW0wVE10cnRyck1UbEhCaEhKWnJITFdnaG1ycmlCeHBxWW1GTndXRno0WkhwQ2FWZzJ0ajZRcHRpclR0UTlCaUNrcFNtQXNJZjJ1U0V0MEtyV2dtZWdvdGV3ZjRVRGx4enI5VkMwY2ctWDQtYUFBc1dOMnI3c0pBWlFqOWNSbEtRenI1cElkY3BLeGxmcS0x0gGMAUFVX3lxTE13UlE3YWhwalpnd0xDTWw0UHlySFlnaG9vZWtpQXAwOEwxTHN4dnZnclNFaWx0ODZnUllScEhUVEkxTDJ6Tzc1VlV3ZkJZOVdReEdlY0p1VUJicDV5ekU1bzRZemlwYWE1VDR4VHlxMG43cnVSOEVxQ1pnY05GZXNYcjRTZFA5bWFFYkFk?oc=5",
    "published": "2026-12-22T12:55",
    "kind": "sector",
    "q": "輸送用機器 市況"
@@ -195,6 +222,15 @@
    "title": "「トヨタ車は壊れない」の評判は本当か？",
    "source": "webCG",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OR2ozMTI5U1BXVm11QzBLSUVRV2VwQzM1R1d0dmg3d3NCZUpNVnYydHh2U1k3SEFJUi1GQWIxOXViUkVwQ0F3WkZualRzT2PSAVJBVV95cUxPUzc5SWZ6bVR3RmFTSklWVGw3OUxDOWZCZGdLbkNDMkxxRVMzUTgwclIyZTAzalcxdGc0Ti1iRTFGOGVOQklnWFdlZjJQVVhXXzhR?oc=5",
+   "published": "2026-12-22T06:00",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "b0d536c2e491",
+   "title": "ニューイヤー駅伝へ福岡・宮若市のトヨタ九州が壮行会「声援を力に駆ける」",
+   "source": "西日本新聞me",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRnZtN3Vwb0MwNUtxZkkyRWwwV0JkaXd2R3l4VE5CQURoZGtqSjV3QjVFcnRldUtMWHBzQWlNMU9QMEhuOFpRcW1IaVotcEpOcU1XS3RB?oc=5",
    "published": "2026-12-22T06:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
