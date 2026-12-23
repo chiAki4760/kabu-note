@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:52",
+ "updated": "2026-12-24T02:37",
  "items": [
   {
    "id": "3ed8567aee36",
@@ -232,6 +232,15 @@
    "source": "NTTドコモビジネス",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VQ3Q3WDZwY2xNcVJmODJQVUJwM0RZZUdReTNWWm1XOUZYZjE5Sy0zd09MbGFHUzVpVzk5ZU5kV1JOZW05SzNNay1HMEpiSG9vTEdxcDFfZ25iUUVweS0yaTNwZkQ4T1c3dFBha2JhVlkwZWk5S0FWbUszaw?oc=5",
    "published": "2026-12-22T11:06",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "196cf883c309",
+   "title": "「Remote TestKit」とテスト自動化ツール「Autify」が連携を開始",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JM2F6TEYxdlpkTnh4dnNwcE4xN1JUem51TjF6U05kb2xOZDVuXzl5Y3BzaWxyQTlHejljUW5kS19ueVQwbm1IMEtYSWQwd3FpcWJkWUtFYnNwaFFvWWRud1dGSTBDNTE0SkNJ?oc=5",
+   "published": "2026-12-22T10:00",
    "kind": "sector",
    "q": "\"NTT\""
   },
@@ -848,6 +857,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "0cddcaee1d49",
+   "title": "来週の【新規公開(IPO)銘柄】 ヒューマンＡ、コスモルート、ユニフーズ(株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTlxVE0wTWhoZWFOeE12XzI0WXcteUNqZm1xMDVwUG81SXBaWFdMZXN6TG1kWVRqUkNSb2Q0NWNBYUNET29LbHZPdkQxc2hCdTctT29iMEJkWWNCU0xLeFN5dndMS3lTZm5YcV8zMWJ6YmJsQnFRVFBYaXRwMnVWNGZpNkRvN1k?oc=5",
+   "published": "2026-12-19T10:30",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "33e53ab52d28",
    "title": "週間ランキング【業種別 騰落率】 (12月18日)(株探ニュース)",
    "source": "Yahoo!ファイナンス",
@@ -996,6 +1014,15 @@
    "title": "iシェアーズ 日本株 通信サービス トップ 10 ETF （MSCI）[4831I26C]（運用会社 : ブラックロック）",
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GQk56dTl1VVNVOEFwXzR3TndOWUF5THh4UEVRRXg1d3Y1bVI5aGZlYkJ2NmdJZTJWMXFVNUVILWsxOU52VUdWMU5KTUpocWU4UTYzbnNVS0ZxWVBWR3oyak9uWkZCck5wYUpZ?oc=5",
+   "published": "2026-12-18T17:00",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "20eaf14d9003",
+   "title": "iシェアーズ 日本株 通信サービス トップ 10 ETF （MSCI）[4831I26C]（運用会社 : ブラックロック）",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByNFBuRzd1eFhEUjRYSEhTQ2VCcEJfU3FqdGd6Qm1hLVNQV0x4NEFGUjltenZYM29Fb29DSU1UbG1JcGQ5ajNsRlRpbkQyeWFqb2NFWHZvTEx2NlVQV2lpbjczdUMxOUxB?oc=5",
    "published": "2026-12-18T17:00",
    "kind": "sector",
    "q": "情報・通信業 市況"

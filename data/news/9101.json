@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:52",
+ "updated": "2026-12-24T02:37",
  "items": [
   {
    "id": "4a706c2354d5",
@@ -7,6 +7,24 @@
    "source": "ヨコハマ経済新聞",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jbFhoOGp2MGVUQlNIZWI1RVJRV1M3bGN1cldVb1h6WVFJTTJnamtVcEhKRXZEdzhBOGhMZDhBRURVTVlJcHllZ18wWjVWUnEz?oc=5",
    "published": "2026-12-23T21:47",
+   "kind": "sector",
+   "q": "\"日本郵船\""
+  },
+  {
+   "id": "9cc0f4e70382",
+   "title": "再起戦に向け練習公開 ボクシング",
+   "source": "ヨコハマ経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LbnJlc2VBOWowTmpSSFNxVlQ0UUJSdFhVc2tUSXhYNFA4a2d0eXFSSW4wckpOV1BkSVFZdHh2VFAzUUhUcGZWY0d4Si11ZTI3?oc=5",
+   "published": "2026-12-23T20:46",
+   "kind": "sector",
+   "q": "\"日本郵船\""
+  },
+  {
+   "id": "20456c987ce0",
+   "title": "衆院定数３１減法が成立",
+   "source": "ヨコハマ経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pM090ZHJuV2p6U2hPQlZMbEdvazVCYlhJZGlkQWNVVVgxZTZvN3BITkZ5Q2QyaGdhMFVoTy0tWXlVclFtTW04Y2NZMGlCNFZ1?oc=5",
+   "published": "2026-12-23T20:46",
    "kind": "sector",
    "q": "\"日本郵船\""
   },
@@ -20,10 +38,28 @@
    "q": "\"日本郵船\""
   },
   {
+   "id": "809261f644e8",
+   "title": "日本郵船歴史博物館が改称し来年7月再開館 海岸通の新築ビル2階に",
+   "source": "ヨコハマ経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IX1d5LWtrdnF6VHladEhycG1GT0FOMWdhUVBmdk5IeUxtbHY0YmM5bE9CeFFmMDZjWTRhUUlsbG5RaFZaS1MwZG5QTzVkMGQw?oc=5",
+   "published": "2026-12-23T19:41",
+   "kind": "company",
+   "q": "\"日本郵船\""
+  },
+  {
    "id": "c726183d6cae",
    "title": "日本郵船歴史博物館が改称し来年7月再開館 海岸通の新築ビル2階に（みんなの経済新聞ネットワーク）",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GUlloOE9mSE1XWTdLNkZMOE1mMzdCRjlfUVdTNFZZWUx2ZENLS3Nka2JXdllhWk9BaVlTYmNGd2daeHpNLWZtak0tcjBTMkhIdXFfRVBYTVlSUnNILWZLNDRlNkhaRkxMN05XTFIzODhMbDNsYnVUNDRteWY0ZTQ?oc=5",
+   "published": "2026-12-23T19:37",
+   "kind": "company",
+   "q": "\"日本郵船\""
+  },
+  {
+   "id": "2a32bf08fc30",
+   "title": "日本郵船歴史博物館が改称し来年7月再開館 海岸通の新築ビル2階に (みんなの経済新聞ネットワーク)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0VjVmgwbkdNQ29yR2lYMmZ2MXFqbWx2enVhZ3AyeGszVDBmVm5ZRXN0UVItUWNQakRsUUdWRmlBTUk3c05kQkV6QUU0emx5VEFXLWJnMm5VV0lPUVRhRUdreHRzVmdmTGRLWnJmc2wtVjA2S3d4SlhIU28xczVvLXNrOFJzMF92alp3c1BB?oc=5",
    "published": "2026-12-23T19:37",
    "kind": "company",
    "q": "\"日本郵船\""

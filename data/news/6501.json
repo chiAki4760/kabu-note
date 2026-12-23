@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-23T23:52",
+ "updated": "2026-12-24T02:37",
  "items": [
+  {
+   "id": "ea1bc03545c3",
+   "title": "京都大学と日立、AIで水素製造・非鉛系太陽電池の材料開発",
+   "source": "ライブドアニュース",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTRDRjZHNLSTlZeVBOaFZNeDdFZDliZ1hUb2dCSFJDZDFnbmJCZ1ZvZXVTMzdnbmppQ0FMRzdvQV9MaE55cDVvR1hRbWplWVBtZWFvRjZjWVNiOEZHMnVv?oc=5",
+   "published": "2026-12-23T20:41",
+   "kind": "sector",
+   "q": "\"日立製作所\""
+  },
   {
    "id": "d3b1a8c86556",
    "title": "第6回 CRAに対応したい！：PSIRTソリューション：セキュリティ：デジタル：日立",
@@ -69,6 +78,15 @@
    "title": "日立製作所－続落 京大とAIで材料研究から実用化までを加速する共同プロジェクトを開始",
    "source": "TradingView",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5peF9QTHdISVdyLXlnRWM0amxNX1I1RHhyTHJudTF0MHhxbGNnVk42QnN0bUZDTldOSzd6U1o4d3JjM3F0UmlGRTQ2OWxEbVZiemw2SXl1SVBuUEM3d3hmS1c0eWg5UzBldnV2c0FsZlQ?oc=5",
+   "published": "2026-12-23T14:57",
+   "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "f8ad57025cdd",
+   "title": "日立製作所－続落 京大とAIで材料研究から実用化までを加速する共同プロジェクトを開始",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WZnNKeU94cnJVaFRjbmYyVTQ0ZlhCeEZyUV9Lc0dMZm9NREE4TVJ5QkE0RTNndkxhX21sQkhveVlhazV3MVdCV2d4emYweXI4ejNsdTl2SjlZbkY5WF9jbFZYLW54aEdPekJRZFJQZw?oc=5",
    "published": "2026-12-23T14:57",
    "kind": "company",
    "q": "\"日立製作所\""
@@ -666,6 +684,15 @@
    "published": "2026-12-18T16:09",
    "kind": "sector",
    "q": "電機機器 市況"
+  },
+  {
+   "id": "2a83f5a55e31",
+   "title": "日立、「日経クロステック ITエンジニアが成長できる企業調査 2026-2027」総合部門で2位を獲得",
+   "source": "時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNeE1qT0FVNWN5d3dlanhEM19YRE9RSl9jeVJtTUU0X3J3c0psOXQ5SW1fY0hoVjVGTUsyZDFLS1FLdUtLWlRTTzJxU09LbnpDcUVacTYtbXVqREgtSXppbXJCSS0tdC0wRUN3?oc=5",
+   "published": "2026-12-18T15:16",
+   "kind": "sector",
+   "q": "\"日立製作所\""
   },
   {
    "id": "0a1a82c11937",
@@ -1586,6 +1613,15 @@
    "q": "\"日立製作所\""
   },
   {
+   "id": "d28a76f21466",
+   "title": "植毛：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcVl3bG9abVczcXdXb2xaOUlfVTdWRldoM3RES0ZqYmllQmFrZUpRS3ZHMy1yT2xmdTRwbmw5R0o5NGxkekVWUU5NcVRxV1VFc3Q5Q2ZZTkhYR1VjOW95NXBZeTZ2R255bVV4dG5qQm9Oc1IyakhyT2NmR2dKa1lROXcyYjZ5MmxKMEZrRXJ1M3Y1UHNFUTk0Tk5XOHVpUUVTYTdiREVVNzBId1VNNEtlWWNxeVhJRm1hNHBDTV9GeldMQ2dCTmc?oc=5",
+   "published": "2026-12-16T11:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
    "id": "4f8966d164a9",
    "title": "マーケットリサーチセンター、低速フォトカプラの世界需要を予測",
    "source": "とれまがニュース",
@@ -1887,6 +1923,15 @@
    "title": "行政AIプラットフォーム：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
    "source": "アットプレス",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdG1TWjNIY3ZYMll6VWIxT19Ba2RDLVRRZGpUck96bksyejNqVDAycl9jTTlPaV9mdTYzOXpneU5UMUhwVjQwc3lTWDhmbzVFLXhidFhFMlk5dzUyNzJPUE1wRWc3YmtWOTNJb3J6VHF4QzdYMkZ4ZmZBbUtUWlJLSHRYUVR0Nk5YRkZ1VmNJZHFTZWtlQlB0QXRWU0xuOGxydWxkYnk0bTd1RkNNc1FaZ1BnLXU5QQ?oc=5",
+   "published": "2026-12-15T12:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "4abf9e7185bf",
+   "title": "ひよこ豆タンパク質：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFktY2VaaU5QUlNUdTJ6b04xQTQ0OUtYM2Jya3Q4aXltSkdCa1o1QUdxd2E5M3k5WUNINWlSV245NUJQRmRvWDhBWno0Vzh6RXRyMXhiZlpkS1VhMVBPMC1ibkNqcDFyN2tKcGJ0My02eUwxeFhHcnN4bGRiTjIyaWozRDZNaFZrRzl2MTdJWlpPWjFvNGJYZTlNSDJ0bEdDWUpOQlQ3d192ZUJkM1JvVzBoNkZSUQ?oc=5",
    "published": "2026-12-15T12:00",
    "kind": "sector",
    "q": "電機機器 市況"
@@ -2364,6 +2409,15 @@
    "title": "パワー半導体市場、2035年に2,658億米ドルへ拡大 EV・AIデータセンター・次世代電力インフラが変える半導体産業の成長戦略",
    "source": "アットプレス",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ0x6NHVtdFc0QVJzM3A2NEhNUnRvS1NtaGJJVjFhSk9Vd01iRnk1cU9HQXEwU0tPRU91dVozUzQzTVhBNi1uWVpSUlI3S28?oc=5",
+   "published": "2026-12-11T17:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "fc055e384f42",
+   "title": "アジア太平洋の検査サービス：市場シェア分析、業界動向と統計、成長予測（2027年～2032年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkRLWm80d2lyb0JtSEtMbHA3bzBqWVk2b3RtcTBqdW0xUTdVbGJla05aM2VydlRWUmI2dVR4ZTc3N1ZiNm1xTkM3QlRFWDhOMFRLVlk2TFRoSXVqVEZ0dDZmb0hkOWFBMTNpdUZNQnptaTd2ZGFnVUhuMFdtdWtVQ0REU3ZjTElwZW5JYWZ0dVV0M3o0OUpoMHRZbVJpdlNMRjNfWFRYbFNDdUVXM0wxOWFrMFFkdw?oc=5",
    "published": "2026-12-11T17:00",
    "kind": "sector",
    "q": "電機機器 市況"
