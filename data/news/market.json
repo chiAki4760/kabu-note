@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:49",
+ "updated": "2026-12-25T02:27",
  "items": [
   {
    "id": "50b30237f9ad",
@@ -38,10 +38,28 @@
    "q": "日銀 金利 円相場"
   },
   {
+   "id": "fb8e74534a2e",
+   "title": "東証14時 日経平均は小動き クリスマス休暇前で参加者少なく",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pbnNSc2drQ1FfbHFlUTg3RE5jNXRxZlVad2NiME94SEhvVHVzNzkxWnJLVW9ESEhxVlBhRG5FaE1fYVR1TTJBcTI3M2J3Y1lFRGc3bkRrZmlKY25LRkpSMXhaaVA1MnB5cV8zNQ?oc=5",
+   "published": "2026-12-24T14:14",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "0ff3fc40de46",
    "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅拡大",
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vaUE0VjgyZTFHS000bmlQTFZDRnF4aGNOc1hwT0xUVEhDdnV5WkNtTFZmbUlWY2tYN0k1S0NzVDBtcUpHVjlYNDdEVUNnSW5NYTl5WVJtVjNlbVUtOEVHaHl3?oc=5",
+   "published": "2026-12-24T12:31",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "573817aba338",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅拡大",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84SWF5TnVBazBDdGpwb0JTbXZtVjhnaGpMd2t0bW1ZSWU1YXVtT2hlSlVwRmJSVF9pVDRMN1hDZ29CWjBLTzdqMTg2Umk3Y2hzaVpvVjlrODRPUVU0SW5xRA?oc=5",
    "published": "2026-12-24T12:31",
    "kind": "market",
    "q": "日経平均 東京株式市場"
