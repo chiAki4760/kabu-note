@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:45",
+ "updated": "2026-12-26T02:24",
  "items": [
   {
    "id": "ec463e1f369b",
@@ -33,6 +33,15 @@
    "title": "日産自動車、２社へ資本支援要請 トヨタは慎重、ホンダ前向き | 全国のニュース",
    "source": "福井新聞社",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kNnlTa3cxWU9ocm5sYWdMbTdWd3lOdWZQc1hUdE9kci03Y0dVNUNSWGt0Z1I4N2lnZGdXOVNjQmMzS25KMTFTNGRMTDFmc3VzX3lFbzE0QTM1eTUxMnc?oc=5",
+   "published": "2026-12-25T18:19",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "1e4de1e72001",
+   "title": "日産自動車、２社へ出資を要請 ホンダ数％検討、トヨタは慎重",
+   "source": "新潟日報",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zYVpEWnNpZlh1cFpWV1pLOU5vTlB2M1RPNjZzMmhIQW9LYXRHSmJIcjkxWGdOeVozelB4aGlnUkZfd0hmOFNSMkdHSlBBMC02Q2hvQnVrT0VrNjU4SGc?oc=5",
    "published": "2026-12-25T18:19",
    "kind": "company",
    "q": "\"トヨタ自動車\""
@@ -115,6 +124,15 @@
    "source": "NHKニュース",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9meE84dDRJX3BKWkJITFE2WEtwdTNFV0JSZGNXOWx5WlJiSjlXc09BWEhKUGhLT2hiUjZBSEk3ZVliVGNRNVZhT3dNVlFwOFRSWHdONXRETUFGNGdmXzhR?oc=5",
    "published": "2026-12-25T06:19",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "7ddfc3473752",
+   "title": "大容量電池搭載…トヨタが投入、3列シートのレクサスSUVの性能",
+   "source": "ニュースイッチ by 日刊工業新聞社",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBRZ2YzckJ5LW5kdmhJcUlCYjJfWkppUUwxZV9QNlN5UHNScEI5dUdlOVlueWJBRGlheGttY05BYzJnUQ?oc=5",
+   "published": "2026-12-25T06:00",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -214,6 +232,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yZ0ptR0hfWUd1emwxSU1fbnFkODZmdUNXSjJPazF2Uk1SRl9XbklSd3pKWTYzelB1bkd6OUI4VEUwZkRoUGwwM3dNMzB4NGMzYnFjRk9aaFhmVUx0MTBYU3MwWlBVaDcwUWExaGY4OE1pVkJRdHU3bzN6WWxvWWc?oc=5",
    "published": "2026-12-24T19:24",
+   "kind": "company",
+   "q": "\"トヨタ自動車\""
+  },
+  {
+   "id": "31acc850a067",
+   "title": "なぜ？トヨタが日産に“提携打診” ホンダの動向は",
+   "source": "テレ朝NEWS",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uQzJBNVdHV2QydXp4dkk1Mm9OZUcwUVhGQXh1ZFBxa0xyMmd4MjJzVFVZdVgwdWN0NXhka1BPZGdjS0Ewemg3SHpFRklHOU8wY3RyT0JTUHNueHAwUzBWU1dicU9iU3hZa1lFVHFJSUpPZw?oc=5",
+   "published": "2026-12-24T19:21",
    "kind": "company",
    "q": "\"トヨタ自動車\""
   },
@@ -1429,6 +1456,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdEdBXy03cFB6Y1ZfRG5pcjBfLVVhS2Y0cWdPOTR2Q0h2UXNyYTFmcDdkaVpNNUNDTE93eDdvT2Vyc1l5YjMwa1VuNlNSYXdPQ0JNYkp3V3R6YW9WV1FsQlJPVGJxWExCOXd5ODVMZVpmOVFYaWdyMXRQd3NjZXlvclZxYw?oc=5",
    "published": "2026-12-22T22:07",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "cf690f4d459e",
+   "title": "週間株価高低-前週の動き :株式 :マーケット :日経電子版",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3FLc1dCdXV2alo0U0tjREl0Z0xpajVBR2NlY1RhcDgwSDBEUXhTUFZNdnhNRXZJU0ZaWGotNnlLaGxsQ1pSeGpPeVhKdjVqZVRrcjZSWEY2NDNnajU3ck1aaUY4NlhQdWwxWTItcG5BM2owWHhYc0U2QWdEaXQxcS1wT1NDUQ?oc=5",
+   "published": "2026-12-22T21:34",
    "kind": "sector",
    "q": "輸送用機器 市況"
   },
@@ -2905,6 +2941,15 @@
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTeHNHNzZBSVZnYncwX0hQZWN0VXRKd2R4QTlBNVN0dHFfYmUyX2pLSV9FS1FjT1ZFZVZFZ1R4eVZhVS1FVFB6ODhLWm1fREhXZ2NSWV9WamdWWnZibmhESg?oc=5",
    "published": "2026-12-16T16:25",
+   "kind": "sector",
+   "q": "輸送用機器 市況"
+  },
+  {
+   "id": "243f755b4c56",
+   "title": "ドローン物流・輸送：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+   "source": "アットプレス",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHRXU09Xd0tSS1BXXzJpVVYxUkdkNE1pNFI5V1VhNU9kN1pZY1NnZncza0RnalBhdzZqUnl4VG93dzJ1anhIbDc5aFFsR2RMdW5ubFVaUFdIaVAzVmdpeGJuSS13N0NwbG9SdUFoNDJGMjlvVFdaVVd6TWVjbGhxeDlmaE1LVVNZSV9PY1dLZVBOdkxDYnotN2dzSVVIX2ttclB0TTVyX3piLUZvMkd6MHhfeDh3Zw?oc=5",
+   "published": "2026-12-16T16:08",
    "kind": "sector",
    "q": "輸送用機器 市況"
   },

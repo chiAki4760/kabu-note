@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:45",
+ "updated": "2026-12-26T02:24",
  "items": [
   {
    "id": "29950bc60073",
@@ -44,6 +44,15 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83YlV5RDhXWEY5c2UyZjhIOXBzRVpwS1c3Y205TzgyYm5Sc2Y3MWdqVmRZcHhfUTRUQ1hWV1A1aF96WXJ0TDlfemNYLVE3SGRQcVhYRA?oc=5",
    "published": "2026-12-25T18:56",
    "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "7571adb59ac9",
+   "title": "NTTら3社、ドローン搭載のミリ波レーダーで風車ブレードの無停止点検に向けた基礎技術を実証",
+   "source": "ドローンジャーナル",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uSlcwYnU4SUhmcl9ESnl5amE4ZG1DcWRXQktKOGdtUEtaNmVkSUtZNFNTd2V2SEhZcWJFOVlmQW8tTVY1SUxEbHRTUEhCOGlub25KOXhvVUZ2cGgyd19VNkUzTFNjRll1eFE?oc=5",
+   "published": "2026-12-25T18:47",
+   "kind": "company",
    "q": "\"NTT\""
   },
   {
@@ -133,6 +142,15 @@
    "source": "EnterpriseZine",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFeEdiN2dIWFNSQ1RIc1EwS0dzQTRlRmtmTDdpUE9rd2VsM1Exb3NGNHZwRGgzckMzeF9sMGRiZEZOWDJ0dUJfdEsyQmk0Ry1aS19BeF9R?oc=5",
    "published": "2026-12-25T11:35",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "3648d81361a6",
+   "title": "スピード感を大切に、脳転移の不安に寄り添う――NTT東日本関東病院 ガンマナイフセンターの取り組み",
+   "source": "がん情報サイト「オンコロ」",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BOVB6Z2tFYkp4ZHNXRm1KZklqbHltdzZGeDdWcjdQUmlub3h2TXdHZmNGeWtOamJXN0dsX2c1REx1dGVhNjB6MXNwcWxGRktSOFE?oc=5",
+   "published": "2026-12-25T11:03",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -281,6 +299,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "218ddfab3380",
+   "title": "総務省 NTTドコモに行政指導 11月の5G通信障害3件",
+   "source": "TBS NEWS DIG",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjlOT2ROWlFGRzJQRE84aWNCRDVWSjlkUmNwTGdFR2pBNXFCNlg0WDA3anBETjVTZUhGSWRlMW9Bb08taUd6OWMtbXZFaHdBT0E0dnVkYVZWM0RVa1BjaWFpNUVfS3ZzVFZvdkdYdEdJODlCYnhOeDk3eUF5TXpZVUxDSllfQU8zR0t3RA?oc=5",
+   "published": "2026-12-24T17:50",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "61061bfefa44",
    "title": "総務省、NTTドコモを厳重注意 3度の通信障害 「緊急通報に影響なし」の誤案内も問題視",
    "source": "CNET Japan",
@@ -423,6 +450,15 @@
    "published": "2026-12-24T02:29",
    "kind": "company",
    "q": "\"NTT\""
+  },
+  {
+   "id": "58d63bf5ef36",
+   "title": "マーケット",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUlRMSnFWQ2hVekw0WFBjWTQ4WFJmX0I1RjFDMVYwVXJHY21STnpidExhX3lSa3dLYlZXV1VYd3o5dEhTak1NQTg5VVhNcWxaZ2FISHZiX19iTmstbF9Sdnp5Z3pFUUV1NzB0OHZaSEdubjBXRHZmUFFRb2lFVnoyTmtCUHhmN3hHQS1YWXJ3bUlVV2VMb0ZneGhNMTczbWd4WmJUcXpHX1hHRG9GQTRzNkIzSlYzZVdYc0hnM0ZZbS1yZzRHbjFBcXBXZWFyLW1uV2FHWF9n?oc=5",
+   "published": "2026-12-23T20:23",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "3ed8567aee36",
@@ -664,6 +700,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84QzFNSXV0ME1NZTlTZlgxRmVzejZIN1RvZmtXeThoV3E4VW42X25uSjRWVmpTUWp3SmplZE02bE9ZUzNpeUdHc1VlSm43SUhfTlhvX0phUEtFR2J4YXpmeTJVNGgtcXAtUmVYUzAyV1Y4dHFQdjFrczN5SWFwYW8?oc=5",
    "published": "2026-12-22T15:51",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "e27f4e8555c6",
+   "title": "NTT東日本福島グループ 社員から集めた食料品を福島県社会福祉協議会に寄贈（福島テレビ）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56S2o2UDNLZ3ZaOG1rMm1scjdGQkxVajlpakhuMkpOdWxMYzBLdk9ERnNWVmNlX3gydk5VRTJRZlh6Z1MxUmpEaGVuRk9fWU5mWUVFZXhMV29mdW8yaDVoTmtyMEZjVTJqOEp5SmFqdDItVlE3NFJlVWFlamM1bms?oc=5",
+   "published": "2026-12-22T15:46",
    "kind": "company",
    "q": "\"NTT\""
   },
@@ -965,6 +1010,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "0641ce2b8c2e",
+   "title": "日経平均21日大引け＝3日続伸、956円高の6万1438円",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jbWlOcWpaTzJVMlkxX2EzVVo0Q2ljdU42MUNTN2ozQktnbHBXUWVUYXpyU2ZfQVZyYWd5aXBhQ1FFczR5S19xdTY1Xy1SVHRPNzZzMWlWTXFmbk4yaWRsNA?oc=5",
+   "published": "2026-12-21T15:32",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
    "id": "4bbf93169099",
    "title": "ヤクルトレビンズ戸田 vs 日野レッドドルフィンズ（NTTジャパンラグビー リーグワン 2026-27 ディビジョン3：2026年12月20日）",
    "source": "league-one.jp",
@@ -1150,6 +1204,15 @@
    "source": "ダイヤモンド・オンライン",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1iLWhwQW0xZnNuQjdRMUVxVzB1QTdCX2J6SFBrQlJkV3RJOWtpRDU0TTkxcUxNdmtqSE1UU0QzeFZHaHh5RzJFU2F4bGc?oc=5",
    "published": "2026-12-21T05:35",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "5d4b0a97259b",
+   "title": "映像配信「Lemino」の主導権をWOWOWに託すNTTドコモ、その真意と勝算（2ページ目）",
+   "source": "日経クロステック Active",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OSFRxTEs4ajNIRXlZS0FCZVJVTmdsNFAxOEZxQjZ2QzREWVVwVGEtaXlKOE9EbnNud0Y3R2xPWllwNHpjTlhjMTlrM0xrY0h3LVdXa25jTGw4cDBxb282YU1tX2txclA0RGhBMzdfcw?oc=5",
+   "published": "2026-12-21T05:00",
    "kind": "company",
    "q": "\"NTT\""
   },
