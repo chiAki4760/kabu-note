@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:45",
+ "updated": "2026-12-29T06:11",
  "items": [
   {
    "id": "5c4467f843be",
@@ -162,6 +162,15 @@
    "published": "2026-12-28T07:00",
    "kind": "sector",
    "q": "銀行業 市況"
+  },
+  {
+   "id": "cadfc0719edb",
+   "title": "三菱ＵＦＪ、時価総額４２兆円超 キオクシアとトヨタ抜き首位浮上",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlNmRLSUp2V3BOMnlGVWpfeU1ZOUpmUFJYU29hV191VnRPeTNDdGNWaDBpVVJrYWw4cV9EdmVnWmpPaDZHcVlQTWpHR1c3eGV4Nl9JR0c3VXhTMi1P?oc=5",
+   "published": "2026-12-28T06:23",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
   },
   {
    "id": "67b7605fc020",

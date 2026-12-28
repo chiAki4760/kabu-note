@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:45",
+ "updated": "2026-12-29T06:11",
  "items": [
   {
    "id": "f710fe5c78f4",
@@ -15,6 +15,15 @@
    "title": "【為替相場】2026年を振り返る！ドル高・円健闘の裏側と2027年のドル円相場を左右する「実質金利」の行方",
    "source": "ｄメニューニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ib055QkZFRnlxNmNMOGJUenliX3c2NmlpcThoZGRLS2thWm9HLW16SVhPZm94d1FyRWFVbEtpa3l3MXJfSWwtWjJQbm1OZTdBUlhuNjI5OFhBdzctbjNRODlIOHhxRk51Vm5nZmdVeXU4NkZwQzZabElmc3NaYnPSAX9BVV95cUxOSG9OeUJGRUZ5cTZjTDhiVHp5Yl93NjZpaXE4aGRkS0trYVpvRy1teklYT2ZveHdRckVhVWxLaWt5dzFyX0lsLVoyUG5tTmU3QVJYbjYyOThYQXc3LW4zUTg5SDh4cUZOdVZuZ2ZnVXl1ODZGcEM2WmxJZnNzWmJz?oc=5",
+   "published": "2026-12-28T18:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "27c0691ffcd4",
+   "title": "【為替相場】2026年を振り返る！ドル高・円健闘の裏側と2027年のドル円相場を左右する「実質金利」の行方",
+   "source": "Finasee",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVeDRCUEdQRmZuMndWZUNfR1JfUXYtQkowd0RzQXlDcUl6Qkc5R3ZCRzVaNFlfS1VISGJjTEtPbDhLMUpQai05RmVyaXdEaE9sRkNV?oc=5",
    "published": "2026-12-28T18:00",
    "kind": "market",
    "q": "日銀 金利 円相場"
@@ -79,6 +88,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRnM5QnhTYVNRak8yVF9ockZQWkxBZVR4OTVtbWdBVXNxV1FuM0xDQ1h0VnNQeS10VEVURGxadVlRZHBYQmxKVHI3YW1KUzZZUm4zNnowZFFqaW9QbGhoMzV6MDl1MURDUFhCZw?oc=5",
    "published": "2026-12-28T14:11",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "d7b81aaaf8be",
+   "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比でもみ合い圏推移",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Qmk1UGc5d21SS2FLRXFTQk55LWdKUEVMR3NvQlVUcUxTRW0xU2xUNXY1MXNUd0trSUtJb0t0SXV5aFFWMkcxSVRUWkJudkE5Qk9obEtPdWJBTlNocWFqXw?oc=5",
+   "published": "2026-12-28T12:32",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
@@ -450,6 +468,24 @@
    "published": "2026-12-24T10:19",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "52bf046b649d",
+   "title": "東証寄り付き 日経平均は反発 一時800円高 米中の貿易休戦合意で",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaVFYODd2bHZ4VWU5aGhpTDF2WEhRaVdWZXV6VmM3SjVJWWlwVGo0eHJRRExUV2NQM0dVdE1ocTlqcDZCSnc3RDczVEpvU2lZOFB2MUlGVU84SnR2aU9JVXZIT0dDRy1YdU1JWA?oc=5",
+   "published": "2026-12-24T09:33",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "948d800f1caa",
+   "title": "ドル/円年末大予想 クリスマス休暇の薄商いと介入警戒 2026年末の着地点は？ 2026年12月24日",
+   "source": "外為どっとコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EYzFFYmhCVUN0RGE2LVBVTUc4SUhwMGNBdHEwMVBuM2w2cjJPb1FXS29DLXhTeDhHVXRHZWJjZ0lPanl5Z2JXckk5a1Y0TERIVE1OWlBFYzBSV1RnbVhuX2Zjcw?oc=5",
+   "published": "2026-12-24T09:31",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "512a520da6d7",

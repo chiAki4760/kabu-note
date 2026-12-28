@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:45",
+ "updated": "2026-12-29T06:11",
  "items": [
   {
    "id": "d0a6d77ed4d7",
@@ -18,6 +18,15 @@
    "published": "2026-12-28T19:27",
    "kind": "company",
    "q": "\"NTT\""
+  },
+  {
+   "id": "2e091b18f8e0",
+   "title": "【↓】日経平均 大引け｜ 続落、半導体関連の一角が売られ6万円割れ (12月28日)",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oeEM2bDNKTWdPdEtTYjExN0V4aXBGSElWZG02SW1zaEZ3cS1KMmlDYUJQNW84MldRMWE3d0czeFZ4ZE5lMUQwUHEwekN4UC0wUVZsQ1NrTU1QWWZpLWkySg?oc=5",
+   "published": "2026-12-28T18:09",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "4be410608596",
@@ -483,6 +492,15 @@
    "title": "NTTドコモビジネスとコードタクト、大阪市立学校園の学習系システムを全面更改 約17万人が利用へ",
    "source": "EnterpriseZine",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtWGh6dExHeEVhcXJPaEpCRkY2TE5Yb2dHUkQyYXN1QmFWYjI1Q0JVYWNMemlyc2lZRGFOU1gxU3c4c1BrdnFIMExHVUFVc3dWVEg2cF9LaTRuUQ?oc=5",
+   "published": "2026-12-25T14:52",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "fe8fedc729b7",
+   "title": "NTTドコモビジネスとコードタクト、大阪市立学校園の学習系システムを全面更改 約17万人が利用へ",
+   "source": "EnterpriseZine",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GRlZFVDFWTEFmbC1jdzNGODhuOHBmbV90SVR3V3JOcVNaZ2Ffc19yQWhraWZOa0FhQi1SNV9lMnk5UzduaHFoOXUyZlFERmlEdVN4UndB?oc=5",
    "published": "2026-12-25T14:52",
    "kind": "company",
    "q": "\"NTT\""
