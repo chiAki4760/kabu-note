@@ -1,12 +1,354 @@
 {
- "updated": "2026-12-26T02:24",
+ "updated": "2026-12-29T02:45",
  "items": [
+  {
+   "id": "d0a6d77ed4d7",
+   "title": "NTTリーグワン2026-27 D1 第3節レポート（栃木H 31-28 横浜E）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhamJUby1md3Q0ejdiY1FwU2FFd0o0RXY4ZWRkNzZNbjA4a0ZTZkhLbHo0TVZuUkhfMTR5ek5HTDlRYVZBVTJZODVReDVlTDlZMmZZ?oc=5",
+   "published": "2026-12-28T19:46",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "56a93bd6778c",
+   "title": "NTTリーグワン2026-27 D1 第3節レポート（東京SG 13-24 神戸S）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYWjJBTjhjUzh2bUxSYVdfdEM2Q1BJMGE1MUxEMXdxcUk1SG1XVFBCNGRpQTludWcxUHNiUXQtZFNKWW4zeUE?oc=5",
+   "published": "2026-12-28T19:27",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4be410608596",
+   "title": "NTTリーグワン2026-27 D1 第3節レポート（静岡BR 31-39 BR東京）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVQjJhUWxCcEtjdG8tcTJ6VFJ3Wi02YTFaN3Rrb1ZneXMwZE9SdDBMdmxYVGRlSFdmUVRZTm83UUtSdTFDcWl2MlgtMm9zcGZEQnVv?oc=5",
+   "published": "2026-12-28T16:53",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "77a8a84c27d8",
+   "title": "NTTリーグワン2026-27 D1 第3節レポート（相模原DB 15-20 B武蔵）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9la0xiWGVnakl5d0NWTzRTMHFxUkMtMmdzOUVKMFRiMWJ6SVF6TmhfLWppVzMxUHllaTdKa0ZseUZGWmp1R1E?oc=5",
+   "published": "2026-12-28T16:52",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "83c746abba46",
+   "title": "東証業種別ランキング：海運業が上昇率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGd0RlVTSnpKbmYxM2ZFSzFNUmVRZU51bEtMa2ZHUUJxcVpHTWNnOVJfc0gtWnRpUFNDTFJKamxQNDNnd1dMUWUwMl9sMFhGMlIxRV9mY1JJS3NrSUZnd3ZvYmFPUEt1aVBvSmIzNUxJdWZBT1M3OFZRWnl2YzZLODhuUy1fR0k?oc=5",
+   "published": "2026-12-28T15:41",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "8c6eaccfb773",
+   "title": "〔東京株式〕6万円割れ＝引き続き薄商い（28日）☆差替(時事通信)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWjFPSjR2dlVYcU5WbDgxcGJrWmhsSGlQREtVY2NZemtiZUFyN0p3WldGX2FaT0RyRGxNbXNJbWNNY2E5a1pSaGkwMzczZTZlRVdnLTdpZ3ZkWWNGQ0R5X0FfU3ZEZ2t1MmhIOEhyOXlOcVhQZHpqOEYxT2EyODM5U283YlprMDg?oc=5",
+   "published": "2026-12-28T15:39",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "5d0929c96cde",
+   "title": "医療機器向けリモート保守基盤に、NTTドコモビジネスがIoT向けNaaSを提供：医療技術ニュース",
+   "source": "MONOist",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yUVFoUmUxV1Z3anNlQ3ZlOGlfYWRzYjUxMHpCRF9zQ3ExampyaEdfRFkzaTdRamJVQk9WSnBKWVdpcFFJR1E0VXhrVHhfYVE5MHJJc2JSel9fR1h4TmJseGsySHlJcVZGVmMzNzZNbw?oc=5",
+   "published": "2026-12-28T15:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4b61d4f08320",
+   "title": "日経平均は339円安、積極的な売買は見送り(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOWxNWFRKTmhPQXo3VnQzT25GYlRVRC1KZklQNDhUVjNZeGpQMG1RZGJ6eWNSWlZlLTVxTjh5QkdpdEc0Tkc1bE9xcUJ5ZzI4cGdUUkVuSTN2ajRsM3cwS2hFTVVYeHU2Y2xWSXloakVOOVk3eHNRS3VrSFJZbVFrR01RejRNOGs?oc=5",
+   "published": "2026-12-28T14:53",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "c890dfe7a418",
+   "title": "日経平均は202円安、6万円はさみ方向感定まらない動き(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeS1MVXUyM1hwOFhKUXJxbXFVNWZ5RXdwbXRpMFU3ZzVhRjExTlVTeXZ4eXZOcnUwdE45RmJKalVyc1Iyb3A4TFVkZVk5TkdBRmhTaFVzbzlYWVV0OHdhRlIyQklSOFN2dU1lQkNDNlVXMFlqcnY1UmtrNjhpd051Q0N0elFzM28?oc=5",
+   "published": "2026-12-28T13:54",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "3b1c80033f8d",
+   "title": "新規上場企業・詳細データ",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JNThXWDRla0ltS3BpQUZrX3h3RHJpMm5UbHNsdnd4clliSEJkd0pHV0NVR1BoTDB0eFM0R09OMEZrNGxqSGxPQUIzamItMVo5MHptalhCNEZtd244ZnB2SmxrSUdaQTJuY3hzZWk3eWhLV3lla2N1XzE4YXZSZw?oc=5",
+   "published": "2026-12-28T13:14",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "768962338ead",
+   "title": "NTTリーグワン2026-27 第4節 グッズ会場受取サービスの受付開始のお知らせ",
+   "source": "コベルコ神戸スティーラーズ",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iZGVrU1VHdFZUZlRhR2dyTW9lYXNnOXpFclNhaXRQaHFYMGRiZnYwTkJNbE9MMnFZYVoybkpsRHB0d2haTzRpVjMzbmtzLUVJMVdjaDR1QQ?oc=5",
+   "published": "2026-12-28T12:03",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "8d8874a9c5f0",
+   "title": "【試合レポート】12月27日(日) NTTリーグワン2026-27 第3節東京サントリーサンゴリアス戦",
+   "source": "コベルコ神戸スティーラーズ",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yc281VTAyZ1c2SVlVQ1llR2NtNkNwSl9sRWFacTlpN2tBcUdxV0o4YkNrRlgyZGlVS2Y2bmVsNS00MDhYZEdWLWRCSXVEWXo0eW5jaUVpYXJfeGtPcHc?oc=5",
+   "published": "2026-12-28T11:02",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4b780593dfda",
+   "title": "寄前【板状況】＜業種＞動向 【上昇トップ】繊維製品 【下落トップ】情報・通信業 [08:52](株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejRtZHdDc3RkWV9kNDZWUVJzN2VSNTlHLTQ0bHNfRDk3eFZsWU1LMklpM1RvNzVMcjB4b0pYUFpQeExGRXg1YTRaSlpqbFRTcFdKR192LTFuSXYxVHlTZ2pjUjNJZlNPb29WdE5YcFNhcEhtSUVzUE0tVXZ5UmxVdG5VNXhjMDA?oc=5",
+   "published": "2026-12-28T09:07",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "b833c7f9b375",
+   "title": "NTTドコモが不正アクセス対応で混乱",
+   "source": "日経クロステック",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IRjlqZjE1eXNlaGlZaXItekZVNEI0cWJSZGdtd3RFdmd6M3lzVTZrbWxRaS04eFB0WEJxYTdEcDhGZjdCdS0xWkxVRGhtOFBIUGQxOHRGeV9DQXQtTDd1dTFvM1ktUVBlZ0ZmUDRUdktGM1E?oc=5",
+   "published": "2026-12-28T07:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "1fb41ec99ef5",
+   "title": "FPTとNTTイードローン、ドローンの共同開発・商用化に向け覚書を締結 日本・ベトナムでの事業展開を目指す",
+   "source": "ドローンジャーナル",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OS3ZDcVNKc3hneTFPZVpzbGZHLTN3LXRuaktybGJ5Xzh3b1lVaDVoSy1hNlJPeHg1cUlXT2s4RTJ1UlJ6OW5uN0RGUU5VcGljWTlFWl9HRjVyZEJfSk9JYkZqY1ZXdGF1S1E?oc=5",
+   "published": "2026-12-28T06:30",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "d2d133972eec",
+   "title": "電磁砲・NTTの光通信チップ 読まれた記事〜防衛・宇宙編",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmdNczNKVl9sbkhPY3N2UHB2V09naC1LTEJVbzdPN2VzRTJTNlJYRFplTktIdjJuWk1WVE9oSEdVQnQzUDhtQkZzbFF4b0hvdkZEWGpFMlJHaVZPMFdSaVVBWVgxWDhTd3hqRjRydXhzVElUVnoyNXpzS2VsdEY5b3p1NF8zbEk?oc=5",
+   "published": "2026-12-28T05:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "f43e358ca7d1",
+   "title": "NTT島田明社長、サイバー防御へ「不要データ消すルール作る」",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81LWVMczZuQ0tLQ01IZUNobUVEOHh4aEJBWWxSQXYxYzY3ZXRPR3BIZkdNZ0cwWWZTQVhBUndJN1I1RWhlejZaOTFrQmpBeEdLZmcwTDdNLUZpdGpsaW1CZl94Y0hRNFB2VVg5dQ?oc=5",
+   "published": "2026-12-28T05:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4fdafc039fec",
+   "title": "NTT DATA AIVistaが挑む企業変革 | DATA INSIGHT | NTTデータ",
+   "source": "NTT Data",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwY2FnSW5UamoxOTJId2U4RkhwTWkxMF9FYTRDVGppQVdkUHFTNkNpMmNDaDk2X0k1Tmw4NlZOd00xV0FpbVZWLWN6V05YMVoxNXVxMDF0aGlRbm8wWnNwbzBkeDVfN294dVpXQWtKUQ?oc=5",
+   "published": "2026-12-28T02:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "518895136364",
+   "title": "ＮＴＴ島田明社長、現在の暗号技術は「２０３０年にも破られる可能性」…次世代「ＰＱＣ」への早期移行訴え",
+   "source": "読売新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VdzdxSUFfZmNFT2FtTjlyd2ZxQnBTVFhsQjQ3NzhJOE9SQmFzbzRpUEV4VGxlM3lJNzA0Nml5SWVpWXFsY3JpRTRfdFNvZl95RkVmVE01UHpxT3BaZ2hWUWd2NWg?oc=5",
+   "published": "2026-12-28T00:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "5ecd901b760b",
+   "title": "携帯各社から「四面楚歌」のNTT東西、自動運転EVバス参入にKDDIらが猛反発する背景とグループ内の構図",
+   "source": "ケータイ Watch",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmYjdDZ1JicVFGc2NJZmdCUk1OYVp3WE5Pd29SeGwyZk1NU2RrN0hnOUp6Uk9Fb00zYm1Rc01GR1ZpSENlLW5vbXhCX1J4cUk3dVd0RUJWRWFsbVFaNDlUNUdKdkEweFNHRkJocEJnMVdNckhrWWc?oc=5",
+   "published": "2026-12-28T00:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "b05bbb94a665",
+   "title": "NTTリーグワン2026-27 D1 第3節（東京サントリーサンゴリアス 13-24 コベルコ神戸スティーラーズ）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE43bHk1S3BYSGR5SlhDbUJGak9tNzhCams2ZVRtcmxQcVFBQ1VsbjZ6ZVNBUlh1MEh4dlc5ekhNXzZIR01vS1E?oc=5",
+   "published": "2026-12-27T20:49",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4ca5e6c2ff94",
+   "title": "【公式ハイライト】 東京SG vs 神戸S｜NTTリーグワン2026-27 D1 第3節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1mdDh4ZFdwY3R2MnI2czR5V3UweHkySkEzcU9LQ3dlaHJhS3R4TzZzRlRqblZHZVJPaDE2U0xBRzFMaFM1czlV?oc=5",
+   "published": "2026-12-27T20:47",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "80a0edf0ca04",
+   "title": "【公式ハイライト】 栃木H vs 横浜E｜NTTリーグワン2026-27 D1 第3節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xSUJ0czBTNXluYS1vb2RMdk5SWkQ0VHFqMDFQWWVYTUZVUVdudVA3VVh2NVVpNHFJWkE3UjZhNnlRcTU2eU9v?oc=5",
+   "published": "2026-12-27T20:47",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "b60709147869",
+   "title": "【公式ハイライト】 川越狭山RG vs GW東葛｜NTTリーグワン2026-27 D2 第2節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvQnNjR1JxaE95NVNyemV2OFhOSU90NUY5OS0yam1rM2VKOVVLamJfMU9tLW9PVTZPUlR4UWkxaVdrWmxOX1dn?oc=5",
+   "published": "2026-12-27T20:33",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "a57498a41159",
+   "title": "NTTリーグワン2026-27 D3 第3節レポート（日野RD 12-35 M成田）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1UQ0xLVEtJS0VCZW5GenpWVzFobnpNMC1ReE0zMWFIU1dvRWlyblZkSVl1eDZiYVpFV2dPdEZLSDcwNldVZEE?oc=5",
+   "published": "2026-12-27T16:52",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "757500aac0e5",
+   "title": "NTTリーグワン2026-27 D1 第3節レポート（S東京ベイ 64-12 浦安DR）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4NHVvMGtsekc1MzZQcnA1WVNYQ1ZtZnZWam5BZVdTUlI2NjdnbDFIbk1KZXVfV09GaWhCNU5tNWlLTEtURmc?oc=5",
+   "published": "2026-12-27T16:25",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "2dc5cb566845",
+   "title": "NTTリーグワン2026-27 D1 第3節レポート（埼玉WK 48-26 トヨタV）",
+   "source": "ジャパンラグビーリーグワン",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5DaVNFME11bWZrZFVkYWt0aHplaC1Xa0hndzhFUXBUQmZ1WFFoS1FtN1NUa0RSbmJ3a3BHWnZRbHNMdUdwc0E?oc=5",
+   "published": "2026-12-27T15:36",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "0d61350f991f",
+   "title": "信用残ランキング【買い残増加】 ＮＴＴ、キオクシア、イビデン",
+   "source": "株探",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4WTJXMVZtZjNUVlhXckp5aURGY0haUkRZSTBZVzJ0ZU5weE9QbmZ1TU5kRGFab012c1UzMWhKZkpPZnMxa01CN19NZmJfSGFHNktycmY5TlZ2OHFRbVk4Yg?oc=5",
+   "published": "2026-12-27T08:10",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "4fc336405359",
+   "title": "信用残ランキング【買い残増加】 ＮＴＴ、キオクシア、イビデン(株探ニュース)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTzJFWW5yb0ZqUlAzd2V6Y0dIUFRrUGo1dXVBa0RDLUFCZTFHRlhXXzZYeVZuWVFHZ1FJd3Y3ZWdyb3NkaTJKYktiVzZZNG5ybFlpQ1BaQ0VhRHFfM2RDbWhjWGhyV2JnbXh4M1pxczF1Z0hjLUVmNkpYUmdwM1l4M1ZmU1RtaHM?oc=5",
+   "published": "2026-12-27T08:10",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "2b4d16619ec0",
+   "title": "【eve autoサービスコンテンツ更新】NTT東日本の導入紹介動画を公式サイトに公開",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xQ3dCbjJkeWFKcWNtVVRkVnVIUFh0WlVZRVRpc1RxaThuemsteGx2TUFZeVpVNGRDXzRCSDcwSjhzZ2NzRlZaaDlSMHRoMlcwb3lSdWpTRXk0cEJyLWJ2NEhlWWlmY0xqZkl4MTRiQQ?oc=5",
+   "published": "2026-12-27T06:55",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "94a8d6aec55d",
+   "title": "アイコム株式会社",
+   "source": "NTTドコモビジネス",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uRGxzcWVaWUlqNThUWHFXbTRzVDctVnE0T3NqNW80eVBDOHlWbWVqTlFuSHBsLWxnWXNTWFpWLWQ5ampwZW9kUTVDM1c1VDNJOHZMR1JtZ2ZDOF9hYzhCMA?oc=5",
+   "published": "2026-12-27T00:36",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "63d79baa7250",
+   "title": "NTTリーグワン2026-27 D3 第3節（日野レッドドルフィンズ 12-35 丸和MOMOTARO’S成田）",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBISUtCTW8tYlowTjlzU0M4TWtGOHlZcDJHRnpTc3l1SmYwUE5rb25ZMjd3TEs1U3pSdkpWTHRIWk0wc3lmRXc?oc=5",
+   "published": "2026-12-26T22:56",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "a1af09ff518c",
+   "title": "【公式ハイライト】 日野RD vs M成田｜NTTリーグワン2026-27 D3 第3節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqVVhPRE1WS1ZhdEluR0dwUTl5RXFMSnQ3Wi05Z1JVcW1GaXFqZWJxSmdKR2RtQUdYMkdaLTZqaVh0OWpWX3N3?oc=5",
+   "published": "2026-12-26T20:57",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "e159efd64e3e",
+   "title": "【公式ハイライト】 埼玉WK vs トヨタV｜NTTリーグワン2026-27 D1 第3節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zZXFvQTZJdjFfbW9SbmlwZWZicVYtRDRna0V0WGFsd0M1OWFDdmhIRGNPSndUbWVPT3BoVlRqVEtRajFUbU5n?oc=5",
+   "published": "2026-12-26T20:52",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "76da04e4de64",
+   "title": "【公式ハイライト】 S東京ベイ vs 浦安DR｜NTTリーグワン2026-27 D1 第3節",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3eHRnRllCS3NfR1Z2NUtVbHNTUmV0LWRIMjdPQ2FwTHR6OEs0bThXWUgtUENuT2w3Q2JpT3FmZnRlbGFBbEQ4?oc=5",
+   "published": "2026-12-26T20:52",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "d5bcf30d901c",
+   "title": "【好評のため期間限定で録画配信開始のお知らせ】新任中途採用ご担当者様向けセミナー・見極め力アップセミナー",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41NmhEUGRBUXlHSkN6UHRaR1NqYXdWQjVUampRNkFYb2dTUWF5ZmlWSkRZTzVPYW5Fa2NCQUhCNnFpWVhJREFBZ0dtLWtvV1kyV29mOHl2aUVZeDN1eVgxR2xNSG5IbzZGVjNvdkxfRQ?oc=5",
+   "published": "2026-12-26T19:33",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "7186ed442fb7",
+   "title": "NTTドコモの顧客が再び大量流出、内部データで10～12月期の「MNP大幅マイナス」判明・日本製鉄が「次に止める高炉」を大胆予測！・丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6dnppTF9WcTRTNHdBYUFuNzZwenVnLTdVeTZtN0ZTWFlTT0FLWVJLQW9mWkJvekFPdlZsMld4TXVMYWFCLXR3UFJLT1M?oc=5",
+   "published": "2026-12-26T04:20",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
   {
    "id": "29950bc60073",
    "title": "ヤマハ静岡ブルーレヴズ vs リコーブラックラムズ東京",
    "source": "league-one.jp",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rbGtKaWFzVHJyeW4tNnRfRTFkUWxIUi0tbWZ5SWZQdEZBZjl5TEIyNTk0M21vakxKMWJITkkxUXFzei00ZDF6dEM0RWFaei0xM1JTaw?oc=5",
    "published": "2026-12-25T21:15",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "45ff983947bc",
+   "title": "東京サントリーサンゴリアス vs コベルコ神戸スティーラーズ",
+   "source": "league-one.jp",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FV2Z5N0ZoZHhWbEh6MEZWUmR3Nk9Pc2ZHSDhVRUl4emI2MTZIZlJ3RUh1d2twUGFHWWd0dmx5aTNmR0FaVUozZ3NmUml6dmZHU0RYTw?oc=5",
+   "published": "2026-12-25T20:49",
    "kind": "sector",
    "q": "\"NTT\""
   },
@@ -56,6 +398,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "268d127ca022",
+   "title": "「証明書発行サービス」を利用したことのある学生 各位",
+   "source": "東京大学",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yd3h4U1d3aHo1MHFrTVlnTVdvcHN5aURZcl9aODg1cUpqX0RoWWRGZ2dTeHJsc1pCVkdtYlN0WmIxa0JBcy12UUVlenZCeUlITTYwemZtVWsxUExWcmJFdlZpdmFZWEJWMklscg?oc=5",
+   "published": "2026-12-25T18:42",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "d6bb137b9008",
    "title": "栃木ホンダヒート vs 横浜キヤノンイーグルス",
    "source": "league-one.jp",
@@ -83,6 +434,15 @@
    "q": "情報・通信業 市況"
   },
   {
+   "id": "a4d3cea29470",
+   "title": "【ラグビー】コベルコ神戸スティーラーズ NTTリーグワン2026-27 コベルコ神戸スティーラーズ チームCM放映のお知らせ",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaWlZMDNhalJPSk5xQWU2Q05HM0RORVQ1dkhvMHl3NXR2aEVwTkJ0ZlNjM000Yy1QcUV3c1dCa01sejFoNjhuYW8zX0tHN3hJWlVlU0dEc1BSQ0V0YmRsZXhpYmMzc3ppVGM0?oc=5",
+   "published": "2026-12-25T17:10",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "ec8bbc4a785c",
    "title": "金属3Dプリンタで航空宇宙向け部品を量産、NTTデータザムが出雲に新工場",
    "source": "MONOist",
@@ -97,6 +457,15 @@
    "source": "Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEY5b1BfZHhyUGtOT3lmOUh0MFZTLUxJMURSV09fb3RURjRTbUFQQ29MV1hEWVRUaDlkT1NwWERja3pUQlhhaXNnZzdOcERZMDllbXNXM1hpWjNhdkhkSTlwSC1vX2F3MHRUZ04yY0hIb2lQWEFwa3BTbkhBV2pLVTRwOWtHSzg?oc=5",
    "published": "2026-12-25T15:50",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
+  },
+  {
+   "id": "485149288263",
+   "title": "東証業種別ランキング：非鉄金属が下落率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejBXVmE3aUVDY3lsUVh2Zk93OHN4TlFTWDdlelZPSnJZUy1mWTVZYTlMSzBNLXItdjB1dkdIQzZXdTdOZzhkbWJJWUxnUmMtRThzaUpsSTkwZDdKdzNHeDZCRnVJNEh6LWEza3RPRG9qWmUzT0IzWHZGTnFTMEk3Vjc3Y3YzaWc?oc=5",
+   "published": "2026-12-25T15:42",
    "kind": "sector",
    "q": "情報・通信業 市況"
   },
@@ -146,6 +515,24 @@
    "q": "\"NTT\""
   },
   {
+   "id": "cfab98a3bfa2",
+   "title": "NTTドコモビジネス、医療機器遠隔保守向けセキュリティー通信サービス 富士フイルムメディカルが採用",
+   "source": "医療テックニュース",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qUVZabUxwRTF4Z2dHcl9tbnZjNm1ScFpQdFluTVNnbWhPWVlYZVZ1MjJuRFllclE1ZFNneVFxSGJPbGtjNHRpWjhvamQyVzFXZGFFMXNvZms4bTFWUUV2eW9mWGZGbTFDekRpZTB3UFRoUQ?oc=5",
+   "published": "2026-12-25T11:19",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "dd2370a52008",
+   "title": "NTTドコモ、デジタル広告の基幹システムとしてShirofuneを採用",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wSHJqeFZ3WllVTnJ0NVhTdzdrT2ZpdTN6UEFYdm1hV1g1a1ZQdHdVUGtzcFlEay1CMWVnM1R6QkRtSEthX3d2TUZ0WnhYQkp5QWN0N1JWQ0RjTkh0aHN3NExaaGZUTEoyUXBr?oc=5",
+   "published": "2026-12-25T11:10",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
    "id": "3648d81361a6",
    "title": "スピード感を大切に、脳転移の不安に寄り添う――NTT東日本関東病院 ガンマナイフセンターの取り組み",
    "source": "がん情報サイト「オンコロ」",
@@ -191,6 +578,15 @@
    "q": "\"NTT\""
   },
   {
+   "id": "5a4e33792970",
+   "title": "「【百貨店】ハズレなし！dポイント最大10,000ポイント当たるキャンペーン」を2026年12月25日から開催！",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mNHI5US14N1VicTdGcWpoSnFnVVhMa1pBaWQ2cUc2bVpPc3lFOTJSS1R4QWEycXVsenI0X1cwb2RWeWM5cUxuekxtMUJGTm05QmZJcUVrUUhvcU1LVlNLVnZGRU8tSFdqM0Uw?oc=5",
+   "published": "2026-12-25T10:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "87ceca9bbdc8",
    "title": "【日本市況】株弱含み、米株高好感と半導体懸念が交錯－円162円付近",
    "source": "Bloomberg.com",
@@ -216,6 +612,24 @@
    "published": "2026-12-25T05:03",
    "kind": "sector",
    "q": "情報・通信業 市況"
+  },
+  {
+   "id": "aa85c9c21e09",
+   "title": "NTT、漏えいデータ解読防止 まず日米金融向け",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xeVZ1VmU3ZXl1TFNBMkpQZ19BTjJwR0N6cDVNOVBVQU5rRzIzUmQyY2Q3N0otdzdpOWw0UzZvcThLV3BmcmdTVGlPaV9mbldwYzR5TmRlMDk?oc=5",
+   "published": "2026-12-25T05:00",
+   "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "fc7d4ed93c36",
+   "title": "NTT東、DC関連受注28年度累計1000億円へ 全国にオール光網",
+   "source": "日刊工業新聞",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tM1BtMTJHNGRkWng5eFM2cmk3Q0VpWGtpXzBtRjk1aFAtOUtsWUR0REw5dzBVOXFSZ1B2MkFMZGtOdnZadXREVUt3bW9hMFdOcF9CTEZMUGQ?oc=5",
+   "published": "2026-12-25T05:00",
+   "kind": "company",
+   "q": "\"NTT\""
   },
   {
    "id": "19e1c6073752",
@@ -344,6 +758,15 @@
    "q": "情報・通信業 市況"
   },
   {
+   "id": "f64f1402bc3b",
+   "title": "インターネット接続サービス「OCN」がサービス開始30周年",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zUXlPaXFXNHFybE9TWWhQMnBJZUJCTlV6SVdDTGlUazNGLUdQWVBUWFJ0TlNFZjdSa3VVVmVqTlR2dlM2M3RFTHNTZFI3QTBCVU9fYXpvVzFmVWNORGQ2OEN4NlEyQVFyOWpB?oc=5",
+   "published": "2026-12-24T16:00",
+   "kind": "sector",
+   "q": "\"NTT\""
+  },
+  {
    "id": "bd12327a4f80",
    "title": "東証業種別ランキング：鉄鋼が上昇率トップ(フィスコ)",
    "source": "Yahoo!ファイナンス",
@@ -368,6 +791,15 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wa05EUEJvaUFxSXdnMUJmQWVESUpJRnNORWpZVjh1cUZlcXdxSVlORFh1VmFmSXRiWDY5ZVNjamRremsxSV8xT2dTbDdxdENncm40?oc=5",
    "published": "2026-12-24T14:54",
    "kind": "company",
+   "q": "\"NTT\""
+  },
+  {
+   "id": "e9219896acc5",
+   "title": "「コミックマーケット109」で通信品質対策を強化",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BY3gxQVpoWEI4ZTZhd1o1RTU4Z0JWUjBRcnEwdHVjWXlwZUU2TkI5Ul95Rk9zcXFnaS1jWWFoYmNpRlpOQ3RERktHSElYVTVwcmFsQ3lUNFl6UkowU21BZGc3Ynk2WFN0UHcw?oc=5",
+   "published": "2026-12-24T14:00",
+   "kind": "sector",
    "q": "\"NTT\""
   },
   {
