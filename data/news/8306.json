@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:45",
+ "updated": "2026-12-30T03:19",
  "items": [
   {
    "id": "2c42c418bc15",
@@ -367,6 +367,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rR3RGa1BHX2RMZjFNNEtxUHVaMVRNNFczWVFaenhJNDA4VlFTTUhVbmh2WUIyc3AxeUdoUV93bXkwSjhZYWJ3ZEM0cDg3cHJDR2RiRFZGZFVyY1BoNTFzM0NDWm1UdVJpX280RQ?oc=5",
    "published": "2026-12-25T20:09",
+   "kind": "sector",
+   "q": "\"三菱UFJフィナンシャル・グループ\""
+  },
+  {
+   "id": "42a84dff5ebf",
+   "title": "三菱UFJ銀、改善命令「解除」（時事通信）",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JdU9jNDR2U25yalRVdDFlZEdibk5xWnhlMDEzS3Z0XzNzMmh1U3NzZ0FJY3RKdTZYSzBQc1RNeWZ5cEdVSjlYSkhNQllNNXFQT18wWERJcVlEUWhvYW9NWUZRNzFEb05ZU1RiV1ZQd25nMjZ4VXFzNDBxSmdYVUk?oc=5",
+   "published": "2026-12-25T20:00",
    "kind": "sector",
    "q": "\"三菱UFJフィナンシャル・グループ\""
   },
@@ -1599,6 +1608,15 @@
    "title": "【欧州市況】独短期債売られる、ECB利上げ観測拡大－株は大幅反発",
    "source": "TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhX3l4RjJ3ZUtxYmFhZmtGV2RZQW5tRW1hVGJkN3ZXaDF6aExaUGxQaGQ0M0ZCN1Fob1o3UWJ0VmYtOHMxalp1ZFBKcnoxWC15SWZ0SEVIWHN1aDROVVd5WkR3ZWc3R210YldsNlZqUEZHWlNm?oc=5",
+   "published": "2026-12-18T03:33",
+   "kind": "sector",
+   "q": "銀行業 市況"
+  },
+  {
+   "id": "1d382e8202f1",
+   "title": "【欧州市況】独短期債売られる、ECB利上げ観測拡大－株は大幅反発",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3VWNOLWI3QUI3alE4T3dRWEI5S2U1dnZpUHdidDM0MTVCRW56ckNRTTNKcUFlbHBUVU0zdjBLZjBQWHhmcXRuUkNUSUdrNzg2eHRPSFFKUW5CNmI5TUJGdWpnTnpPWWtsaHVDZ0pzc3Bvb0FHQ3M4?oc=5",
    "published": "2026-12-18T03:33",
    "kind": "sector",
    "q": "銀行業 市況"

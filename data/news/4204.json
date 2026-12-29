@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:45",
+ "updated": "2026-12-30T03:19",
  "items": [
   {
    "id": "eb0eb6481e48",
@@ -261,6 +261,15 @@
    "published": "2026-12-16T17:00",
    "kind": "sector",
    "q": "化学 素材 住宅 市況"
+  },
+  {
+   "id": "496d1c9468cd",
+   "title": "介護ソフト「ケア樹」、積水化学工業「ANSIEL(TM)（アンシエル）」とデータ連携開始",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yWmJiWGVDZlNtTE5GRGFNV1pBdUNZblRoM0pvZi1vbk1zOXZMYmpPTVY0bWktSF9RVF9wdXZHUHd4c2tkWC1LTUFQYW5SRUlpTDBmY0t1TmNta2MtdjFfS01lN3R2Rmx1VmwyVHBTOUd2Zw?oc=5",
+   "published": "2026-12-16T17:00",
+   "kind": "company",
+   "q": "\"積水化学工業\""
   },
   {
    "id": "196a989f929b",
