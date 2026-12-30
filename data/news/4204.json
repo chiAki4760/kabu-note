@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:19",
+ "updated": "2026-12-31T00:05",
  "items": [
   {
    "id": "eb0eb6481e48",
@@ -25,6 +25,15 @@
    "source": "ニコニコニュース",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14c0laaVRjdjdjZlRnelAxTWp4YWFpZDlFSXhJSTIzQks4dUg5QlVaZUJUMjlPdGtia055VGhRR1JJcnVtWHZ5NU90M0lacE9Odkc1eWlCMXlONElDSTF0UmVhNnMyRjVYUWZxWEZrdXl3bFVkWHc?oc=5",
    "published": "2026-12-25T17:15",
+   "kind": "company",
+   "q": "\"積水化学工業\""
+  },
+  {
+   "id": "a9661a95e6f2",
+   "title": "「第24回 高校生・高専生科学技術チャレンジ（JSEC2026）」で「積水化学工業賞」を決定",
+   "source": "時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LVVdFM2VCVHNybGhDNGhsX2N0X3lMNU9adElYZF9VeVl3VWF6Q2tJQTNJd3JVTTE1Sy1aYWFNdUprMjI5enotSzAyQTlTM3JwZEM4dFdfSVhiaVlNZ2FvVUxrOEp3NXJrVGgw?oc=5",
+   "published": "2026-12-25T12:16",
    "kind": "company",
    "q": "\"積水化学工業\""
   },
