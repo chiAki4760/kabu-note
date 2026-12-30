@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:05",
+ "updated": "2026-12-31T03:07",
  "items": [
   {
    "id": "f64da911e258",
@@ -34,6 +34,15 @@
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4ybmNlQnRhUVZpa2k2alRIdU1nVHlwTjBPdHN2SDFXRWE2b1k5eHEtUlJsVGFZenlQcnBmTnF0ZjhDaHY5T25QdjBWVUFBdmRCYUMyeG01VGpScHFGWWdsbExVOTgzMHVqcThyNmRZWHI0UDU5elYtQTdKN3RreXc?oc=5",
    "published": "2026-12-30T14:10",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "2ec1e83f9c63",
+   "title": "キオクシアHD株が反落 米マイクロンが4%安で連想売り",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSbUR1OXhCX3V4bXhvdnNqSGlOYUZ1a3ZnOWh6Z2JqWWZ4clpwN1NOZ0VXWm9EMUtlc21hdjdwRFJPU0FILTg5cFltTFl0ZVc5NFV3cG9XSGlTR09hd1I5dUNfaVBZbXBXMUFwZA?oc=5",
+   "published": "2026-12-30T11:19",
    "kind": "company",
    "q": "\"キオクシア\""
   },
@@ -693,6 +702,15 @@
    "published": "2026-12-24T15:06",
    "kind": "company",
    "q": "\"キオクシア\""
+  },
+  {
+   "id": "bde86ba3c692",
+   "title": "日経平均は456円高、今晩の米株式市場は短縮取引",
+   "source": "ｄメニューニュース",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3ZEa1NyQ2pEQzJQNkxxcFYzUkZoREQ3bEE3b05RakhMR0M3YmNDMndwc2lEb2VZOEFjUjNXLXZrYXlCbWZRUlRORndzQmstWjY0RHg2X09XNER5MzIwQnIxdFFEN29WeGh1SGRud0txbF9oVzFWc1lJMEJKTnc3ZExGVTZhSHfSAYwBQVVfeXFMT3F3cHprWXNYaWNoM2dlZk5pTzFHX2FEc0NXRXU3UzBHZm1oenJBQXY2SV9TRU51ZnhMVEdBQ1RFSDctMm5rTU9YOEtQNXBoZ183d2NMNENCU2tFQ2V1elc2cm9GUDV0OGFSQW9La3ZCd1BhUEpkRVhpd1ZWQ1VNV19CczNYNHRrMUdEems?oc=5",
+   "published": "2026-12-24T14:52",
+   "kind": "sector",
+   "q": "電気機器 市況"
   },
   {
    "id": "b7808715bfe8",

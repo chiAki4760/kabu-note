@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:05",
+ "updated": "2026-12-31T03:07",
  "items": [
   {
    "id": "b4aec3a0928e",
@@ -2511,6 +2511,15 @@
    "published": "2026-12-18T17:00",
    "kind": "company",
    "q": "\"NTT\""
+  },
+  {
+   "id": "b36fe17641ad",
+   "title": "東証業種別ランキング：その他製品が上昇率トップ(フィスコ)",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQW9aTVdlVVZOdFJORVp2REl5NDV3WmxMZDBjLWw3T09lemRnVTFTZUF4azFqa280VElPQ3JtRG5rOEowU3ZYbGZwSlltdXFrNlpsMjB0MmZSbDFQOVVIUkFYWmc5djJ1eWJwdjJWa29rMkVyNGJsMkU4UlRHYzIyd2VESVJLbHc?oc=5",
+   "published": "2026-12-18T17:00",
+   "kind": "sector",
+   "q": "情報・通信業 市況"
   },
   {
    "id": "fc0e8d7f23d6",

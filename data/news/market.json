@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:05",
+ "updated": "2026-12-31T03:07",
  "items": [
   {
    "id": "78e6f5d3c8a1",
@@ -27,6 +27,15 @@
    "published": "2026-12-30T19:05",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "b41cdbab6154",
+   "title": "円相場、3営業日ぶり反発 162円台半ば 介入警戒感と日米金利差が交錯",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zMnhQR1YzdzJHTkp0dXQ5UHVYUXBRX3Flb05GR09Fc3hiYXBuekdCSS1wWmFEdWxubF9fbWhJT3ZianZ3MjNlemVzeXJmNk1LZjZHSE00RV96WU5pclRNYU1UUmZvRjd0aWRKQ3VzOXJqTWFZ?oc=5",
+   "published": "2026-12-30T17:55",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "a71fe27c4d48",
@@ -133,6 +142,15 @@
    "source": "日本経済新聞",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KOWZrc1RrVVRkbmpWSm5BX09GMlEwc19YWFg1RHNrS3VSTkJSSHJPZTRSTG9XZEI4bGcySjlhMTlfZ3Fsa2lBdkxMU1hYOHpNdEU2NEtrMkxNbzMzYVdjUmZMS3pNeGFMWGRHUw?oc=5",
    "published": "2026-12-30T10:14",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "10227befd50d",
+   "title": "日経平均は反落で寄り付く、米株安を嫌気 バリュー株には買い",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZzVIdE9sLVlvSnc4WXpqRXktWDQtTHpOVXFEU2pkMDBvaWV1VWNaTVRQRzVuOUxyMWF1SGhKSUVUaEcwVThvbm1zMnBvSmxiZ0VaTmRvWlpRbVFtOEhYZHF5MGVZYm95VDVNUFNfeDNnRExnU1FWS0NnU05SZ0pjb001YzRsQQ?oc=5",
+   "published": "2026-12-30T09:36",
    "kind": "market",
    "q": "日経平均 東京株式市場"
   },
@@ -504,6 +522,15 @@
    "published": "2026-12-28T10:13",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "6af738f943e7",
+   "title": "日銀、円安警戒と消費待ちで意見対立 利上げ判断は1月か3月に焦点",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VR2EzaGJhLTBpbmhIWHBTVGg5MjVTMnA1bC03U2JKNlBjcjEzX3FXWldKR19meGRKZlpReDBlMXl1bkVkNmpzQkUtWG9vMzV1QVFKeTRkbmR6SXU5RU56enFsN05ZaGdieEJmYVJDdTZvX1lr?oc=5",
+   "published": "2026-12-28T09:55",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "5ed1e400bf03",
@@ -1806,6 +1833,15 @@
    "title": "日銀利上げ「企業に届くまで」、固定金利と満期集中が生む時間差",
    "source": "BigGo ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuVU11al9JUTNfb2VORC1UTzVIZUFRSmNwT0cxVkFsLU9hbURlUk9UQ0RFRnRkbnZ3ckdXSVRRYWNxem10cHB5LVU4dFpwSnpTbWdkaURVTF9vaWlfRnh3b04tMEh6SFFRdVNRN2dCWUpPa2Ri?oc=5",
+   "published": "2026-12-18T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "c70470c4eda1",
+   "title": "日銀、今年3回目の利上げ…政策金利は31年ぶりの高水準に",
+   "source": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Wc1VUVjQxTG9JVXJHZ1k0MVRiRWw4dS10dnJOMW56RWhKZnZKa2tUR1VLQ2Ftb3RkQzJIczNudVoyR0lWMF82anliXy1fRlJCc3k4UVdNbVYwbEI2MVh0OG1KUQ?oc=5",
    "published": "2026-12-18T17:00",
    "kind": "market",
    "q": "日銀 金利 円相場"
