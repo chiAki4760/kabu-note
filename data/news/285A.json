@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:48",
+ "updated": "2027-01-02T03:34",
  "items": [
   {
    "id": "8757600768e8",
@@ -26,6 +26,15 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2tIeFNNckVMbk91Wm4wbWdfVXdBNmJKb0tIQ0R5RHdmclY5S3pKdlo0SUlLcDRnY0VpMm84dUU1d0NFTXJFQlc2VURuWVlTWHpZZHVzZUNOd3p5QlNQQXJBRTB3ZEJzak5lTTBDeU9mVHNuVXRnRjJxMWFtMWtIMGlydTYyRE9P?oc=5",
    "published": "2027-01-01T10:10",
    "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "2accf9534065",
+   "title": "投資家の桐谷さん、保有株にネット衝撃 先週買った株が株価上昇「タイミングがすごい」",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWTW9ScTJGd0Frd3JxV0dCd1MxZWRvbXdHT2oyT1A1cHkzZ1JBWkViNU1rTklvVnI5Qi1BRS1WVmE0cVluVkxwc3F1amFCaDdIZnFZQ091bnN4OFZYenc?oc=5",
+   "published": "2027-01-01T02:49",
+   "kind": "sector",
    "q": "\"キオクシア\""
   },
   {
@@ -213,6 +222,15 @@
    "title": "ファナック(株)【6954】：株価・株式情報（夜間PTS含む）",
    "source": "Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QRzgyVmF5TTNTbm01TGZWblkzbHBRTGJjQl9zYVcxaW55VGlMbHFMaXNNUUVoTFlYZkcxU18tREQydUpncHR1WWFiYTA5V2RETXc?oc=5",
+   "published": "2026-12-30T17:00",
+   "kind": "sector",
+   "q": "電気機器 市況"
+  },
+  {
+   "id": "e97058454b2e",
+   "title": "(株)ジャパンディスプレイ【6740】：株価・株式情報（夜間PTS含む）",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbE5vZUhsbG9vZmtyV1hzd21wNkI4VlhmWFhwWkNvSF9ldkVGMDE3VGJIeENqZDdIR0hydk1xTmVxZWFERVUxVk5sbzVwR2xabVE?oc=5",
    "published": "2026-12-30T17:00",
    "kind": "sector",
    "q": "電気機器 市況"
@@ -1366,6 +1384,15 @@
    "source": "株探",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45WVJaN2ZiNnJnN1dxbC12V3FvNlJ1eEpKN1oybUEyU1VaeDNYTFl4LVlYZi1uSUd4cWdVRk5VUjJmOWhJYjc3SFdtM09OMzdXNWRNS1NjRzhKRmpyWUEzSw?oc=5",
    "published": "2026-12-23T11:48",
+   "kind": "company",
+   "q": "\"キオクシア\""
+  },
+  {
+   "id": "975dc0a098ab",
+   "title": "東芝、SSD生産事業をキオクシアに譲渡へ…ニアラインHDDに経営資源を集中",
+   "source": "レスポンス（Response.jp）",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByRG85ZF93Vy1fNFpPRXdvdzhNMnNmbWtYSU8tNWxNM2JWUmhZT0N2YUdsN1dOMmRLNnhtUkhjNEM4UGsyVVVsT2JPTUN1d1ZFSlY5SmxzQW9sZFlZWVVN?oc=5",
+   "published": "2026-12-23T11:45",
    "kind": "company",
    "q": "\"キオクシア\""
   },

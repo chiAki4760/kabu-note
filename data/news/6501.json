@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:48",
+ "updated": "2027-01-02T03:34",
  "items": [
   {
    "id": "af48ea00877d",
@@ -17,6 +17,15 @@
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51R25jZUljcXJRV3I2WVJWRlR1Wjk3cFFObWkycnhhXzMxamJKaXlCWWJwb1VqUElONEln?oc=5",
    "published": "2027-01-01T11:47",
    "kind": "company",
+   "q": "\"日立製作所\""
+  },
+  {
+   "id": "231609e73d2d",
+   "title": "日立、ＡＩで鉄道運行支援 異常予測し遅れや運休抑制",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlRuS1hzR2o4aGJMbjU2Uy1oQ0VDVFQxcll1Y2ZhM1ZwN3VLeFNpLTZNZUxxTFpKd1JXVTlhYmVIckg0VHNVY05HeHdOZzhLQnAwUHhPX3ZVN09lQmdGRkhITVhzT1NiNGpOdGkwUjJyQXhpamlQOG9UdllDdUtEQjBCei1jR3Fa?oc=5",
+   "published": "2027-01-01T07:20",
+   "kind": "sector",
    "q": "\"日立製作所\""
   },
   {
@@ -141,6 +150,15 @@
    "title": "ＮＥＣ【6701】：株価・株式情報（夜間PTS含む）",
    "source": "Yahoo!ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yT3ExbkM2eHoxSXJTdUZVU0FLSXlHbzhkNmVGVy12b0duX3VmQVFUYVloWENpWTVnVV85ZW91QUlMWDlveklabW1BSFk0bW5KY0E?oc=5",
+   "published": "2026-12-30T17:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "6aad879535f0",
+   "title": "パナソニック ホールディングス(株)【6752】：株価・株式情報（夜間PTS含む）",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04NEdLMG5vNW9FWmF2T3VGb0J1WnNUQzJSQ1A5U0p0bndNS3JUTmgxWFFrRmJ1UG42dmJINzJSUXJZUGJ3cXZkZndzT2JEZUltSFE?oc=5",
    "published": "2026-12-30T17:00",
    "kind": "sector",
    "q": "電機機器 市況"
@@ -475,6 +493,15 @@
    "source": "Newscast.jp",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUV2dZQnp5bnIwY1ZYMDJnb24xUDd1bmI2TmtUbEp0aWtEOU94SEd1RzhYTk1VYnpWWEtxdDRFS0pRYlFMbjFRT2d3UTdmQ28?oc=5",
    "published": "2026-12-28T12:30",
+   "kind": "sector",
+   "q": "電機機器 市況"
+  },
+  {
+   "id": "d0dfe156dcbe",
+   "title": "ACリニアモーター市場規模は2026年678百万米ドル、成長率4.0%で拡大予測｜QYResearch",
+   "source": "note",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4ybXpScEROX2drVHMtdXZSQUpadVR5YXJyQTJ4VW9nZlRFT1dTUGdSZ2RYMU1UbjFvYlpJQnE3eXNIb2E3dWRhLXF3djlMbm5qX2NuVGtWNA?oc=5",
+   "published": "2026-12-28T11:30",
    "kind": "sector",
    "q": "電機機器 市況"
   },
@@ -1683,6 +1710,15 @@
    "published": "2026-12-21T17:00",
    "kind": "sector",
    "q": "\"日立製作所\""
+  },
+  {
+   "id": "76be994c7a98",
+   "title": "有機シリコーン浸漬塗料投資分析情報2026：171百万米ドル規模への成長戦略を解説",
+   "source": "RBB TODAY",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qcUxlTTJPOVZLT1dLdVBHVlJIZFJwNUNON3hWU21nckVON2w0LTNtV3BjdEVKenlnYXQ4alNpZ3hCMU1BZVB3UlBDTVc5YVdUNzQtb1R5ZVFNa1J3MU01VTJ2aWVzdTVPLUM4VFF5aUdYZw?oc=5",
+   "published": "2026-12-21T17:00",
+   "kind": "sector",
+   "q": "電機機器 市況"
   },
   {
    "id": "de88012fffbe",
