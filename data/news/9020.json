@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:16",
+ "updated": "2027-01-02T00:48",
  "items": [
   {
    "id": "cf5626b16388",
@@ -7,6 +7,15 @@
    "source": "ｄメニューニュース",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPblJ5Z1FCNWFyNHpDdGM4ZFRPa3ZJdFhJendkdVpjeUE1cmJvWUMzVG1zaWNvOENZb2pMdG53LU8zSEQyZzZmdF9WYVo4cTVzdm85WktnRWUyWkY1M0lIczZXdEl5NGIyMFpxNnBCb1p3aHlYdjJobFhSNF9weTA4Q2lBbmdzUmPSAYcBQVVfeXFMT25SeWdRQjVhcjR6Q3RjOGRUT2t2SXRYSXp3ZHVaY3lBNXJib1lDM1Rtc2ljbzhDWW9qTHRudy1PM0hEMmc2ZnRfVmFaOHE1c3ZvOVpLZ0VlMlpGNTNJSHM2V3RJeTRiMjBacTZwQm9ad2h5WHYyaGxYUjRfcHkwOENpQW5nc1Jj?oc=5",
    "published": "2026-12-31T10:00",
+   "kind": "sector",
+   "q": "\"東日本旅客鉄道\""
+  },
+  {
+   "id": "147a4dc4da3d",
+   "title": "西日本旅客鉄道(株)【9021】：株価・株式情報（夜間PTS含む）",
+   "source": "Yahoo!ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42dnVEQ0VuOF9heXczUGZzUU9iWGwtZVpZSkFNdDZlSS1FdmZqZ21RRXdBN1A5V1hoZHU3VWgyeDd6eEtrX2lCMm1pN3UzbUQwcWc?oc=5",
+   "published": "2026-12-30T17:00",
    "kind": "sector",
    "q": "\"東日本旅客鉄道\""
   },
@@ -74,6 +83,24 @@
    "q": "\"東日本旅客鉄道\""
   },
   {
+   "id": "a67f335482c6",
+   "title": "【移転】6月完成のJR南新宿ビルに入居、アインファーマシーズ",
+   "source": "日経不動産マーケット情報",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQjVVUG81Nmh2SjhTSFNhRnd2Q19GMjM3Z2s5Ymh1MmtPa0NWQjNDbFI2NTNHek9rMVl6ZFJvMUJQTHplekhJN1Jid0xVaFRhUDV0eWNjeHd1ZnRlWURReXhyVVhPdDA?oc=5",
+   "published": "2026-12-27T08:43",
+   "kind": "sector",
+   "q": "\"東日本旅客鉄道\""
+  },
+  {
+   "id": "170b6713ea09",
+   "title": "JR東日本ワンマン運転「新たに5区間」開始 導入済みの線区でも拡大",
+   "source": "鉄道プレスネット",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wRENrZ0tQa2Vna1VCbHFPR1BnMlpFWk4waHFaNHVadngxVWgwaXdGekctenZLZ29NeVB5NHdjb2UtT3lWNDR3QkJpNk5RR29MWnQ1NERSMS1IdGot?oc=5",
+   "published": "2026-12-26T05:51",
+   "kind": "company",
+   "q": "\"東日本旅客鉄道\""
+  },
+  {
    "id": "596affcec717",
    "title": "2026年度IT賞、最優秀賞にニッセイ情報テクノロジー",
    "source": "Dellows News",
@@ -106,6 +133,15 @@
    "source": "デジカメ Watch",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fMWRwUGlrLWlJcm9kSDIwcWFwODZueDJtT3VMa3lpMkhNQ1NWYTNsN3NEZXIzZFRBTEVLaG51Vlk0ckM1NzBLYmFVb1ZIRXVieFh6azl1cU1fSk43bTBCdHV1SQ?oc=5",
    "published": "2026-12-25T12:49",
+   "kind": "sector",
+   "q": "\"東日本旅客鉄道\""
+  },
+  {
+   "id": "542dadecde8e",
+   "title": "Suica「ウォークスルー改札」のカギを握る空間認証 ソニー「AirAuth」の戦略【鈴木淳也のPay Attention】",
+   "source": "Impress Watch",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9paG1hNGdCamE5czdWZGdWV1ZLOFZhRFliblRILXZMVjc2MnprNjFBdi1lbFNEY0h4dUlxd012b2tqTi1teXM2X1NzbWVvTENPUkltM1prUjltZFFSc3FsektOV210RVNoNGMzT2NXYVBxQQ?oc=5",
+   "published": "2026-12-25T08:20",
    "kind": "sector",
    "q": "\"東日本旅客鉄道\""
   },

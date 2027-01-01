@@ -1,6 +1,33 @@
 {
- "updated": "2027-01-01T00:16",
+ "updated": "2027-01-02T00:48",
  "items": [
+  {
+   "id": "891d7987565f",
+   "title": "日経平均6万円は適正か、個人投資家は「2027年前半は我慢の年」 中島武信氏は「景気の季節」転換に警戒",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jbzNmYzVvcVRFTllfMkxQT0dLbU9XS2hqdGFzT2J0ZGZaNnl4UEZwRGVDaHoxZFFEM01CUmg1Qi1YWUMzaHU3ZkdGNjNsc0p6QTVkczRrR2ZhRTZoWFNqaV82ekFXejBmclFxcVVQWW9aU0NF?oc=5",
+   "published": "2027-01-01T12:05",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "a618a1c5f9e3",
+   "title": "円相場、一時163円台前半まで下落 原油高と米金利上昇で5カ月ぶり安値",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HUWRFajNNdXhzUEdVdW9OcEFBNERoSklvUVRtQUNxY2xNTTRkZGNnQnI4bzBQbVhfLVlrX3cxc0dQWUsxRUVyQTNkdjdjeDlRRDN3MVpqalVTVU1yRVZZUDI4NkRtMnJVam9udUhjR1JZMUJr?oc=5",
+   "published": "2027-01-01T09:25",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "ded59b0f039b",
+   "title": "政府日銀、円買い介入準備 一時１５６円台急騰で",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tWEVjYVdjMnBINV9pU3d6MFdVRzhkMFB5bHpaRmNOd19jeV8tMC1DMGFobE5tN1VwazE4ZkNFNTN6cXJkdXpJaEMxNGJLOF9TSlAzWkJCRGF5MTZNUTZOZkM3UkJjdFVkSGdkNDdDOA?oc=5",
+   "published": "2026-12-31T12:35",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
   {
    "id": "f4373a63f30c",
    "title": "2026年12月金融市場の振り返り｜ドル高・円安、金価格下落、原油安と米国株動向",
@@ -110,6 +137,33 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "479798d1aa97",
+   "title": "日本株 日本企業時価総額上位ランキング",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lVkszU0xJSXJDT1RlS0RHVmdyR0U2WG9tekFkOUt5YnY5aFBCYm5rcUtoamFzbnJFeXZrRFhSYldPRzQ5MnhiRlRhSHhQQ0hpUHZGVkw5eVgwdjl5cXQzM2k2VEFidlZHUTRsWDN3?oc=5",
+   "published": "2026-12-30T15:51",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "28e15b361988",
+   "title": "日本株 値上がり率ランキング(値動き)",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBULWkyT3dyX1VUS1l5R3FlZTN2M2hpb0NoWm9Qek0za0t2QjE3b0g3cTlaODFrTlJ0TEd6VzdUNmhOLWRFekE1TUNaRHl1MUY1VkdRRFYyLWk5LTQ4Vjd3MmxXdUlDMm8?oc=5",
+   "published": "2026-12-30T15:50",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "5a5e6383f683",
+   "title": "日本株 値下がり率ランキング(値動き)",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhRS1tYnpnSzQxdGtfbWZRRDdWTkt4X2J3ZGgwTHU0Q002UzhUTHpMOXNYb2RWbUZMdUcyRXVlbnZUOTdULUl4ZzlBMmhuNHZNVFlvUG1qdFNoTTE2U0p2RkVVbGN2M3c?oc=5",
+   "published": "2026-12-30T15:50",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
    "id": "3f5cecd67c6b",
    "title": "日経平均大引け 続伸 304円高の6万1060円",
    "source": "日本経済新聞",
@@ -144,6 +198,15 @@
    "published": "2026-12-30T13:02",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "cdc2cdf0f74a",
+   "title": "2027年の円金利見通し 政策金利1.75％で利上げ終了なら、秋の長期金利は2％台前半に 野村證券・宍戸知暁",
+   "source": "野村證券",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UakRVMEtHZERUMTYyZkZIaEthXzRuZGpZME1OWGhOMDhQNmJtTExueUk3UnM5ZV9LdUIzTW90WXRDVVp0dzRlS0syM2wwY1FJZ3lHQml3cks2Y1RLR0JR?oc=5",
+   "published": "2026-12-30T12:52",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "5993d641fafb",
@@ -241,6 +304,15 @@
    "source": "野村證券",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YWFpicjRiRWxieFNXbEhZYnlpZ0YwYkJMZHM4UFRPQlo3M2p0Z2VoU1dyeldrNTlLVF9CQjhxTENMQUtEY0VzVmxTYThVYWpUY0xnNGRPQXU4VnhOS1VF?oc=5",
    "published": "2026-12-29T22:09",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "b995a9a88c93",
+   "title": "円相場、100円あたり824.50ウォン…前日比2.29ウォン下落",
+   "source": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsVEY3OHI4dGZIaUFPVEE1Nlc3TUd6bnY2bnNyWDdyZTFWQzNZUXM1aWJzWEwyWEMxaXBjbXVOcmgxN1JoaWVzQmxHRkNYcFVvMWMwU1I0eUVtZzNvMTBoUG1Fdw?oc=5",
+   "published": "2026-12-29T20:15",
    "kind": "market",
    "q": "日銀 金利 円相場"
   },
@@ -402,6 +474,15 @@
    "title": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由",
    "source": "ダイヤモンド・オンライン",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcEd5Z2tMbUFkSlBfdzQtR29za0VaTVVmN0tUeEkwLVMtekZNY1VZTDZmcXNPbk1Dc19BOFVybEU4MXRyQTFqYllJbFFEUzF4bDZscTgzSi0zQWUtbjBDSDJoaUR5aDRzYVRCLWlLMEJXdjRDb0tlX3c0RE9zaENKd28tNWgyc1E5WTY0U2ppR3VnUmh6cFQ2amFGV2s5dDF2cG5tc1NQRG5DR0ZTRHVrOXlqamhjZkJRMmJn?oc=5",
+   "published": "2026-12-29T04:10",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "50e1c07082ba",
+   "title": "日銀の利上げだけでは金融正常化は終わらない、異次元緩和“負の遺産”と「量的引き締め」を急ぐべき理由 | 渡辺努 物価の教室",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WODJCX1VrODlCWU4yYmh2bm5oUml1SEpuZ1lBQzNTamdyZ0dmc1hFdlZTVDhWOUotYTMzbFZQVkI3MGtacVU5dE1HblE?oc=5",
    "published": "2026-12-29T04:10",
    "kind": "market",
    "q": "日銀 金利 円相場"
@@ -623,6 +704,15 @@
    "q": "日銀 金利 円相場"
   },
   {
+   "id": "b2c0db3da6c1",
+   "title": "東京外為、円相場161円台後半で小幅安 日銀「主な意見」公表も反応限定的",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByTUlqcWEzRlV1YnAwWlBHZ2UyeEhQS0swX2RiX2ZIVDh5SmI4dW9GMmM0RlFXZVVscGZlWFFiRkk0blg2ZTBBUmZlMXNaR1FVbFJkamJYZzlraEFTQ29UZTdENkVyNzdqbzh3LXNsbVdnTnNT?oc=5",
+   "published": "2026-12-28T09:35",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "5ed1e400bf03",
    "title": "東証寄り付き 日経平均は一進一退 一時6万円割れ、半導体の不透明感根強く",
    "source": "日本経済新聞",
@@ -641,6 +731,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "0024eb6c2880",
+   "title": "ドル円161円台、日銀「主な意見」公表で利上げペース巡る思惑強まるか",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nUVdJb0ZPNVQtWDBCN1hRQ0ZUSVAwLUtrS1BoREo1WlB6S0JRRUt6WVFOUWltUzhEOGtQNTYwQVJUUTRQXzJXbzdXWGhGRmdGYnZYdjRLWG01VjZJeFJ6bGRhWE41RzQ4d1FfWWg4ZVNfdlN0?oc=5",
+   "published": "2026-12-28T08:25",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "3bdf2d1cbeaf",
    "title": "今日の株式見通し＝強もち合い、配当再投資思惑で堅調 参加者少なく模様眺め",
    "source": "Reuters",
@@ -648,6 +747,15 @@
    "published": "2026-12-28T08:18",
    "kind": "market",
    "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "7c81b2d415c6",
+   "title": "【市場概況】東京為替見通し＝ドル円、日銀金融政策決定会合の「主な意見」に注目か",
+   "source": "外為どっとコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PanJCSG1MNXdkRTlmWmx3X3Ewa0hYNXB5LVpkX2R4NFJweW1NS0R5N3hZUXlTbDUwcnM1eTh1RmJacjd3elVnY1RVcGtZV2lqZEFrUFpUeks5S1BPNkZVOWRsaw?oc=5",
+   "published": "2026-12-28T08:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
   },
   {
    "id": "47ae09589128",
@@ -700,6 +808,15 @@
    "source": "BigGo ファイナンス",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53WVRvTk4tUU5SSUtEREI4RHVNZDVXUU1aTVdqeE5KV0dxUTRsOXlMZzBLcG1oNkdjLXpyOGZCbElqdS1kRnJIeUw5bUdxN1dySHdHSjdEV05lZGF5WjI5T1F3QkIyRk5lRkN1X1dpTjJncE9j?oc=5",
    "published": "2026-12-26T06:25",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "2a6ef581da32",
+   "title": "年末相場の急変動に注意、FOMC議事要旨・日銀会合の主な意見から次の利上げ時期を探る｜来週のドル円見通しと注目経済指標（12/28～1/3）",
+   "source": "外為どっとコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MTXY3SmtOdFpONUtwUDFXb2NCd1FmWnB6Sy1rWlhWZ0k4OEhwUmtOVk05TEZZOVlzVGxSVEp1OTBaNk9CRndZeEFyTEZKRWJXdnp0Wk95eEh1Wkdzek9fU3phZw?oc=5",
+   "published": "2026-12-26T05:53",
    "kind": "market",
    "q": "日銀 金利 円相場"
   },
@@ -853,6 +970,24 @@
    "source": "外為どっとコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vX1ZRUGc4M3o0UFRONEF1T3dVOFlDZ2NlTldsckhTMWt1aVB3UFNweHZZbkd1VVR4dG1hR0QtVWRpX2xaOE5SNkZta3FQZnpmSkVrQkhnYnlCWXBUcW1hbVdpOA?oc=5",
    "published": "2026-12-24T17:34",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "97ff590fcc2b",
+   "title": "日経平均株価、3日ぶり反発 終値は418円高の6万615円",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ZzdRMGZrSG4zTTczMktHRlliQ1JhVlhHVEdweVoxSjA4bkdJNjJ4MWtZZ0R5b0Y2VWtBamY0ZGpYcERHamltMExGY2c1Vi1tcjMwWk90SC12RzNXZEhnalVjTDROYXczQWQzbw?oc=5",
+   "published": "2026-12-24T17:00",
+   "kind": "market",
+   "q": "日経平均 東京株式市場"
+  },
+  {
+   "id": "4876d8e0ff93",
+   "title": "37年ぶり年3回目の利上げ 元日銀審議委員「世界が利上げモード 日本もついていかなければ今まで以上に厳しい」",
+   "source": "au Webポータル",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TYUxPWEQtbEFJZjV6OEtEb19KNEdnbGo5dFUxWnViajZmYUZOb0VxY19WeXI0eWhtbUlTRk1ySURrV0JpTWVIZ2VPOU90aFdyRzgwN1ZYbFcydnpUYWJnRXh5UU1kTWVGRVpMUGtR?oc=5",
+   "published": "2026-12-24T17:00",
    "kind": "market",
    "q": "日銀 金利 円相場"
   },
@@ -1163,6 +1298,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "ce109158318f",
+   "title": "政策金利「早く」中立に　日銀委員、10月会合要旨",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pNnh6Y1ZZRVNnQlpFNU0yTlcxaDNWNExST01WbnlpbGpFSnFtMXNUaEV0T0pBRU80TTFmYWFKNEVVWTBFalVtbjN0UkY2YXlOb2xPSDQ0YXB6azQ4b0NwSkV3ZWxCcXJGRTA1OEtFY9IBdEFVX3lxTFBXWWszUUQ4aGlyMDRFalhHQmh3aVFVNVg0XzNqUENyZ1ZXVHVTb1VXTkRGa0V6bnNvRmg1LU1UdFQzZkN2TmI4a1o4WHBwcFZhMkJoMWhXeUh6dGhlM2lnNFJBVFp5S1k3Rkx4al9pLVVaOEct?oc=5",
+   "published": "2026-12-23T09:45",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "9d70c6367805",
    "title": "東証寄り付き 日経平均は続落 一時300円安、米ハイテク株安が重荷",
    "source": "日本経済新聞",
@@ -1469,6 +1613,15 @@
    "q": "日経平均 東京株式市場"
   },
   {
+   "id": "2ef53febf80f",
+   "title": "27年も「円買い復活」の可能性は低い、貿易・サービス・金融の3つの収支から円相場の行方を読み解く | 為替ウォッチ",
+   "source": "ダイヤモンド・オンライン",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45QVMxeVVLU05walNrcXVDRE1yZVJWWGpzaHV0SzhQMFVhSjZ6dFdTZlBtVVNYOEFlS0JQMmlqLWhKNnBwTTU4dEowbi0?oc=5",
+   "published": "2026-12-21T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "b67e9bb02f66",
    "title": "日経平均は3日続伸、米株高を好感 6万1000円台を回復",
    "source": "Reuters",
@@ -1694,6 +1847,15 @@
    "q": "日銀 金利 円相場"
   },
   {
+   "id": "8c6e784798b6",
+   "title": "元日銀委員の桜井氏、7月までに2回の追加利上げで2%到達後は休止と予想",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBINzgxUHNzck5rVzdjZ1FTTmpQVDJXZS1VdzdzWEgySU5UMl9QTWVxM2ZXZmY3THF0TXBrWUNfZEpiZUgtdWF5dGVZM0VJRmlZSl9UN3JFNUFraUhTNzloQ3RZM3FvZHlDT2dLSlZCQkozTS0x?oc=5",
+   "published": "2026-12-20T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
    "id": "441a0c9095a6",
    "title": "2027年ユーロ円の見通しは?ECB・日銀の金融政策と為替相場を分析",
    "source": "EBC Financial Group",
@@ -1752,6 +1914,24 @@
    "title": "ＮＹ外為市場＝円下落、ドルは8週続伸へ 日銀利上げも金利差響く（ロイター）",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pV2NJYldkX1Q4bm1JdXJibnAzVDFlV3c5T1ZYcHFRVU13M0h6UkhKX21Ta2dHcHdZem0yV0FNc0o0VWpNd0FvZDdQbXdfMWdPVzBCc0hfSWJWYWlJM2hSSFJCcWdJanNjdWxYN0RRcGFjNGdseWNFM21xNDVPWkE?oc=5",
+   "published": "2026-12-19T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "09c41e1547fc",
+   "title": "ＮＹ外為市場＝円下落、ドルは8週続伸へ 日銀利上げも金利差響く (ロイター)",
+   "source": "Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUF9MZldzcHZrN2VZblhnak42MEhfWUFzV3FMQVlpWVl6Xy1fbDNEaGFZQ2dyZ21iSS1ITE9ucTNrR2J0cHBRcTZOUXJHMGhSWkxYRU1jc19YZkdiZmI3TjJiT1JjcC1Cejhpa0xuZGx2aHFWVEVCMktxdi1GNXRoRmRFaS1mbkwzT3pvc293?oc=5",
+   "published": "2026-12-19T17:00",
+   "kind": "market",
+   "q": "日銀 金利 円相場"
+  },
+  {
+   "id": "23b2aaa79ae8",
+   "title": "〈政策金利は1.5％へ〉日銀･植田総裁がタカ派姿勢の裏でにじませた｢AI投資失速｣への警戒感",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9abnNwVi00eGR0cVVLUzR3cG11SUo0dmxDMUZfRk9IMXZYOXhjZVVlNC0tdWdrUUhMa0p5SWpuM2VaV1NRR0RIaXVTd2JMcWY2VnNfZE9OVnlGd3gyMEVZdjVJUUJxMUE5NmRvZkYxV2Q?oc=5",
    "published": "2026-12-19T17:00",
    "kind": "market",
    "q": "日銀 金利 円相場"
